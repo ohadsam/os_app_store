@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-26",
+ "generated": "2026-11-28",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -211,14 +211,16 @@
      "מאמן קצב: פעימה רגועה והנחיית נשימה",
      "לוח בקרה מותאם אישית: מאמץ, צעדים, מרחק, קצב, שיאים",
      "תזכורות, חיפוש כללי ומזג אוויר לכל אימון",
-     "עברית (ברירת מחדל) ואנגלית, עובד גם בלי אינטרנט"
+     "עברית (ברירת מחדל) ואנגלית, עובד גם בלי אינטרנט",
+     "אפליקציה לשעון Wear OS שמקליטה גם בלי הטלפון"
     ],
     "en": [
      "Workout mode with GPS, pause, screen lock and resume after a restart",
      "Rhythm coach: a calm pulse and a breathing guide",
      "Custom dashboard: effort, steps, distance, pace, records",
      "Reminders, global search and weather per workout",
-     "Hebrew (default) and English, works offline"
+     "Hebrew (default) and English, works offline",
+     "A Wear OS watch app that records even without the phone"
     ]
    },
    "platforms": [
@@ -235,7 +237,7 @@
     "free"
    ],
    "released": "2026-11-13",
-   "updated": "2026-11-22",
+   "updated": "2026-11-28",
    "color": "#0f766e",
    "icon": "art/icons/stepup.png",
    "links": {
@@ -251,8 +253,8 @@
     "pkg": "com.stepup.app",
     "minAndroid": 8,
     "note": {
-     "he": "",
-     "en": ""
+     "he": "לשעון Wear OS יש קובץ נפרד: stepup-wear.apk (בדף הגרסאות של האפליקציה); מתקינים אותו בשעון, למשל עם adb.",
+     "en": "The Wear OS watch app is a separate file, stepup-wear.apk (on the app's releases page); install it on the watch, for example with adb."
     }
    },
    "shots": [
@@ -292,14 +294,20 @@
      }
     }
    ],
-   "version": "0.31.3",
+   "version": "0.35.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "תרגיל החימום \"עיגולי ירכיים\" צויר מחדש בצורה נקייה. כל 24 התרגילים בדמות מלאה."
+     "אפליקציה לשעוני Wear OS: מתחילים הליכה או ריצה מהשעון, גם בלי הטלפון; האימונים עוברים לטלפון מעצמם כשהוא קרוב.",
+     "תזכורות ישיבה עם מרווח מותאם ו\"תזכירו לי בעוד 15 / 30 / 60 דק׳\", גם כשהאפליקציה סגורה.",
+     "תגיות לאימונים (לבד, עם חבר, קבוצה): סינון והשוואה בהיסטוריה, בלוח הבקרה ובהמלצות, והצעה לתייג אימון שדומה לתגית או שונה מהרגיל.",
+     "נקודת סיום ביניים עם אנרגיה, מדידה אוטומטית של הליכת השחרור אחרי ריצה, ואנימציות מצוירות לכל תרגילי החימום והשחרור."
     ],
     "en": [
-     "The \"hip circles\" warm-up was redrawn cleanly. All 24 exercises now use full-figure drawings."
+     "Wear OS watch app: start a walk or a run on the watch, even without the phone; workouts reach the phone by themselves when it is near.",
+     "Sitting reminders with a gap you choose and \"Remind me in 15 / 30 / 60 min\", also while the app is closed.",
+     "Workout tags (alone, with a friend, a group): filter and compare in History, the dashboard and Recommendations, with a suggestion to tag a workout that looks like a tag or differs from your usual.",
+     "Interim finish points with energy, the cool-down walk measured by itself after a run, and drawn animations for every warm-up and cool-down exercise."
     ]
    },
    "source": {
