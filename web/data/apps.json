@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-28",
+ "generated": "2026-12-03",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1780,6 +1780,108 @@
     "en": [
      "After installing you can add a widget: long-press the home screen → Widgets → Tehilim Daily (or in the app: More → Add widget).",
      "Allow notifications and \"Alarms & reminders\" so reminders arrive on time."
+    ]
+   }
+  },
+  {
+   "id": "os-music",
+   "name": {
+    "he": "OS Music",
+    "en": "OS Music"
+   },
+   "tagline": {
+    "he": "רדיו ושירים מיוטיוב באפליקציית נגן אחת",
+    "en": "Radio and YouTube songs in one music player"
+   },
+   "description": {
+    "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לשימוש אישי: תחנות רדיו ושירים מיוטיוב כאודיו, ספרייה חכמה עם תיוגים, וידג׳טים והשמעה מתוזמנת. הגרסה הנוכחית היא השלד הראשון: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף. עוד יכולות מגיעות בעדכונים.",
+    "en": "A native Android app (Kotlin + Compose) for personal use: radio stations and YouTube songs as audio, a smart tagged library, widgets and scheduled playback. The current version is the first skeleton: Hebrew and English, a guide, in-app updates and sharing. More arrives in updates."
+   },
+   "highlights": {
+    "he": [
+     "עברית ואנגלית, כהה ובהיר",
+     "עדכון מתוך האפליקציה ושיתוף האפליקציה",
+     "מדריך בתוך האפליקציה",
+     "בדרך: רדיו, יוטיוב, ספרייה, ווידג׳טים"
+    ],
+    "en": [
+     "Hebrew and English, dark and light",
+     "In-app updates and sharing",
+     "A guide inside the app",
+     "Coming: radio, YouTube, library, widgets"
+    ]
+   },
+   "platforms": [
+    "android"
+   ],
+   "category": "tools",
+   "tags": [
+    "widget",
+    "reminders",
+    "sharing",
+    "no-account"
+   ],
+   "released": "2026-12-03",
+   "updated": "2026-12-03",
+   "color": "#7c3aed",
+   "icon": "art/icons/os-music.svg",
+   "links": {
+    "releases": "https://github.com/ohadsam/os_music/releases/latest",
+    "repo": "https://github.com/ohadsam/os_music",
+    "changelog": "https://github.com/ohadsam/os_music/blob/main/docs/CHANGELOG.md",
+    "apk": "https://github.com/ohadsam/os_music/releases/latest/download/os-music.apk",
+    "sha": "https://github.com/ohadsam/os_music/releases/latest/download/os-music.apk.sha256"
+   },
+   "apk": {
+    "state": "direct",
+    "pkg": "com.ohadsam.osmusic",
+    "minAndroid": 9,
+    "private": false,
+    "note": {
+     "he": "לשימוש אישי בלבד. התוכן מיוטיוב שייך לבעליו.",
+     "en": "For personal use only. YouTube content belongs to its owners."
+    }
+   },
+   "shots": [],
+   "version": "0.1.0",
+   "status": "beta",
+   "whatsNew": {
+    "he": [
+     "הגרסה הראשונה: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף."
+    ],
+    "en": [
+     "First version: Hebrew and English, a guide, in-app updates and sharing."
+    ]
+   },
+   "source": {
+    "repo": "os_music",
+    "file": "version.json",
+    "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
+    "changelog": "docs/CHANGELOG.md",
+    "heading": "## {v}"
+   },
+   "permissions": [
+    {
+     "id": "install_packages",
+     "why": {
+      "he": "עדכון האפליקציה מתוך האפליקציה.",
+      "en": "Updating the app from inside it."
+     }
+    },
+    {
+     "id": "internet",
+     "why": {
+      "he": "בדיקת עדכון (ובהמשך רדיו ויוטיוב).",
+      "en": "The update check (and later radio and YouTube)."
+     }
+    }
+   ],
+   "setup": {
+    "he": [
+     "הגרסה הראשונה היא שלד: רדיו, יוטיוב וספרייה מגיעים בעדכונים. העדכונים מתבצעים מתוך האפליקציה (הגדרות ← עדכונים); בפעם הראשונה אנדרואיד מבקש לאפשר התקנת עדכונים."
+    ],
+    "en": [
+     "The first version is a skeleton: radio, YouTube and the library arrive in updates. Updates run inside the app (Settings → Updates); the first time Android asks to allow installing updates."
     ]
    }
   }
