@@ -2,7 +2,7 @@
 
 Status: `todo` · `doing` · `done` · `proposed` (suggested by Claude, awaiting owner) · `deviation` (needs owner OK). Nothing is dropped silently; each phase = PLAN.md §6.
 
-| # | Request (owner, 2026-12-03) | Phase | Status |
+| # | Request (owner, 2026-12-03 and later) | Phase | Status |
 |---|---|---|---|
 | 1 | New native Android app "OS Music" with widgets, private APK, not for the store of Google | P0 | todo |
 | 2 | Radio channels: Galgalatz, Reshet Gimmel, Galei Tzahal, 99FM | P1 | todo |
@@ -36,3 +36,10 @@ Status: `todo` · `doing` · `done` · `proposed` (suggested by Claude, awaiting
 | 30 | Share song / receive YouTube share | P2 | proposed |
 | 31 | "What takes space" cleanup screen | P3 | proposed |
 | 32 | Quick Settings tile | P7 | proposed |
+| 33 | Automatic tagging of YouTube songs (events, birthdays, holidays, kids, adults...) usable in search | P3 | todo (rule-based on device, PLAN 3.10) |
+| 34 | Smart automatic name suggestions, Hebrew and English | P3 | todo |
+| 35 | App in Hebrew (default) and English | all | rule |
+| 36 | User guide (in app + docs) | P0+ | todo |
+| 37 | Create/edit/delete tags; edit song names in the app | P3 | todo |
+| 38 | Share song links (WhatsApp, e-mail, user's choice) | P2 | todo |
+| 39 | In-app update, store entry, share-the-app, smart update checks, like the other apps | P0 | todo |

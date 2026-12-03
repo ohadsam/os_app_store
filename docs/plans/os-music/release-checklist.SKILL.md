@@ -21,7 +21,7 @@ Native Kotlin + Compose Android app, private APK, `main` is primary. Derived fro
 10. **Design assets come from ChatGPT via exact prompts** (`docs/prompts/`, listed in `docs/PENDING_CHATGPT_PROMPTS.md`); station art is generic, never real logos; screenshots/guide images come from the tests, never by hand. Validate returned art in an empty directory (untrusted) before integrating.
 11. **Context docs current.** Behaviour/structure/data/tests change => `CONTEXT.md` (file map), `ARCHITECTURE.md`, `TESTING.md`, `CHANGELOG.md`, `REQUESTS.md`, `USER_GUIDE.md` in the same change.
 12. **Copyright & AI notice.** About keeps: all rights reserved, all images made with AI tools, contact for problems, personal use only / YouTube content belongs to its owners. Never remove.
-13. **Private-use boundary.** The APK is never published to a store or shared publicly; no code or text suggests otherwise.
+13. **Personal-use boundary.** Never published to a store; the source stays public (NewPipeExtractor is GPL-3.0); text says personal use only and YouTube content belongs to its owners.
 
 ## 1. Five reviews - separate passes, in order (re-read changed files fresh each time)
 1. **Architecture.** `app -> player/widgets/data/youtube -> core`; `:core` has no Android imports (static check); YouTube access only through `:youtube` (swappable); one `PlaybackSnapshot` path; new persisted field => migration + tolerant read; new module/file => file map. No duplicated logic.
@@ -58,9 +58,9 @@ All unit tests, all screenshot tests (he/en, light/dark, 320 dp, large font) wit
 Commit on the working branch, push; (owner authorised) push `main`; CI green; the release job publishes the latest release with the APK + sha256; verify the release exists. Never claim done before that. Never create a PR unless asked.
 
 ## 7. Store - update "OS APPs & Downs" (every shipped version)
-The owner's store (repo `ohadsam/os_app_store`, https://ohadsam.github.io/os_app_store/) must always show this app's latest version. OS Music is a **private APK**: its entry uses `apk.private: true` with the note that it is personal-use only (no public download).
+The owner's store (repo `ohadsam/os_app_store`, https://ohadsam.github.io/os_app_store/) must always show this app's latest version. OS Music is a personal-use APK (repo is public): its entry has a normal APK link and a note that it is for personal use.
 1. After the release is live, find the entry in `web/data/apps.json` (its `source` block says which file here holds the version).
-2. Preferred: run the store's "Sync catalog" workflow (Actions -> Sync catalog -> Run workflow in `ohadsam/os_app_store`); it reads this repo's version + CHANGELOG. For a private repo the sync needs the store's `CATALOG_TOKEN`; if it cannot read, edit the entry by hand.
+2. Preferred: run the store's "Sync catalog" workflow (Actions -> Sync catalog -> Run workflow in `ohadsam/os_app_store`); it reads this repo's version + CHANGELOG. The repo is public, so the sync needs no token.
 3. If this session can write to the store repo: edit the entry (`version`, `updated`, `whatsNew` he + en, `links` if the APK name/URL changed, new `shots`), run `npm test` there, push to `main`.
 4. If the change is user-visible, re-capture screenshots (`web/art/shots/os-music/`) from this app's Paparazzi images.
 5. A changed APK name, package id, min Android or install flow also changes the entry. Say in the report that the store was updated (or why not).
