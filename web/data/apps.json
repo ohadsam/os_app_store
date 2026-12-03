@@ -1806,8 +1806,9 @@
           "תיוג אוטומטי (יום הולדת, חגים, ילדים, סגנון...) וחיפוש בעברית ובאנגלית",
           "שינוי שם עם הצעות לשמות נקיים, וחזרה לשם המקורי",
           "רקדן ואקולייזר במסך הנגן שזזים לפי הקצב",
+          "ווידג'טים למסך הבית: רדיו ונגן קטן",
           "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
-          "בדרך: שמירה במכשיר וניקוי אוטומטי, ווידג׳טים, תזמון"
+          "בדרך: שמירה במכשיר וניקוי אוטומטי, ווידג'ט ספרייה, תזמון"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1817,8 +1818,9 @@
           "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
           "Rename with clean suggested names, or go back to the original",
           "A dancer and an equalizer on the player that move to the beat",
+          "Home-screen widgets: radio and a mini player",
           "A full player that keeps playing with the screen off, lock-screen controls",
-          "Coming: save on the phone with automatic cleanup, widgets, scheduling"
+          "Coming: save on the phone with automatic cleanup, a library widget, scheduling"
         ]
       },
       "platforms": [
@@ -1910,16 +1912,16 @@
           }
         }
       ],
-      "version": "0.7.0",
+      "version": "0.8.0",
       "status": "beta",
       "whatsNew": {
         "he": [
-          "רקדן ואקולייזר במסך הנגן שזזים לפי הקצב של המוזיקה (בוחרים רקדן בהגדרות, או מכבים).",
-          "כפתורים חדשים לחזרה 10 / קדימה 30 / חזרה על שיר, ותמונות ידידותיות כשרשימה ריקה או משהו לא עובד."
+          "שני ווידג'טים למסך הבית: ווידג'ט רדיו עם התחנות ככפתורים, ונגן קטן עם ניגון, השהיה, דילוג ורקדן קטן.",
+          "רקדן ואקולייזר במסך הנגן שזזים לפי הקצב."
         ],
         "en": [
-          "A dancer and an equalizer on the player screen that move to the beat of the music (pick the dancer in Settings, or switch them off).",
-          "New buttons for back 10 / forward 30 / repeat, and friendly pictures when a list is empty or something goes wrong."
+          "Two home-screen widgets: a radio widget with your stations as buttons, and a mini player with play, pause, skip and a little dancer.",
+          "A dancer and an equalizer on the player screen that move to the beat."
         ]
       },
       "source": {

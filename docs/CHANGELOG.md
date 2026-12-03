@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.5
+- Catalog: OS Music 0.8.0 (home-screen widgets: radio and mini player).
+
 ## 1.4.4
 - Catalog: OS Music 0.7.0 (a dancer and an equalizer on the player), new player and empty-library screenshots from its own tests.
 
