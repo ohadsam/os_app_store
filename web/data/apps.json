@@ -1799,16 +1799,20 @@
    },
    "highlights": {
     "he": [
-     "עברית ואנגלית, כהה ובהיר",
-     "עדכון מתוך האפליקציה ושיתוף האפליקציה",
-     "מדריך בתוך האפליקציה",
-     "בדרך: רדיו, יוטיוב, ספרייה, ווידג׳טים"
+     "רדיו: גלגלצ, רשת ג׳, גלי צה״ל ו-99FM",
+     "שירים מיוטיוב כאודיו: חיפוש או הדבקת קישור, בלי חשבון",
+     "נגן מלא: דילוג, מהירות, ערבוב, חזרה, עוצמה ופתח ביוטיוב",
+     "ממשיך לנגן כשהמסך כבוי, עם שליטה מהנעילה",
+     "עברית ואנגלית, כהה ובהיר, עדכון מתוך האפליקציה",
+     "בדרך: ספרייה חכמה, ווידג׳טים, תזמון"
     ],
     "en": [
-     "Hebrew and English, dark and light",
-     "In-app updates and sharing",
-     "A guide inside the app",
-     "Coming: radio, YouTube, library, widgets"
+     "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
+     "YouTube songs as audio: search or paste a link, no account",
+     "Full player: seek, speed, shuffle, repeat, volume, Open on YouTube",
+     "Keeps playing with the screen off, controls on the lock screen",
+     "Hebrew and English, dark and light, in-app updates",
+     "Coming: smart library, widgets, scheduling"
     ]
    },
    "platforms": [
@@ -1851,17 +1855,31 @@
      }
     },
     {
-     "file": "art/shots/os-music/home-en.jpg",
+     "file": "art/shots/os-music/youtube-he.jpg",
      "caption": {
-      "he": "מסך הבית באנגלית (בהיר)",
-      "en": "Home in English (light)"
+      "he": "חיפוש שירים מיוטיוב",
+      "en": "Searching YouTube songs"
+     }
+    },
+    {
+     "file": "art/shots/os-music/now-he.jpg",
+     "caption": {
+      "he": "הנגן המלא",
+      "en": "The full player"
+     }
+    },
+    {
+     "file": "art/shots/os-music/radio-en.jpg",
+     "caption": {
+      "he": "הרדיו באנגלית (בהיר)",
+      "en": "Radio in English (light)"
      }
     },
     {
      "file": "art/shots/os-music/settings-he.jpg",
      "caption": {
-      "he": "הגדרות: שפה, מראה, עדכונים ושיתוף",
-      "en": "Settings: language, look, updates, sharing"
+      "he": "הגדרות והרשאות",
+      "en": "Settings and permissions"
      }
     },
     {
@@ -1872,14 +1890,18 @@
      }
     }
    ],
-   "version": "0.1.2",
+   "version": "0.3.1",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "כפתורים ומדריך ברורים יותר. הלוגו החדש מגרסה 0.1.1 נשאר."
+     "שירים מיוטיוב: חיפוש או הדבקת קישור, מתנגן כשמע גם כשהמסך כבוי.",
+     "נגן מלא: דילוג, אחורה 10, קדימה 30, הבא, ערבוב, חזרה, מהירות, עוצמה ופתח ביוטיוב.",
+     "רדיו עם נגינה ברקע, המשך מאיפה שהפסקתם, יומן ומסך הרשאות."
     ],
     "en": [
-     "Clearer buttons and guide. The new logo from 0.1.1 stays."
+     "YouTube songs: search or paste a link, plays as audio with the screen off.",
+     "Full player: seek, back 10, forward 30, next, shuffle, repeat, speed, volume, Open on YouTube.",
+     "Radio in the background, continue where you were, a log and a permissions screen."
     ]
    },
    "source": {
@@ -1891,17 +1913,38 @@
    },
    "permissions": [
     {
+     "id": "internet",
+     "why": {
+      "he": "רדיו, חיפוש יוטיוב ובדיקת עדכון.",
+      "en": "Radio, YouTube search and the update check."
+     }
+    },
+    {
+     "id": "foreground_service",
+     "why": {
+      "he": "כדי שהמוזיקה תמשיך כשהמסך כבוי.",
+      "en": "So the music keeps playing with the screen off."
+     }
+    },
+    {
+     "id": "notifications",
+     "why": {
+      "he": "הנגן בהתראה ובמסך הנעילה.",
+      "en": "The player in the notification and lock screen."
+     }
+    },
+    {
+     "id": "battery",
+     "why": {
+      "he": "אופציונלי: שהטלפון לא יפסיק את המוזיקה ברקע.",
+      "en": "Optional: stops the phone pausing the music in the background."
+     }
+    },
+    {
      "id": "install_packages",
      "why": {
       "he": "עדכון האפליקציה מתוך האפליקציה.",
       "en": "Updating the app from inside it."
-     }
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "בדיקת עדכון (ובהמשך רדיו ויוטיוב).",
-      "en": "The update check (and later radio and YouTube)."
      }
     }
    ],

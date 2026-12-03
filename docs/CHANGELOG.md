@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.1
+- Catalog: OS Music 0.3.1 (radio, YouTube songs, full player), new screenshots from its own tests, permissions list updated.
+
 ## 1.4.0
 - The real logo: the horizontal lockup with the name "OS APPs & Downs" in the header (light/dark pair), the stacked lockup on the About page, and a link-preview share card (`og:image`, WhatsApp etc.). Third ChatGPT round (the ampersand fix).
 
