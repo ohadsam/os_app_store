@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.8
+- Catalog: OS Music 0.11.0 (notification with volume, Close and next song).
+
 ## 1.4.7
 - Catalog: OS Music 0.10.1 (playlists, select several, global search, search history, other versions), new playlists and search screenshots from its own tests.
 
