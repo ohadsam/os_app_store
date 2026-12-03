@@ -1926,18 +1926,18 @@
           }
         }
       ],
-      "version": "0.11.0",
+      "version": "0.11.1",
       "status": "beta",
       "whatsNew": {
         "he": [
-          "התראה עם כפתורי עוצמה וסגירה והשיר הבא מתחת לשם, גם ברדיו.",
+          "התראה עם כפתורי עוצמה וסגירה והשיר הבא מתחת לשם, גם ברדיו; הרקדן בווידג'ט רוקד בזמן שמנגן.",
           "רשימות השמעה: יצירה, ערבוב, מיקס הפתעה, רשימות לפי תגיות או לפי החיפושים שלך.",
           "בחירת כמה שירים בלחיצה ארוכה ופעולה על כולם.",
           "החיפוש בודק קודם בספרייה, זוכר חיפושים, מציג גרסאות נוספות של שיר; חיפוש בכל האפליקציה ושביל חזרה.",
           "בחיפוש יוטיוב: תמונה, תאריך העלאה, מיון וצמצום; תפריט לכל שיר ומהירות ועוצמה לכל שיר."
         ],
         "en": [
-          "A notification with volume and Close buttons and the next song under the title, for radio too.",
+          "A notification with volume and Close buttons and the next song under the title, for radio too; the widget dancer dances while music plays.",
           "Playlists: make, shuffle, a Surprise me mix, lists from tags or from your searches.",
           "Press and hold to select several songs and act on all of them.",
           "Search checks your library first, remembers searches and shows other versions of a song; a search for the whole app and a trail to go back.",

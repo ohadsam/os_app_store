@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.9
+- Catalog: OS Music 0.11.1 (the widget dancer dances while music plays).
+
 ## 1.4.8
 - Catalog: OS Music 0.11.0 (notification with volume, Close and next song).
 
