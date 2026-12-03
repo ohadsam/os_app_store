@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.4
+- Catalog: OS Music 0.7.0 (a dancer and an equalizer on the player), new player and empty-library screenshots from its own tests.
+
 ## 1.4.3
 - Catalog: OS Music 0.6.1 (songs from the phone), refreshed library screenshots.
 
