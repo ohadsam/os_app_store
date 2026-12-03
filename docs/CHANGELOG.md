@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.3
+- Catalog: OS Music 0.6.1 (songs from the phone), refreshed library screenshots.
+
 ## 1.4.2
 - Catalog: OS Music 0.5.0 (library, folders, automatic tags), new screenshots from its own tests.
 

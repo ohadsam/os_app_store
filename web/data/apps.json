@@ -1802,19 +1802,21 @@
      "רדיו: גלגלצ, רשת ג׳, גלי צה״ל ו-99FM",
      "שירים מיוטיוב כאודיו: חיפוש או הדבקת קישור, בלי חשבון",
      "ספרייה חכמה: תיקיות, תיוק אוטומטי לפי אמן, מועדפים, הכי מושמעים",
+     "שירים מהטלפון: מוסיפים קבצי שמע משלכם לספרייה",
      "תיוג אוטומטי (יום הולדת, חגים, ילדים, סגנון...) וחיפוש בעברית ובאנגלית",
      "שינוי שם עם הצעות לשמות נקיים, וחזרה לשם המקורי",
      "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
-     "בדרך: קבצים מהמכשיר, ווידג׳טים, תזמון"
+     "בדרך: שמירה במכשיר וניקוי אוטומטי, ווידג׳טים, תזמון"
     ],
     "en": [
      "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
      "YouTube songs as audio: search or paste a link, no account",
      "Smart library: folders, automatic filing by artist, favorites, most played",
+     "Songs from the phone: add your own audio files to the library",
      "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
      "Rename with clean suggested names, or go back to the original",
      "A full player that keeps playing with the screen off, lock-screen controls",
-     "Coming: device files, widgets, scheduling"
+     "Coming: save on the phone with automatic cleanup, widgets, scheduling"
     ]
    },
    "platforms": [
@@ -1899,18 +1901,16 @@
      }
     }
    ],
-   "version": "0.5.0",
+   "version": "0.6.1",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "הספרייה שלי: שמירת שירים, תיקיות (גם אוטומטית לפי אמן), מועדפים והכי מושמעים.",
-     "תיוגים אוטומטיים לפי שם השיר, סינון וחיפוש בשתי השפות, וניהול תיוגים משלכם.",
-     "שינוי שם לשירים עם הצעות לשמות נקיים (ואפשר לחזור למקורי)."
+     "שירים מהטלפון: מוסיפים קבצי שמע משלכם לספרייה; הם מתנגנים, מתויגים ומתויקים כמו כל השאר.",
+     "הודעה ברורה כשיוטיוב מסרב לנגן שיר, עם הפניה ל\"פתח ביוטיוב\"."
     ],
     "en": [
-     "My library: save songs, folders (also automatic by artist), favorites, most played.",
-     "Automatic tags from the song name, filter and search in both languages, and manage your own tags.",
-     "Rename songs with clean suggested names (and go back to the original)."
+     "Songs from the phone: add your own audio files to the library; they play, get tagged and filed like the rest.",
+     "A clear message when YouTube refuses to play a song, pointing to Open on YouTube."
     ]
    },
    "source": {
