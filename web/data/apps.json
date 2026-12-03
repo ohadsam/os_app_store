@@ -1842,15 +1842,44 @@
      "en": "For personal use only. YouTube content belongs to its owners."
     }
    },
-   "shots": [],
-   "version": "0.1.1",
+   "shots": [
+    {
+     "file": "art/shots/os-music/home-he.jpg",
+     "caption": {
+      "he": "מסך הבית",
+      "en": "Home"
+     }
+    },
+    {
+     "file": "art/shots/os-music/home-en.jpg",
+     "caption": {
+      "he": "מסך הבית באנגלית (בהיר)",
+      "en": "Home in English (light)"
+     }
+    },
+    {
+     "file": "art/shots/os-music/settings-he.jpg",
+     "caption": {
+      "he": "הגדרות: שפה, מראה, עדכונים ושיתוף",
+      "en": "Settings: language, look, updates, sharing"
+     }
+    },
+    {
+     "file": "art/shots/os-music/guide-he.jpg",
+     "caption": {
+      "he": "המדריך בתוך האפליקציה",
+      "en": "The in-app guide"
+     }
+    }
+   ],
+   "version": "0.1.2",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "הלוגו החדש של OS Music: אייקון האפליקציה, מסך הפתיחה ומסך הבית."
+     "כפתורים ומדריך ברורים יותר. הלוגו החדש מגרסה 0.1.1 נשאר."
     ],
     "en": [
-     "The new OS Music logo as the app icon, on the splash and on Home."
+     "Clearer buttons and guide. The new logo from 0.1.1 stays."
     ]
    },
    "source": {
