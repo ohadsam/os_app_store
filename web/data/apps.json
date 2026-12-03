@@ -1843,14 +1843,14 @@
     }
    },
    "shots": [],
-   "version": "0.1.0",
+   "version": "0.1.1",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "הגרסה הראשונה: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף."
+     "הלוגו החדש של OS Music: אייקון האפליקציה, מסך הפתיחה ומסך הבית."
     ],
     "en": [
-     "First version: Hebrew and English, a guide, in-app updates and sharing."
+     "The new OS Music logo as the app icon, on the splash and on Home."
     ]
    },
    "source": {
