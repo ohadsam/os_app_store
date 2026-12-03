@@ -1790,8 +1790,8 @@
     "en": "OS Music"
    },
    "tagline": {
-    "he": "רדיו ושירים מיוטיוב באפליקציית נגן אחת",
-    "en": "Radio and YouTube songs in one music player"
+    "he": "רדיו, שירים מיוטיוב וספרייה חכמה באפליקציית נגן אחת",
+    "en": "Radio, YouTube songs and a smart library in one music player"
    },
    "description": {
     "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לשימוש אישי: תחנות רדיו ושירים מיוטיוב כאודיו, ספרייה חכמה עם תיוגים, וידג׳טים והשמעה מתוזמנת. הגרסה הנוכחית היא השלד הראשון: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף. עוד יכולות מגיעות בעדכונים.",
@@ -1801,18 +1801,20 @@
     "he": [
      "רדיו: גלגלצ, רשת ג׳, גלי צה״ל ו-99FM",
      "שירים מיוטיוב כאודיו: חיפוש או הדבקת קישור, בלי חשבון",
-     "נגן מלא: דילוג, מהירות, ערבוב, חזרה, עוצמה ופתח ביוטיוב",
-     "ממשיך לנגן כשהמסך כבוי, עם שליטה מהנעילה",
-     "עברית ואנגלית, כהה ובהיר, עדכון מתוך האפליקציה",
-     "בדרך: ספרייה חכמה, ווידג׳טים, תזמון"
+     "ספרייה חכמה: תיקיות, תיוק אוטומטי לפי אמן, מועדפים, הכי מושמעים",
+     "תיוג אוטומטי (יום הולדת, חגים, ילדים, סגנון...) וחיפוש בעברית ובאנגלית",
+     "שינוי שם עם הצעות לשמות נקיים, וחזרה לשם המקורי",
+     "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
+     "בדרך: קבצים מהמכשיר, ווידג׳טים, תזמון"
     ],
     "en": [
      "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
      "YouTube songs as audio: search or paste a link, no account",
-     "Full player: seek, speed, shuffle, repeat, volume, Open on YouTube",
-     "Keeps playing with the screen off, controls on the lock screen",
-     "Hebrew and English, dark and light, in-app updates",
-     "Coming: smart library, widgets, scheduling"
+     "Smart library: folders, automatic filing by artist, favorites, most played",
+     "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
+     "Rename with clean suggested names, or go back to the original",
+     "A full player that keeps playing with the screen off, lock-screen controls",
+     "Coming: device files, widgets, scheduling"
     ]
    },
    "platforms": [
@@ -1869,10 +1871,17 @@
      }
     },
     {
-     "file": "art/shots/os-music/radio-en.jpg",
+     "file": "art/shots/os-music/library-he.jpg",
      "caption": {
-      "he": "הרדיו באנגלית (בהיר)",
-      "en": "Radio in English (light)"
+      "he": "הספרייה: תיקיות ותיוגים אוטומטיים",
+      "en": "The library: folders and automatic tags"
+     }
+    },
+    {
+     "file": "art/shots/os-music/library-tags-en.jpg",
+     "caption": {
+      "he": "סינון לפי תיוגים (באנגלית, בהיר)",
+      "en": "Filtering by tags (English, light)"
      }
     },
     {
@@ -1890,18 +1899,18 @@
      }
     }
    ],
-   "version": "0.3.1",
+   "version": "0.5.0",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "שירים מיוטיוב: חיפוש או הדבקת קישור, מתנגן כשמע גם כשהמסך כבוי.",
-     "נגן מלא: דילוג, אחורה 10, קדימה 30, הבא, ערבוב, חזרה, מהירות, עוצמה ופתח ביוטיוב.",
-     "רדיו עם נגינה ברקע, המשך מאיפה שהפסקתם, יומן ומסך הרשאות."
+     "הספרייה שלי: שמירת שירים, תיקיות (גם אוטומטית לפי אמן), מועדפים והכי מושמעים.",
+     "תיוגים אוטומטיים לפי שם השיר, סינון וחיפוש בשתי השפות, וניהול תיוגים משלכם.",
+     "שינוי שם לשירים עם הצעות לשמות נקיים (ואפשר לחזור למקורי)."
     ],
     "en": [
-     "YouTube songs: search or paste a link, plays as audio with the screen off.",
-     "Full player: seek, back 10, forward 30, next, shuffle, repeat, speed, volume, Open on YouTube.",
-     "Radio in the background, continue where you were, a log and a permissions screen."
+     "My library: save songs, folders (also automatic by artist), favorites, most played.",
+     "Automatic tags from the song name, filter and search in both languages, and manage your own tags.",
+     "Rename songs with clean suggested names (and go back to the original)."
     ]
    },
    "source": {

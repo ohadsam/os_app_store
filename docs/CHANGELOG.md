@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.2
+- Catalog: OS Music 0.5.0 (library, folders, automatic tags), new screenshots from its own tests.
+
 ## 1.4.1
 - Catalog: OS Music 0.3.1 (radio, YouTube songs, full player), new screenshots from its own tests, permissions list updated.
 
