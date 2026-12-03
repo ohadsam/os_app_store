@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.7
+- Catalog: OS Music 0.10.1 (playlists, select several, global search, search history, other versions), new playlists and search screenshots from its own tests.
+
 ## 1.4.6
 - Catalog: OS Music 0.9.0 (YouTube search with pictures, dates, sorting and narrowing; a menu on every song; per-song speed and volume; catches up 0.8.1 and 0.8.2), refreshed search screenshot from its own tests.
 

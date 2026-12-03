@@ -1870,6 +1870,20 @@
           }
         },
         {
+          "file": "art/shots/os-music/playlists-he.jpg",
+          "caption": {
+            "he": "רשימות השמעה",
+            "en": "Playlists"
+          }
+        },
+        {
+          "file": "art/shots/os-music/search-he.jpg",
+          "caption": {
+            "he": "חיפוש בכל האפליקציה",
+            "en": "Search the whole app"
+          }
+        },
+        {
           "file": "art/shots/os-music/now-he.jpg",
           "caption": {
             "he": "הנגן המלא עם רקדן ואקולייזר",
@@ -1912,18 +1926,20 @@
           }
         }
       ],
-      "version": "0.9.0",
+      "version": "0.10.1",
       "status": "beta",
       "whatsNew": {
         "he": [
-          "בחיפוש יוטיוב: תמונה, תאריך העלאה וצפיות לכל תוצאה, מיון ותיבה לצמצום התוצאות.",
-          "תפריט שלוש נקודות על כל שיר, וכל שיר זוכר את המהירות והעוצמה שלו.",
-          "ווידג'טים למסך הבית ורקדן שזז לפי הקצב."
+          "רשימות השמעה: יצירה, ערבוב, מיקס הפתעה, רשימות לפי תגיות או לפי החיפושים שלך.",
+          "בחירת כמה שירים בלחיצה ארוכה ופעולה על כולם.",
+          "החיפוש בודק קודם בספרייה, זוכר חיפושים, מציג גרסאות נוספות של שיר; חיפוש בכל האפליקציה ושביל חזרה.",
+          "בחיפוש יוטיוב: תמונה, תאריך העלאה, מיון וצמצום; תפריט לכל שיר ומהירות ועוצמה לכל שיר."
         ],
         "en": [
-          "YouTube search: a picture, upload date and views on every result, plus sorting and a box to narrow the results.",
-          "A three-dots menu on every song, and each song remembers its own speed and volume.",
-          "Home-screen widgets and a dancer that moves to the beat."
+          "Playlists: make, shuffle, a Surprise me mix, lists from tags or from your searches.",
+          "Press and hold to select several songs and act on all of them.",
+          "Search checks your library first, remembers searches and shows other versions of a song; a search for the whole app and a trail to go back.",
+          "YouTube search with picture, upload date, sorting and narrowing; a menu on every song and per-song speed and volume."
         ]
       },
       "source": {
