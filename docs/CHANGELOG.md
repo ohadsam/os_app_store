@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.8
+- Catalog: OS Music 0.17.2 (new look, step 1-2).
+
 ## 1.5.7
 - Catalog: OS Music 0.16.0 (library widget).
 
