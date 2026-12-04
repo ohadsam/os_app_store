@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.11
+- Catalog: OS Music 0.18.2 (smooth screen entrance).
+
 ## 1.5.10
 - Catalog: OS Music 0.18.1 (softer rows and buttons).
 
