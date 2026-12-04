@@ -226,7 +226,8 @@
           "A full player that keeps playing with the screen off, lock-screen controls",
           "Bedtime fade and quick mute buttons",
           "Smart search and a playlist wizard",
-          "Coming: MP3 conversion, scheduling"
+          "Scheduled plays with fade-in and auto-stop",
+          "Coming: MP3 conversion, backup and restore"
         ]
       },
       "platforms": [
@@ -1721,7 +1722,7 @@
         }
       },
       "shots": [],
-      "version": "0.18.2",
+      "version": "0.19.0",
       "status": "stable",
       "whatsNew": {
         "he": [
@@ -1821,7 +1822,8 @@
           "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
           "הנמכה הדרגתית לפני שינה וכפתורי השתקה מהירים",
           "חיפוש חכם ואשף פלייליסטים",
-          "בדרך: המרה ל-MP3, תזמון"
+          "השמעות מתוזמנות עם עלייה הדרגתית של הקול",
+          "בדרך: המרה ל-MP3, גיבוי ושחזור"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1963,6 +1965,7 @@
       "status": "beta",
       "whatsNew": {
         "he": [
+          "השמעות מתוזמנות: תחנה, רשימה או מיקס מתחילים לבד בשעה שבחרת, עם עלייה עדינה של הקול ועצירה אוטומטית",
           "מראה חדש ורענן: רקע מדורג, אריחים צבעוניים בבית, כפתורים זוהרים, נגן וסרגל נגן קטן מעוצבים, ורשימות השמעה עם עטיפות צבעוניות",
           "ווידג'ט חדש למסך הבית: הספרייה. לחיצה אחת מתחילה מיקס מעורבב של הכול, מועדפים, הכי מושמעים, תיקייה או רשימה",
           "תיקוני תצוגה לטלפונים קטנים ולגופן גדול: הנגן, הספרייה, החיפוש ורשימות ההשמעה מסודרים בלי חיתוך מילים. במדריך נוספו פרקים על חיפוש חכם ועל לפני שינה",
@@ -1971,6 +1974,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Scheduled plays: a station, playlist or mix starts by itself at the time you choose, with a gentle fade-in and an automatic stop.",
           "A fresh new look: gradient background, colorful Home tiles, glowing buttons, a redesigned player and mini player, playlists with colorful covers.",
           "New home-screen library widget: one tap starts a shuffled mix of everything, favorites, most played, a folder or a playlist.",
           "Layout fixes for small phones and large fonts: the player, library, search and playlists no longer cut words. The guide gained smart search and bedtime chapters.",
