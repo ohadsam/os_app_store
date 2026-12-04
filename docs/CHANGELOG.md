@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.2
+- Catalog: OS Music 0.13.0 (sleep timer with fade-out).
+
 ## 1.5.1
 - Catalog: ClockWise 0.5.0 (music banner for OS Music: current + next song, play/pause/skip, radio, hide switch), new permission entry "Notification access".
 
