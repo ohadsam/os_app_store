@@ -1814,7 +1814,7 @@
           "ווידג'טים למסך הבית: רדיו ונגן קטן",
           "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
           "בדרך: המרה ל-MP3, ווידג'ט ספרייה, תזמון",
-          "טיימר שינה עם הנמכת קול הדרגתית",
+          "הנמכה הדרגתית לפני שינה וכפתורי השתקה מהירים",
           "חיפוש חכם ואשף פלייליסטים"
         ],
         "en": [
@@ -1828,7 +1828,17 @@
           "Home-screen widgets: radio and a mini player",
           "A full player that keeps playing with the screen off, lock-screen controls",
           "Coming: MP3 conversion, a library widget, scheduling",
-          "Sleep timer with a gentle fade-out",
+          "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
+          "YouTube songs as audio: search or paste a link, no account",
+          "Smart library: folders, automatic filing by artist, favorites, most played",
+          "Songs from the phone: add your own audio files to the library",
+          "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
+          "Rename with clean suggested names, or go back to the original",
+          "A dancer and an equalizer on the player that move to the beat",
+          "Home-screen widgets: radio and a mini player",
+          "A full player that keeps playing with the screen off, lock-screen controls",
+          "Coming: MP3 conversion, a library widget, scheduling",
+          "Bedtime fade and quick mute buttons",
           "Smart search and a playlist wizard"
         ]
       },
@@ -1942,18 +1952,18 @@
           }
         }
       ],
-      "version": "0.14.0",
+      "version": "0.15.0",
       "status": "beta",
       "whatsNew": {
         "he": [
-          "חיפוש חכם לפי נושא (חנוכה, יום הולדת, להקות צבאיות, אמן...): השירים הפופולריים ביותר קודם, בוחרים ובונים פלייליסט מהכל או מהמסומנים",
-          "אשף פלייליסט: נושא, אמן, גיל, שפה, מצב רוח, תקופה וכמה שירים",
-          "בפלייליסט: חיפוש פנימי וגרירה לשינוי סדר"
+          "הנמכה לפני שינה: הקול יורד לאט ובצורה חלקה עד שקט (בוחרים כמה זמן, כמה נמוך, ומה קורה בסוף) ואז המוזיקה נעצרת",
+          "כפתורי השתקה מהירים בנגן",
+          "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
-          "Smart search by subject (Hanukkah, birthday, army bands, an artist...): the most popular songs first, then make a playlist from all or the ticked ones.",
-          "Playlist wizard: subject, artist, audience, language, mood, era and how many songs.",
-          "In a playlist: inner search and drag to reorder."
+          "Bedtime fade: the volume eases down slowly and smoothly to silence (choose how long, how low and what happens at the end), then the music stops.",
+          "Quick mute buttons on the player.",
+          "A phone call pauses songs and radio, and they resume by themselves afterwards."
         ]
       },
       "source": {

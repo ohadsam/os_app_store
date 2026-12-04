@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.4
+- Catalog: OS Music 0.15.0 (bedtime fade, quick mute, calls pause and resume).
+
 ## 1.5.3
 - Catalog: OS Music 0.14.0 (smart search, playlist wizard, drag reorder).
 
