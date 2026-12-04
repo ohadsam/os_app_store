@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.10
+- Catalog: OS Music 0.18.1 (softer rows and buttons).
+
 ## 1.5.9
 - Catalog: OS Music 0.18.0 (new look step 3).
 
