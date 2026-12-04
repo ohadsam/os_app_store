@@ -1952,15 +1952,17 @@
           }
         }
       ],
-      "version": "0.15.0",
+      "version": "0.15.1",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "תיקוני תצוגה לטלפונים קטנים ולגופן גדול: הנגן, הספרייה ורשימות ההשמעה מסודרים בלי חיתוך מילים",
           "הנמכה לפני שינה: הקול יורד לאט ובצורה חלקה עד שקט (בוחרים כמה זמן, כמה נמוך, ומה קורה בסוף) ואז המוזיקה נעצרת",
           "כפתורי השתקה מהירים בנגן",
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Layout fixes for small phones and large fonts: the player, library and playlists no longer cut words.",
           "Bedtime fade: the volume eases down slowly and smoothly to silence (choose how long, how low and what happens at the end), then the music stops.",
           "Quick mute buttons on the player.",
           "A phone call pauses songs and radio, and they resume by themselves afterwards."

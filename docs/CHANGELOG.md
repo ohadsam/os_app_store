@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.5
+- Catalog: OS Music 0.15.1 (layout fixes for small screens and large fonts).
+
 ## 1.5.4
 - Catalog: OS Music 0.15.0 (bedtime fade, quick mute, calls pause and resume).
 
