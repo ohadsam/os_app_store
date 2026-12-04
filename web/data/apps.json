@@ -1814,7 +1814,8 @@
           "ווידג'טים למסך הבית: רדיו ונגן קטן",
           "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
           "בדרך: המרה ל-MP3, ווידג'ט ספרייה, תזמון",
-          "טיימר שינה עם הנמכת קול הדרגתית"
+          "טיימר שינה עם הנמכת קול הדרגתית",
+          "חיפוש חכם ואשף פלייליסטים"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1827,7 +1828,8 @@
           "Home-screen widgets: radio and a mini player",
           "A full player that keeps playing with the screen off, lock-screen controls",
           "Coming: MP3 conversion, a library widget, scheduling",
-          "Sleep timer with a gentle fade-out"
+          "Sleep timer with a gentle fade-out",
+          "Smart search and a playlist wizard"
         ]
       },
       "platforms": [
@@ -1940,14 +1942,18 @@
           }
         }
       ],
-      "version": "0.13.0",
+      "version": "0.14.0",
       "status": "beta",
       "whatsNew": {
         "he": [
-          "טיימר שינה: כפתור אחד בנגן עוצר את המוזיקה אחרי 15 עד 90 דקות, עם הנמכה הדרגתית של הקול (עובד גם כשהמסך כבוי)"
+          "חיפוש חכם לפי נושא (חנוכה, יום הולדת, להקות צבאיות, אמן...): השירים הפופולריים ביותר קודם, בוחרים ובונים פלייליסט מהכל או מהמסומנים",
+          "אשף פלייליסט: נושא, אמן, גיל, שפה, מצב רוח, תקופה וכמה שירים",
+          "בפלייליסט: חיפוש פנימי וגרירה לשינוי סדר"
         ],
         "en": [
-          "Sleep timer: one button on the player stops the music after 15 to 90 minutes with a gentle fade-out (works with the screen off)."
+          "Smart search by subject (Hanukkah, birthday, army bands, an artist...): the most popular songs first, then make a playlist from all or the ticked ones.",
+          "Playlist wizard: subject, artist, audience, language, mood, era and how many songs.",
+          "In a playlist: inner search and drag to reorder."
         ]
       },
       "source": {

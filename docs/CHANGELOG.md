@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.3
+- Catalog: OS Music 0.14.0 (smart search, playlist wizard, drag reorder).
+
 ## 1.5.2
 - Catalog: OS Music 0.13.0 (sleep timer with fade-out).
 
