@@ -215,12 +215,18 @@
           "אפליקציה לשעון Wear OS שמקליטה גם בלי הטלפון"
         ],
         "en": [
-          "Workout mode with GPS, pause, screen lock and resume after a restart",
-          "Rhythm coach: a calm pulse and a breathing guide",
-          "Custom dashboard: effort, steps, distance, pace, records",
-          "Reminders, global search and weather per workout",
-          "Hebrew (default) and English, works offline",
-          "A Wear OS watch app that records even without the phone"
+          "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
+          "YouTube songs as audio: search or paste a link, no account",
+          "Smart library: folders, automatic filing by artist, favorites, most played",
+          "Songs from the phone: add your own audio files to the library",
+          "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
+          "Rename with clean suggested names, or go back to the original",
+          "A dancer and an equalizer on the player that move to the beat",
+          "Home-screen widgets: radio, mini player and library (one tap plays a shuffled mix)",
+          "A full player that keeps playing with the screen off, lock-screen controls",
+          "Bedtime fade and quick mute buttons",
+          "Smart search and a playlist wizard",
+          "Coming: MP3 conversion, scheduling"
         ]
       },
       "platforms": [
@@ -1811,11 +1817,11 @@
           "תיוג אוטומטי (יום הולדת, חגים, ילדים, סגנון...) וחיפוש בעברית ובאנגלית",
           "שינוי שם עם הצעות לשמות נקיים, וחזרה לשם המקורי",
           "רקדן ואקולייזר במסך הנגן שזזים לפי הקצב",
-          "ווידג'טים למסך הבית: רדיו ונגן קטן",
+          "ווידג'טים למסך הבית: רדיו, נגן קטן וספרייה (לחיצה אחת מנגנת מיקס מעורבב)",
           "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
-          "בדרך: המרה ל-MP3, ווידג'ט ספרייה, תזמון",
           "הנמכה הדרגתית לפני שינה וכפתורי השתקה מהירים",
-          "חיפוש חכם ואשף פלייליסטים"
+          "חיפוש חכם ואשף פלייליסטים",
+          "בדרך: המרה ל-MP3, תזמון"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1827,7 +1833,8 @@
           "A dancer and an equalizer on the player that move to the beat",
           "Home-screen widgets: radio and a mini player",
           "A full player that keeps playing with the screen off, lock-screen controls",
-          "Coming: MP3 conversion, a library widget, scheduling",
+          "Library widget: one tap plays a shuffled mix",
+          "Coming: MP3 conversion, scheduling",
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
           "YouTube songs as audio: search or paste a link, no account",
           "Smart library: folders, automatic filing by artist, favorites, most played",
@@ -1952,16 +1959,18 @@
           }
         }
       ],
-      "version": "0.15.2",
+      "version": "0.16.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "ווידג'ט חדש למסך הבית: הספרייה. לחיצה אחת מתחילה מיקס מעורבב של הכול, מועדפים, הכי מושמעים, תיקייה או רשימה",
           "תיקוני תצוגה לטלפונים קטנים ולגופן גדול: הנגן, הספרייה, החיפוש ורשימות ההשמעה מסודרים בלי חיתוך מילים. במדריך נוספו פרקים על חיפוש חכם ועל לפני שינה",
           "הנמכה לפני שינה: הקול יורד לאט ובצורה חלקה עד שקט (בוחרים כמה זמן, כמה נמוך, ומה קורה בסוף) ואז המוזיקה נעצרת",
           "כפתורי השתקה מהירים בנגן",
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "New home-screen library widget: one tap starts a shuffled mix of everything, favorites, most played, a folder or a playlist.",
           "Layout fixes for small phones and large fonts: the player, library, search and playlists no longer cut words. The guide gained smart search and bedtime chapters.",
           "Bedtime fade: the volume eases down slowly and smoothly to silence (choose how long, how low and what happens at the end), then the music stops.",
           "Quick mute buttons on the player.",

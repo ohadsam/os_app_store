@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.7
+- Catalog: OS Music 0.16.0 (library widget).
+
 ## 1.5.6
 - Catalog: OS Music 0.15.2 (small-screen layout fixes, guide chapters).
 
