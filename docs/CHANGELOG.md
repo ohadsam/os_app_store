@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.14
+- Catalog: OS Music 0.21.0 (driving mode, tag lessons, storage limit).
+
 ## 1.5.13
 - Catalog: OS Music 0.20.0 (backup and restore).
 

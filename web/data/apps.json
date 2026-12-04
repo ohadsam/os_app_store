@@ -1817,7 +1817,8 @@
           "חיפוש חכם ואשף פלייליסטים",
           "השמעות מתוזמנות עם עלייה הדרגתית של הקול",
           "גיבוי ושחזור בקובץ אחד",
-          "בדרך: המרה ל-MP3, מצב נהיגה"
+          "מצב נהיגה ומגבלת אחסון",
+          "בדרך: המרה ל-MP3"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1833,7 +1834,8 @@
           "Smart search and a playlist wizard",
           "Scheduled plays with fade-in and auto-stop",
           "Backup and restore in one file",
-          "Coming: MP3 conversion, driving mode"
+          "Driving mode and a storage limit",
+          "Coming: MP3 conversion"
         ]
       },
       "platforms": [
@@ -1946,10 +1948,11 @@
           }
         }
       ],
-      "version": "0.20.0",
+      "version": "0.21.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "מצב נהיגה עם כפתורים ענקיים, למידת תגיות לפי אמן והסרת תג לכמה שירים, ומגבלת מקום לשירים שנשמרו",
           "גיבוי ושחזור: הספרייה, הרשימות וההגדרות בקובץ אחד, למעבר לטלפון חדש",
           "השמעות מתוזמנות: תחנה, רשימה או מיקס מתחילים לבד בשעה שבחרת, עם עלייה עדינה של הקול ועצירה אוטומטית",
           "מראה חדש ורענן: רקע מדורג, אריחים צבעוניים בבית, כפתורים זוהרים, נגן וסרגל נגן קטן מעוצבים, ורשימות השמעה עם עטיפות צבעוניות",
@@ -1960,6 +1963,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Driving mode with huge buttons, tag lessons per artist, remove a tag from many songs, and a space limit for saved songs.",
           "Backup and restore: your library, playlists and settings in one file, to move to a new phone.",
           "Scheduled plays: a station, playlist or mix starts by itself at the time you choose, with a gentle fade-in and an automatic stop.",
           "A fresh new look: gradient background, colorful Home tiles, glowing buttons, a redesigned player and mini player, playlists with colorful covers.",
