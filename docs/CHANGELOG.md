@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.1
+- Catalog: ClockWise 0.5.0 (music banner for OS Music: current + next song, play/pause/skip, radio, hide switch), new permission entry "Notification access".
+
 ## 1.5.0
 - Catalog: OS Music 0.12.1 (save songs on the phone, share the file, storage screen, cleanup suggestion and archive), new storage screenshot.
 

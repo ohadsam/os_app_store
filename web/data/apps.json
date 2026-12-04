@@ -1411,7 +1411,8 @@
           "מצב שבת וחג, פרשת השבוע, ספירת העומר והתראת הדלקת נרות",
           "טיימר מרווחים (עבודה / מנוחה / סבבים), שעוני עצר וטיימרים מרובים",
           "גיבוי לקובץ, קיצורי דרך ושיתוף האפליקציה בוואטסאפ ובמייל",
-          "אריח תאריך לשעון Wear OS (קובץ APK נפרד באותו עמוד)"
+          "אריח תאריך לשעון Wear OS (קובץ APK נפרד באותו עמוד)",
+          "באנר מוזיקה קטן שמופיע כשאפליקציית OS Music מנגנת"
         ],
         "en": [
           "Flip, digital or analog clock with full transparency, and separate settings per widget",
@@ -1419,7 +1420,8 @@
           "Shabbat and Yom Tov mode, the weekly portion, Omer count and a candle-lighting alert",
           "An interval timer (work / rest / rounds), plus several stopwatches and timers",
           "Backup to a file, shortcuts, and sharing the app on WhatsApp or e-mail",
-          "A date tile for a Wear OS watch (a separate APK on the same page)"
+          "A date tile for a Wear OS watch (a separate APK on the same page)",
+          "A small music banner while OS Music plays"
         ]
       },
       "platforms": [
@@ -1437,7 +1439,7 @@
       ],
       "status": "beta",
       "released": "2026-11-19",
-      "updated": "2026-11-22",
+      "updated": "2026-12-04",
       "color": "#0b2a3c",
       "icon": "art/icons/clockwise.svg",
       "links": {
@@ -1457,21 +1459,17 @@
         }
       },
       "shots": [],
-      "version": "0.4.0",
+      "version": "0.5.0",
       "whatsNew": {
         "he": [
-          "כרטיס חדש \"היום והבא\" בלוח הבקרה: חג, מזג אוויר, שעון מעורר, אירועים, טיימרים ושקיעה / הדלקת נרות ברשימה אחת",
-          "קיצורי דרך, התראת הדלקת נרות, גיבוי לקובץ, ושיתוף האפליקציה בוואטסאפ ובמייל",
-          "אריח תאריך ומזג אוויר לשעון Wear OS",
-          "טיימר מרווחים (עבודה / מנוחה / סבבים) וקריאה ישירה של אירועים מאפליקציית \"PresentSimple\"",
-          "התראת \"השבת יצאה\", ושורת איכות אוויר / UV / אבקנים אופציונלית"
+          "באנר מוזיקה חדש בווידג'ט: כשאפליקציית OS Music מנגנת, מופיע פס קטן עם השיר הנוכחי, השיר הבא וכפתורי נגן / עצור / דלג",
+          "בשידור רדיו מוצג שם התחנה בלבד",
+          "אפשר להסתיר את הפס בהגדרות (\"באנר מוזיקה\"); דורש אישור חד-פעמי של \"גישה להתראות\" (האפליקציה לא קוראת התראות)"
         ],
         "en": [
-          "New dashboard card \"Today and next\": holiday, weather, alarm, next events, timers, special events and sunset / candle lighting in one list.",
-          "Launcher shortcuts, candle-lighting notification, backup to/from a file, upcoming events on the watch tile.",
-          "Analog dial shows the daylight arc; rain / snow over the dashboard weather card; holiday picture and style preview animate in.",
-          "Watch tile with the phone's weather and running timers (Data Layer link; read-only).",
-          "Share the app directly by WhatsApp or e-mail (next to link / APK) in Settings -> Updates."
+          "New music banner on the widget: while OS Music plays, a small bar shows the current song, the next song and play / pause / skip buttons.",
+          "For a radio broadcast it shows the station only.",
+          "Hide it in Settings (\"Music banner\"); needs a one-time \"Notification access\" approval (the app does not read your notifications)."
         ]
       },
       "source": {
@@ -1522,6 +1520,13 @@
           "why": {
             "he": "שעון הפליפ צריך להתחלף בדקה המדויקת.",
             "en": "The flip clock must change on the exact minute."
+          }
+        },
+        {
+          "id": "notification_access",
+          "why": {
+            "he": "אופציונלי: באנר המוזיקה (מה מתנגן ב-OS Music, ונגן / דלג).",
+            "en": "Optional: the music banner (what OS Music plays, and play / skip)."
           }
         },
         {
@@ -2321,6 +2326,21 @@
       "how": {
         "he": "ניתנות אוטומטית.",
         "en": "Granted automatically."
+      }
+    },
+    "notification_access": {
+      "level": "special",
+      "name": {
+        "he": "גישה להתראות (לקריאת מה שמתנגן)",
+        "en": "Notification access (to see what is playing)"
+      },
+      "what": {
+        "he": "כדי שאפליקציה אחת תוכל לראות מה מנגנת אפליקציית המוזיקה ולהציג זאת. היא לא קוראת את ההתראות שלך.",
+        "en": "So one app can see what the music app is playing and show it. It does not read your notifications."
+      },
+      "how": {
+        "he": "הגדרות ← התראות ← גישה להתראות במכשיר (או: אפליקציות ← גישה מיוחדת ← גישה להתראות) ← בוחרים את האפליקציה ומפעילים. באפליקציה עצמה יש כפתור שפותח את המסך הזה.",
+        "en": "Settings → Notifications → Device & app notifications (or Apps → Special app access → Notification access) → pick the app and turn it on. The app has a button that opens this screen."
       }
     }
   }
