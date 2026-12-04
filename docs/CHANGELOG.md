@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.16
+- Catalog: OS Music 0.22.1 (livelier look: home tiles, gradient chips).
+
 ## 1.5.15
 - Catalog: OS Music 0.22.0 (video view, Quick Settings tile).
 
