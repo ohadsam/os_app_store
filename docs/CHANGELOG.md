@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.15
+- Catalog: OS Music 0.22.0 (video view, Quick Settings tile).
+
 ## 1.5.14
 - Catalog: OS Music 0.21.0 (driving mode, tag lessons, storage limit).
 
