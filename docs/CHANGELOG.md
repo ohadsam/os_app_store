@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.0
+- Catalog: OS Music 0.12.1 (save songs on the phone, share the file, storage screen, cleanup suggestion and archive), new storage screenshot.
+
 ## 1.4.9
 - Catalog: OS Music 0.11.1 (the widget dancer dances while music plays).
 

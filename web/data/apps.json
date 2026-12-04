@@ -1808,7 +1808,7 @@
           "רקדן ואקולייזר במסך הנגן שזזים לפי הקצב",
           "ווידג'טים למסך הבית: רדיו ונגן קטן",
           "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
-          "בדרך: שמירה במכשיר וניקוי אוטומטי, ווידג'ט ספרייה, תזמון"
+          "בדרך: המרה ל-MP3, ווידג'ט ספרייה, תזמון"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1820,7 +1820,7 @@
           "A dancer and an equalizer on the player that move to the beat",
           "Home-screen widgets: radio and a mini player",
           "A full player that keeps playing with the screen off, lock-screen controls",
-          "Coming: save on the phone with automatic cleanup, a library widget, scheduling"
+          "Coming: MP3 conversion, a library widget, scheduling"
         ]
       },
       "platforms": [
@@ -1884,6 +1884,13 @@
           }
         },
         {
+          "file": "art/shots/os-music/storage-he.jpg",
+          "caption": {
+            "he": "שירים שמורים והצעת ניקוי",
+            "en": "Saved songs and cleanup suggestion"
+          }
+        },
+        {
           "file": "art/shots/os-music/now-he.jpg",
           "caption": {
             "he": "הנגן המלא עם רקדן ואקולייזר",
@@ -1926,10 +1933,11 @@
           }
         }
       ],
-      "version": "0.11.1",
+      "version": "0.12.1",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שמירת שירים בטלפון (באיכות המקור, מחכה ל-Wi-Fi), שיתוף הקובץ, מסך אחסון והצעת ניקוי חכמה עם ארכיון.",
           "התראה עם כפתורי עוצמה וסגירה והשיר הבא מתחת לשם, גם ברדיו; הרקדן בווידג'ט רוקד בזמן שמנגן.",
           "רשימות השמעה: יצירה, ערבוב, מיקס הפתעה, רשימות לפי תגיות או לפי החיפושים שלך.",
           "בחירת כמה שירים בלחיצה ארוכה ופעולה על כולם.",
@@ -1937,6 +1945,7 @@
           "בחיפוש יוטיוב: תמונה, תאריך העלאה, מיון וצמצום; תפריט לכל שיר ומהירות ועוצמה לכל שיר."
         ],
         "en": [
+          "Save songs on the phone (original quality, waits for Wi-Fi), share the file, a storage screen and a smart cleanup suggestion with an archive.",
           "A notification with volume and Close buttons and the next song under the title, for radio too; the widget dancer dances while music plays.",
           "Playlists: make, shuffle, a Surprise me mix, lists from tags or from your searches.",
           "Press and hold to select several songs and act on all of them.",
