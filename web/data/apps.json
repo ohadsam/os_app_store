@@ -1959,11 +1959,11 @@
           }
         }
       ],
-      "version": "0.17.2",
+      "version": "0.18.0",
       "status": "beta",
       "whatsNew": {
         "he": [
-          "מראה חדש ורענן: רקע מדורג, אריחים צבעוניים בבית, כפתורים זוהרים, נגן וסרגל נגן קטן מעוצבים",
+          "מראה חדש ורענן: רקע מדורג, אריחים צבעוניים בבית, כפתורים זוהרים, נגן וסרגל נגן קטן מעוצבים, ורשימות השמעה עם עטיפות צבעוניות",
           "ווידג'ט חדש למסך הבית: הספרייה. לחיצה אחת מתחילה מיקס מעורבב של הכול, מועדפים, הכי מושמעים, תיקייה או רשימה",
           "תיקוני תצוגה לטלפונים קטנים ולגופן גדול: הנגן, הספרייה, החיפוש ורשימות ההשמעה מסודרים בלי חיתוך מילים. במדריך נוספו פרקים על חיפוש חכם ועל לפני שינה",
           "הנמכה לפני שינה: הקול יורד לאט ובצורה חלקה עד שקט (בוחרים כמה זמן, כמה נמוך, ומה קורה בסוף) ואז המוזיקה נעצרת",
@@ -1971,7 +1971,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
-          "A fresh new look: gradient background, colorful Home tiles, glowing buttons, a redesigned player and mini player.",
+          "A fresh new look: gradient background, colorful Home tiles, glowing buttons, a redesigned player and mini player, playlists with colorful covers.",
           "New home-screen library widget: one tap starts a shuffled mix of everything, favorites, most played, a folder or a playlist.",
           "Layout fixes for small phones and large fonts: the player, library, search and playlists no longer cut words. The guide gained smart search and bedtime chapters.",
           "Bedtime fade: the volume eases down slowly and smoothly to silence (choose how long, how low and what happens at the end), then the music stops.",
