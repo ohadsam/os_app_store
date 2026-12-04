@@ -1722,7 +1722,7 @@
         }
       },
       "shots": [],
-      "version": "0.19.0",
+      "version": "0.18.0",
       "status": "stable",
       "whatsNew": {
         "he": [
@@ -1961,7 +1961,7 @@
           }
         }
       ],
-      "version": "0.18.0",
+      "version": "0.19.0",
       "status": "beta",
       "whatsNew": {
         "he": [
@@ -2024,6 +2024,20 @@
           "why": {
             "he": "עדכון האפליקציה מתוך האפליקציה.",
             "en": "Updating the app from inside it."
+          }
+        },
+        {
+          "id": "exact_alarms",
+          "why": {
+            "he": "כדי שהשמעה מתוזמנת תתחיל בדיוק בשעה שבחרת.",
+            "en": "So a scheduled play starts exactly at the time you chose."
+          }
+        },
+        {
+          "id": "boot",
+          "why": {
+            "he": "כדי שההשמעות המתוזמנות ימשיכו לעבוד אחרי הפעלה מחדש של הטלפון.",
+            "en": "So scheduled plays keep working after the phone restarts."
           }
         }
       ],
