@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.13
+- Catalog: OS Music 0.20.0 (backup and restore).
+
 ## 1.5.12
 - Catalog: OS Music 0.19.0 (scheduled plays). OS Music now declares exact-alarm and boot permissions.
 

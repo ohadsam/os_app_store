@@ -215,19 +215,12 @@
           "אפליקציה לשעון Wear OS שמקליטה גם בלי הטלפון"
         ],
         "en": [
-          "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
-          "YouTube songs as audio: search or paste a link, no account",
-          "Smart library: folders, automatic filing by artist, favorites, most played",
-          "Songs from the phone: add your own audio files to the library",
-          "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
-          "Rename with clean suggested names, or go back to the original",
-          "A dancer and an equalizer on the player that move to the beat",
-          "Home-screen widgets: radio, mini player and library (one tap plays a shuffled mix)",
-          "A full player that keeps playing with the screen off, lock-screen controls",
-          "Bedtime fade and quick mute buttons",
-          "Smart search and a playlist wizard",
-          "Scheduled plays with fade-in and auto-stop",
-          "Coming: MP3 conversion, backup and restore"
+          "Workout mode with GPS, pause, screen lock and resume after a restart",
+          "Rhythm coach: a calm pulse and a breathing guide",
+          "Custom dashboard: effort, steps, distance, pace, records",
+          "Reminders, global search and weather per workout",
+          "Hebrew (default) and English, works offline",
+          "A Wear OS watch app that records even without the phone"
         ]
       },
       "platforms": [
@@ -1823,7 +1816,8 @@
           "הנמכה הדרגתית לפני שינה וכפתורי השתקה מהירים",
           "חיפוש חכם ואשף פלייליסטים",
           "השמעות מתוזמנות עם עלייה הדרגתית של הקול",
-          "בדרך: המרה ל-MP3, גיבוי ושחזור"
+          "גיבוי ושחזור בקובץ אחד",
+          "בדרך: המרה ל-MP3, מצב נהיגה"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1833,22 +1827,13 @@
           "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
           "Rename with clean suggested names, or go back to the original",
           "A dancer and an equalizer on the player that move to the beat",
-          "Home-screen widgets: radio and a mini player",
+          "Home-screen widgets: radio, mini player and library (one tap plays a shuffled mix)",
           "A full player that keeps playing with the screen off, lock-screen controls",
-          "Library widget: one tap plays a shuffled mix",
-          "Coming: MP3 conversion, scheduling",
-          "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
-          "YouTube songs as audio: search or paste a link, no account",
-          "Smart library: folders, automatic filing by artist, favorites, most played",
-          "Songs from the phone: add your own audio files to the library",
-          "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
-          "Rename with clean suggested names, or go back to the original",
-          "A dancer and an equalizer on the player that move to the beat",
-          "Home-screen widgets: radio and a mini player",
-          "A full player that keeps playing with the screen off, lock-screen controls",
-          "Coming: MP3 conversion, a library widget, scheduling",
           "Bedtime fade and quick mute buttons",
-          "Smart search and a playlist wizard"
+          "Smart search and a playlist wizard",
+          "Scheduled plays with fade-in and auto-stop",
+          "Backup and restore in one file",
+          "Coming: MP3 conversion, driving mode"
         ]
       },
       "platforms": [
@@ -1961,10 +1946,11 @@
           }
         }
       ],
-      "version": "0.19.0",
+      "version": "0.20.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "גיבוי ושחזור: הספרייה, הרשימות וההגדרות בקובץ אחד, למעבר לטלפון חדש",
           "השמעות מתוזמנות: תחנה, רשימה או מיקס מתחילים לבד בשעה שבחרת, עם עלייה עדינה של הקול ועצירה אוטומטית",
           "מראה חדש ורענן: רקע מדורג, אריחים צבעוניים בבית, כפתורים זוהרים, נגן וסרגל נגן קטן מעוצבים, ורשימות השמעה עם עטיפות צבעוניות",
           "ווידג'ט חדש למסך הבית: הספרייה. לחיצה אחת מתחילה מיקס מעורבב של הכול, מועדפים, הכי מושמעים, תיקייה או רשימה",
@@ -1974,6 +1960,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Backup and restore: your library, playlists and settings in one file, to move to a new phone.",
           "Scheduled plays: a station, playlist or mix starts by itself at the time you choose, with a gentle fade-in and an automatic stop.",
           "A fresh new look: gradient background, colorful Home tiles, glowing buttons, a redesigned player and mini player, playlists with colorful covers.",
           "New home-screen library widget: one tap starts a shuffled mix of everything, favorites, most played, a folder or a playlist.",
