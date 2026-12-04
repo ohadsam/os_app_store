@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.6
+- Catalog: OS Music 0.15.2 (small-screen layout fixes, guide chapters).
+
 ## 1.5.5
 - Catalog: OS Music 0.15.1 (layout fixes for small screens and large fonts).
 
