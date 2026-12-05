@@ -1950,10 +1950,11 @@
           }
         }
       ],
-      "version": "0.22.1",
+      "version": "0.23.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "נגן חי יותר: זוהר בצבעי השיר, גדל מתוך המיני-נגן ועם עמודי קול מרקדים",
           "הצגת וידאו של שיר מיוטיוב (כבוי כברירת מחדל) וכפתור ניגון/השהיה בלוח ההתראות",
           "מצב נהיגה עם כפתורים ענקיים, למידת תגיות לפי אמן והסרת תג לכמה שירים, ומגבלת מקום לשירים שנשמרו",
           "גיבוי ושחזור: הספרייה, הרשימות וההגדרות בקובץ אחד, למעבר לטלפון חדש",
@@ -1966,6 +1967,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "A livelier player: it glows in the colours of the song, grows up out of the mini player, and has dancing sound bars",
           "Show the video of a YouTube song (off by default) and a Play / pause tile for the notification shade",
           "Driving mode with huge buttons, tag lessons per artist, remove a tag from many songs, and a space limit for saved songs.",
           "Backup and restore: your library, playlists and settings in one file, to move to a new phone.",

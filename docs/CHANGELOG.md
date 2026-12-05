@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.17
+- Catalog: OS Music 0.23.0 (song-coloured player, player grows out of the mini player, sound bars).
+
 ## 1.5.16
 - Catalog: OS Music 0.22.1 (livelier look: home tiles, gradient chips).
 
