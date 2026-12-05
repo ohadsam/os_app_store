@@ -237,7 +237,7 @@
         "free"
       ],
       "released": "2026-11-13",
-      "updated": "2026-11-28",
+      "updated": "2026-12-05",
       "color": "#0f766e",
       "icon": "art/icons/stepup.png",
       "links": {
@@ -294,24 +294,22 @@
           }
         }
       ],
-      "version": "0.37.0",
+      "version": "0.36.0",
       "status": "stable",
       "whatsNew": {
         "he": [
-          "שם האפליקציה SoundLikeIt במסך הבית, ורשימה ששמה כולל חג מקבלת את סמל החג כעטיפה",
-          "האפליקציה נקראת עכשיו SoundLikeIt (קודם OS Music): אותה אפליקציה, והעדכון מותקן מעל הקיימת",
+          "מעבר לטלפון חדש: בגיבוי לוחצים \"שלח לטלפון החדש\" ובוחרים בלוטות, Quick Share או וואטסאפ; בטלפון החדש משחזרים מהקובץ",
           "אפליקציה לשעוני Wear OS: מתחילים הליכה או ריצה מהשעון, גם בלי הטלפון; האימונים עוברים לטלפון מעצמם כשהוא קרוב.",
           "תזכורות ישיבה עם מרווח מותאם ו\"תזכירו לי בעוד 15 / 30 / 60 דק׳\", גם כשהאפליקציה סגורה.",
-          "תגיות לאימונים (לבד, עם חבר, קבוצה): סינון והשוואה בהיסטוריה, בלוח הבקרה ובהמלצות, והצעה לתייג אימון שדומה לתגית או שונה מהרגיל.",
+          "תגיות לאימונים (לבד, עם חבר, קבוצה): סינון והשוואה בהיסטוריה, בלוח הבקרה ובהמלצות.",
           "נקודת סיום ביניים עם אנרגיה, מדידה אוטומטית של הליכת השחרור אחרי ריצה, ואנימציות מצוירות לכל תרגילי החימום והשחרור."
         ],
         "en": [
-          "The SoundLikeIt name on the Home screen, and a playlist named after a holiday gets that holiday's symbol as its cover",
-          "The app is now called SoundLikeIt (formerly OS Music): the same app, and the update installs over the existing one",
+          "Move to a new phone: in Backup tap \"Send to the new phone\" and choose Bluetooth, Quick Share or WhatsApp; on the new phone restore from the file",
           "Wear OS watch app: start a walk or a run on the watch, even without the phone; workouts reach the phone by themselves when it is near.",
           "Sitting reminders with a gap you choose and \"Remind me in 15 / 30 / 60 min\", also while the app is closed.",
-          "Workout tags (alone, with a friend, a group): filter and compare in History, the dashboard and Recommendations, with a suggestion to tag a workout that looks like a tag or differs from your usual.",
-          "Interim finish points with energy, the cool-down walk measured by itself after a run, and drawn animations for every warm-up and cool-down exercise."
+          "Workout tags (alone, with a friend, a group): filter and compare in History, the dashboard and Recommendations.",
+          "A mid-way finish point with energy, automatic measuring of the cool-down walk after a run, and drawn animations for every warm-up and cool-down exercise."
         ]
       },
       "source": {
@@ -593,7 +591,7 @@
         "backup"
       ],
       "released": "2026-06-25",
-      "updated": "2026-11-23",
+      "updated": "2026-12-05",
       "color": "#2563eb",
       "icon": "art/icons/findmycar.png",
       "links": {
@@ -635,16 +633,14 @@
           }
         }
       ],
-      "version": "1.57.0",
+      "version": "1.58.0",
       "status": "stable",
       "whatsNew": {
         "he": [
-          "בדיקת עדכונים, הורדה והתקנה מתוך האפליקציה.",
-          "שיתוף האפליקציה."
+          "מעבר לטלפון חדש: בהגדרות \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים הרכבים, החניות, ההיסטוריה וההגדרות; ההרשאות מאשרים מחדש"
         ],
         "en": [
-          "Check for updates, download and install from inside the app.",
-          "Share the app."
+          "Move to a new phone: in Settings \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Vehicles, parkings, history and settings move; permissions are asked again"
         ]
       },
       "source": {
@@ -1089,7 +1085,7 @@
         "sharing"
       ],
       "released": "2026-10-17",
-      "updated": "2026-11-26",
+      "updated": "2026-12-05",
       "color": "#c2185b",
       "icon": "art/icons/special-events.svg",
       "links": {
@@ -1137,20 +1133,14 @@
           }
         }
       ],
-      "version": "0.36.0",
+      "version": "0.37.0",
       "status": "stable",
       "whatsNew": {
         "he": [
-          "תגי סוגי אירוע חדשים (עוגה, טבעות, נר זיכרון ועוד) כשלא בוחרים אייקון.",
-          "מסגרות כרטיס ברכה להדפסה (קלאסי, חגיגי, פשוט) בצבע ההדגשה שבחרתם.",
-          "הלוגו נבנה במסך הפתיחה, ואישור שליחת ברכה מונפש (מטוס נייר וסימון וי).",
-          "האנימציות נעצרות כשמכבים אנימציות במערכת."
+          "מעבר לטלפון חדש: בגיבוי ושיתוף \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים האירועים, התזכורות, הרשימות, הברכות והקבוצות"
         ],
         "en": [
-          "New event-type badges (cake, rings, memorial candle and more) when no icon is chosen.",
-          "Greeting-card frames for printing (classic, festive, simple) in your accent colour.",
-          "The logo builds itself on the welcome screen, and sending a greeting is confirmed with a paper plane and a drawn check mark.",
-          "All animations stop when system animations are turned off."
+          "Move to a new phone: in Backup and sharing \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Events, reminders, lists, greetings and groups move"
         ]
       },
       "source": {
@@ -1274,7 +1264,7 @@
         "reminders"
       ],
       "released": "2026-09-04",
-      "updated": "2026-11-23",
+      "updated": "2026-12-05",
       "color": "#5b8df6",
       "icon": "art/icons/smartring.svg",
       "links": {
@@ -1294,16 +1284,14 @@
         }
       },
       "shots": [],
-      "version": "1.15.0",
+      "version": "1.16.0",
       "status": "stable",
       "whatsNew": {
         "he": [
-          "בדיקת עדכונים, הורדה והתקנה מתוך האפליקציה, עם אימות SHA-256.",
-          "שיתוף קישור לאפליקציה."
+          "מעבר לטלפון חדש: בהגדרות \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים השעמורים והתבניות; צלילים אישיים, היסטוריה וצימוד מכשירים לא עוברים"
         ],
         "en": [
-          "Check for updates, download and install inside the app, verified with SHA-256.",
-          "Share a link to the app."
+          "Move to a new phone: in Settings \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Alarms and templates move; custom sounds, history and device pairing do not"
         ]
       },
       "source": {
@@ -1443,7 +1431,7 @@
       ],
       "status": "beta",
       "released": "2026-11-19",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "color": "#0b2a3c",
       "icon": "art/icons/clockwise.svg",
       "links": {
@@ -1463,19 +1451,15 @@
         }
       },
       "shots": [],
-      "version": "0.5.1",
+      "version": "0.6.0",
       "whatsNew": {
         "he": [
-          "אפליקציית SoundLikeIt אופציונלית: אם היא לא מותקנת, ההגדרות אומרות זאת ושום דבר לא נכשל",
-          "באנר מוזיקה חדש בווידג'ט: כשאפליקציית SoundLikeIt מנגנת, מופיע פס קטן עם השיר הנוכחי, השיר הבא וכפתורי נגן / עצור / דלג",
-          "בשידור רדיו מוצג שם התחנה בלבד",
-          "אפשר להסתיר את הפס בהגדרות (\"באנר מוזיקה\"); דורש אישור חד-פעמי של \"גישה להתראות\" (האפליקציה לא קוראת התראות)"
+          "מעבר לטלפון חדש: בגיבוי ושיתוף \"העבר לטלפון חדש\" ובוחרים בלוטות, Quick Share או וואטסאפ; בטלפון החדש \"טען גיבוי מקובץ\"",
+          "כל ההופעות של \"OS Music\" נקראות עכשיו SoundLikeIt"
         ],
         "en": [
-          "SoundLikeIt is optional: when it is not installed, Settings says so and nothing fails",
-          "New music banner on the widget: while SoundLikeIt plays, a small bar shows the current song, the next song and play / pause / skip buttons.",
-          "For a radio broadcast it shows the station only.",
-          "Hide it in Settings (\"Music banner\"); needs a one-time \"Notification access\" approval (the app does not read your notifications)."
+          "Move to a new phone: in Backup and sharing tap \"Move to a new phone\" and choose Bluetooth, Quick Share or WhatsApp; on the new phone \"Load backup from file\"",
+          "The music app is now named SoundLikeIt everywhere"
         ]
       },
       "source": {
@@ -1977,58 +1961,28 @@
           }
         }
       ],
-      "version": "0.35.0",
+      "version": "0.38.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "מעבר לטלפון חדש: בהגדרות \"שלח לטלפון החדש\" ובוחרים בלוטות, Quick Share או וואטסאפ; בטלפון החדש \"קבל מהטלפון הישן\". עוברים הרשימות, הלמידה וההגדרות; קובצי השמע עצמם לא עוברים",
+          "האפליקציה נקראת עכשיו SoundLikeIt (קודם OS Music): אותה אפליקציה, והעדכון מותקן מעל הקיימת",
           "סמלי חג מאוירים בבאנר הברכה, עטיפות מאוירות לרשימות בשמות כמו ילדים, שינה ומסיבה, ופתיחה מונפשת עם עמודי הקול של הלוגו",
           "שני רקדנים חדשים: מוצי החתולה וקלאודי הענן, בהגדרות או כחלק מהלהקה",
           "רקע הנגן נושם עם המוזיקה, הכרטיס מחליק כשהשיר מתחלף, רשימות נכנסות באנימציה ולב קופץ, צבעי רקע וזוהר לפי שעות היום",
           "כפתור מילים, להאזנה אחר כך בתפריט השיר ומסך כבוי לשינה ולנהיגת לילה",
           "מעבר חלק ועדין בין שירים, איזון עוצמת שמע, שינה עד סוף השיר או הרשימה, והחלקה בכרטיס הנגן לשיר הבא",
-          "מיקס לשעה הזו, מיקס שירי חג, \"עוד כמו זה\", מצב ילדים וזיהוי כפילויות חכם יותר",
-          "צבעי חג, תמונת השיר במסך הנעילה, ניגון בפקודה קולית, קיצורי דרך על האייקון, בדיקה שהשירים עדיין זמינים ושליחת דוח בוואטסאפ",
-          "באנר ברכה בחגים במסך הבית לפי הלוח העברי, המיני-נגן גדל לנגן המלא, ובחירה בין עמודי שמע מהמוזיקה עצמה לאנימציה שלנו",
-          "עד שלושה רקדנים בנגן, דמויות שונות או אותה דמות, ומתג בהגדרות להסתרת תמונת השיר המטושטשת",
-          "שיתוף קישור או רשימת השמעה אל SoundLikeIt, ההאזנה שלי, תור השמעה, השיר של היום, איתור כפילויות, קיצור ערב שבת, נגן אחר כך וערכת נושא לפי השעה",
-          "מסכים מחליקים פנימה לפי הכיוון שבו הולכים (קדימה או חזרה), בהיפוך לעברית",
-          "שמות לקורא מסך בתיבות הבחירה ותיקונים קטנים",
-          "נגן חי יותר: זוהר בצבעי השיר, גדל מתוך המיני-נגן ועם עמודי קול מרקדים",
-          "הצגת וידאו של שיר מיוטיוב (כבוי כברירת מחדל) וכפתור ניגון/השהיה בלוח ההתראות",
-          "מצב נהיגה עם כפתורים ענקיים, למידת תגיות לפי אמן והסרת תג לכמה שירים, ומגבלת מקום לשירים שנשמרו",
-          "גיבוי ושחזור: הספרייה, הרשימות וההגדרות בקובץ אחד, למעבר לטלפון חדש",
-          "השמעות מתוזמנות: תחנה, רשימה או מיקס מתחילים לבד בשעה שבחרת, עם עלייה עדינה של הקול ועצירה אוטומטית",
-          "מראה חדש ורענן: רקע מדורג, אריחים צבעוניים בבית, כפתורים זוהרים, נגן וסרגל נגן קטן מעוצבים, ורשימות השמעה עם עטיפות צבעוניות",
-          "ווידג'ט חדש למסך הבית: הספרייה. לחיצה אחת מתחילה מיקס מעורבב של הכול, מועדפים, הכי מושמעים, תיקייה או רשימה",
-          "תיקוני תצוגה לטלפונים קטנים ולגופן גדול: הנגן, הספרייה, החיפוש ורשימות ההשמעה מסודרים בלי חיתוך מילים. במדריך נוספו פרקים על חיפוש חכם ועל לפני שינה",
-          "הנמכה לפני שינה: הקול יורד לאט ובצורה חלקה עד שקט (בוחרים כמה זמן, כמה נמוך, ומה קורה בסוף) ואז המוזיקה נעצרת",
-          "כפתורי השתקה מהירים בנגן",
-          "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
+          "מיקס לשעה הזו, מיקס שירי חג, \"עוד כמו זה\", מצב ילדים וזיהוי כפילויות חכם יותר"
         ],
         "en": [
+          "Move to a new phone: in Settings tap \"Send to my new phone\" and choose Bluetooth, Quick Share or WhatsApp; on the new phone \"Receive from the old phone\". Your playlists, learning and settings move; the audio files themselves do not",
+          "The app is now called SoundLikeIt (formerly OS Music): the same app, and the update installs over the existing one",
           "Illustrated holiday symbols on the greeting banner, illustrated covers for playlists named Kids, Sleep, Party and more, and an animated opening with the logo's sound bars",
           "Two new dancers, Mochi the cat and Cloudy the cloud, in Settings or as part of the crew",
           "The player background breathes with the music, the card slides when the song changes, lists animate in and the heart pops, background colours and a time-of-day glow",
           "A Lyrics button, Listen later in the song menu and a screen-off look for sleeping or night driving",
           "A gentle fade between songs, even loudness, sleep until the song or list ends, and swipe the player card for the next song",
-          "A mix for this time of day, holiday song mixes, \"More like this\", Kids mode and smarter duplicate finding",
-          "Holiday colours, the song picture on the lock screen, voice play, icon shortcuts, a check that your songs are still there and sending a report on WhatsApp",
-          "A holiday greeting banner on Home (Hebrew calendar), the mini player grows into the full player, and a choice of equalizer bars from the music itself or our animation",
-          "Up to three dancers on the player, different characters or the same, and a Settings switch to hide the blurred song picture",
-          "Share a link or playlist to SoundLikeIt, My listening, a play queue, song of the day, duplicate finder, Shabbat-eve shortcut, Play next and a theme by the hour",
-          "Screens slide in the direction you are going (deeper or back), mirrored for Hebrew",
-          "Screen-reader names for the selection boxes, and a few small fixes",
-          "A livelier player: it glows in the colours of the song, grows up out of the mini player, and has dancing sound bars",
-          "Show the video of a YouTube song (off by default) and a Play / pause tile for the notification shade",
-          "Driving mode with huge buttons, tag lessons per artist, remove a tag from many songs, and a space limit for saved songs.",
-          "Backup and restore: your library, playlists and settings in one file, to move to a new phone.",
-          "Scheduled plays: a station, playlist or mix starts by itself at the time you choose, with a gentle fade-in and an automatic stop.",
-          "A fresh new look: gradient background, colorful Home tiles, glowing buttons, a redesigned player and mini player, playlists with colorful covers.",
-          "New home-screen library widget: one tap starts a shuffled mix of everything, favorites, most played, a folder or a playlist.",
-          "Layout fixes for small phones and large fonts: the player, library, search and playlists no longer cut words. The guide gained smart search and bedtime chapters.",
-          "Bedtime fade: the volume eases down slowly and smoothly to silence (choose how long, how low and what happens at the end), then the music stops.",
-          "Quick mute buttons on the player.",
-          "A phone call pauses songs and radio, and they resume by themselves afterwards."
+          "A mix for this time of day, holiday song mixes, \"More like this\", Kids mode and smarter duplicate finding"
         ]
       },
       "source": {
