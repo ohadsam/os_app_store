@@ -1917,6 +1917,13 @@
           }
         },
         {
+          "file": "art/shots/os-music/dancers-he.jpg",
+          "caption": {
+            "he": "שישה רקדנים, כולל מוצי וקלאודי החדשים",
+            "en": "Six dancers, including the new Mochi and Cloudy"
+          }
+        },
+        {
           "file": "art/shots/os-music/kids-he.jpg",
           "caption": {
             "he": "מצב ילדים: אריחים גדולים וכפתור אחד",
@@ -1959,10 +1966,11 @@
           }
         }
       ],
-      "version": "0.33.0",
+      "version": "0.34.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שני רקדנים חדשים: מוצי החתולה וקלאודי הענן, בהגדרות או כחלק מהלהקה",
           "רקע הנגן נושם עם המוזיקה, הכרטיס מחליק כשהשיר מתחלף, רשימות נכנסות באנימציה ולב קופץ, צבעי רקע וזוהר לפי שעות היום",
           "כפתור מילים, להאזנה אחר כך בתפריט השיר ומסך כבוי לשינה ולנהיגת לילה",
           "מעבר חלק ועדין בין שירים, איזון עוצמת שמע, שינה עד סוף השיר או הרשימה, והחלקה בכרטיס הנגן לשיר הבא",
@@ -1986,6 +1994,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Two new dancers, Mochi the cat and Cloudy the cloud, in Settings or as part of the crew",
           "The player background breathes with the music, the card slides when the song changes, lists animate in and the heart pops, background colours and a time-of-day glow",
           "A Lyrics button, Listen later in the song menu and a screen-off look for sleeping or night driving",
           "A gentle fade between songs, even loudness, sleep until the song or list ends, and swipe the player card for the next song",

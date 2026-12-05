@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.28
+- Catalog: OS Music 0.34.0 (new dancers Mochi and Cloudy) and a six-dancers screenshot.
+
 ## 1.5.27
 - Catalog: OS Music 0.33.0 (live player glow, card slide, list animations, background colours, lyrics, listen later, screen-off look).
 - Screenshots: OS Music shots refreshed from the app's own Paparazzi run (0.33.0), plus a Kids mode shot.
