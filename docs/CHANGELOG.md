@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.19
+- Catalog: OS Music 0.23.1 (screen-reader names for selection boxes).
+
 ## 1.5.18
 - Catalog: OS Music highlights no longer promise MP3 conversion.
 

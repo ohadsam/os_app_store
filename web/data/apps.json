@@ -1948,10 +1948,11 @@
           }
         }
       ],
-      "version": "0.23.0",
+      "version": "0.23.1",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שמות לקורא מסך בתיבות הבחירה ותיקונים קטנים",
           "נגן חי יותר: זוהר בצבעי השיר, גדל מתוך המיני-נגן ועם עמודי קול מרקדים",
           "הצגת וידאו של שיר מיוטיוב (כבוי כברירת מחדל) וכפתור ניגון/השהיה בלוח ההתראות",
           "מצב נהיגה עם כפתורים ענקיים, למידת תגיות לפי אמן והסרת תג לכמה שירים, ומגבלת מקום לשירים שנשמרו",
@@ -1965,6 +1966,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Screen-reader names for the selection boxes, and a few small fixes",
           "A livelier player: it glows in the colours of the song, grows up out of the mini player, and has dancing sound bars",
           "Show the video of a YouTube song (off by default) and a Play / pause tile for the notification shade",
           "Driving mode with huge buttons, tag lessons per artist, remove a tag from many songs, and a space limit for saved songs.",
