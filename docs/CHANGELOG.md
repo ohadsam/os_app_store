@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.20
+- Catalog: OS Music 0.23.2 (review fixes).
+
 ## 1.5.19
 - Catalog: OS Music 0.23.1 (screen-reader names for selection boxes).
 
