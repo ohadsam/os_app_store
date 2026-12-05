@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.24
+- Catalog: OS Music 0.28.0 (up to three dancers, switch to hide the blurred song picture).
+
 ## 1.5.23
 - Catalog: OS Music 0.27.0 (share-in, listening, queue, song of the day, duplicates, real navigation).
 

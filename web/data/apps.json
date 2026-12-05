@@ -1952,10 +1952,11 @@
           }
         }
       ],
-      "version": "0.27.0",
+      "version": "0.28.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "עד שלושה רקדנים בנגן, דמויות שונות או אותה דמות, ומתג בהגדרות להסתרת תמונת השיר המטושטשת",
           "שיתוף קישור או רשימת השמעה אל OS Music, ההאזנה שלי, תור השמעה, השיר של היום, איתור כפילויות, קיצור ערב שבת, נגן אחר כך וערכת נושא לפי השעה",
           "מסכים מחליקים פנימה לפי הכיוון שבו הולכים (קדימה או חזרה), בהיפוך לעברית",
           "שמות לקורא מסך בתיבות הבחירה ותיקונים קטנים",
@@ -1972,6 +1973,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Up to three dancers on the player, different characters or the same, and a Settings switch to hide the blurred song picture",
           "Share a link or playlist to OS Music, My listening, a play queue, song of the day, duplicate finder, Shabbat-eve shortcut, Play next and a theme by the hour",
           "Screens slide in the direction you are going (deeper or back), mirrored for Hebrew",
           "Screen-reader names for the selection boxes, and a few small fixes",
