@@ -294,10 +294,11 @@
           }
         }
       ],
-      "version": "0.36.0",
+      "version": "0.37.0",
       "status": "stable",
       "whatsNew": {
         "he": [
+          "שם האפליקציה SoundLikeIt במסך הבית, ורשימה ששמה כולל חג מקבלת את סמל החג כעטיפה",
           "האפליקציה נקראת עכשיו SoundLikeIt (קודם OS Music): אותה אפליקציה, והעדכון מותקן מעל הקיימת",
           "אפליקציה לשעוני Wear OS: מתחילים הליכה או ריצה מהשעון, גם בלי הטלפון; האימונים עוברים לטלפון מעצמם כשהוא קרוב.",
           "תזכורות ישיבה עם מרווח מותאם ו\"תזכירו לי בעוד 15 / 30 / 60 דק׳\", גם כשהאפליקציה סגורה.",
@@ -305,6 +306,7 @@
           "נקודת סיום ביניים עם אנרגיה, מדידה אוטומטית של הליכת השחרור אחרי ריצה, ואנימציות מצוירות לכל תרגילי החימום והשחרור."
         ],
         "en": [
+          "The SoundLikeIt name on the Home screen, and a playlist named after a holiday gets that holiday's symbol as its cover",
           "The app is now called SoundLikeIt (formerly OS Music): the same app, and the update installs over the existing one",
           "Wear OS watch app: start a walk or a run on the watch, even without the phone; workouts reach the phone by themselves when it is near.",
           "Sitting reminders with a gap you choose and \"Remind me in 15 / 30 / 60 min\", also while the app is closed.",

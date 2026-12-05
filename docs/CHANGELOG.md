@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.31
+- Catalog: SoundLikeIt 0.37.0 (wordmark on Home, holiday covers) and a refreshed Home screenshot.
+
 ## 1.5.30
 - Catalog: OS Music is now called SoundLikeIt (0.36.0); the store id, APK link and updates are unchanged; the old name stays searchable in the description.
 
