@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.25
+- Catalog: OS Music 0.29.0 (holiday banner, shared player card, equalizer source choice).
+
 ## 1.5.24
 - Catalog: OS Music 0.28.0 (up to three dancers, switch to hide the blurred song picture).
 
