@@ -1820,8 +1820,8 @@
           "השמעות מתוזמנות עם עלייה הדרגתית של הקול",
           "גיבוי ושחזור בקובץ אחד",
           "מצב נהיגה ומגבלת אחסון",
-   "וידאו לשיר מיוטיוב (כבוי כברירת מחדל) ולוח התראות: ניגון/השהיה",
-   "שיתוף קישור יוטיוב או רשימת השמעה אל האפליקציה, תור השמעה, ההאזנה שלי, השיר של היום ואיתור כפילויות"
+          "וידאו לשיר מיוטיוב (כבוי כברירת מחדל) ולוח התראות: ניגון/השהיה",
+          "שיתוף קישור יוטיוב או רשימת השמעה אל האפליקציה, תור השמעה, ההאזנה שלי, השיר של היום ואיתור כפילויות"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1838,8 +1838,8 @@
           "Scheduled plays with fade-in and auto-stop",
           "Backup and restore in one file",
           "Driving mode and a storage limit",
-   "Video for YouTube songs (off by default) and a Play / pause tile",
-   "Share a YouTube link or playlist to the app, a play queue, My listening, song of the day and a duplicate finder"
+          "Video for YouTube songs (off by default) and a Play / pause tile",
+          "Share a YouTube link or playlist to the app, a play queue, My listening, song of the day and a duplicate finder"
         ]
       },
       "platforms": [
@@ -1853,7 +1853,7 @@
         "no-account"
       ],
       "released": "2026-12-03",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "color": "#7c3aed",
       "icon": "art/icons/os-music.svg",
       "links": {
@@ -1912,8 +1912,15 @@
         {
           "file": "art/shots/os-music/now-he.jpg",
           "caption": {
-            "he": "הנגן המלא עם רקדן ואקולייזר",
-            "en": "The full player with dancer and equalizer"
+            "he": "הנגן המלא: רקדן, אקולייזר וכפתורים גדולים",
+            "en": "The full player: dancer, equalizer and big buttons"
+          }
+        },
+        {
+          "file": "art/shots/os-music/kids-he.jpg",
+          "caption": {
+            "he": "מצב ילדים: אריחים גדולים וכפתור אחד",
+            "en": "Kids mode: big tiles and one button"
           }
         },
         {
