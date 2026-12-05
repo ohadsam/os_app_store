@@ -1820,7 +1820,8 @@
           "השמעות מתוזמנות עם עלייה הדרגתית של הקול",
           "גיבוי ושחזור בקובץ אחד",
           "מצב נהיגה ומגבלת אחסון",
-   "וידאו לשיר מיוטיוב (כבוי כברירת מחדל) ולוח התראות: ניגון/השהיה"
+   "וידאו לשיר מיוטיוב (כבוי כברירת מחדל) ולוח התראות: ניגון/השהיה",
+   "שיתוף קישור יוטיוב או רשימת השמעה אל האפליקציה, תור השמעה, ההאזנה שלי, השיר של היום ואיתור כפילויות"
         ],
         "en": [
           "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
@@ -1837,7 +1838,8 @@
           "Scheduled plays with fade-in and auto-stop",
           "Backup and restore in one file",
           "Driving mode and a storage limit",
-   "Video for YouTube songs (off by default) and a Play / pause tile"
+   "Video for YouTube songs (off by default) and a Play / pause tile",
+   "Share a YouTube link or playlist to the app, a play queue, My listening, song of the day and a duplicate finder"
         ]
       },
       "platforms": [
@@ -1950,10 +1952,11 @@
           }
         }
       ],
-      "version": "0.24.0",
+      "version": "0.27.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שיתוף קישור או רשימת השמעה אל OS Music, ההאזנה שלי, תור השמעה, השיר של היום, איתור כפילויות, קיצור ערב שבת, נגן אחר כך וערכת נושא לפי השעה",
           "מסכים מחליקים פנימה לפי הכיוון שבו הולכים (קדימה או חזרה), בהיפוך לעברית",
           "שמות לקורא מסך בתיבות הבחירה ותיקונים קטנים",
           "נגן חי יותר: זוהר בצבעי השיר, גדל מתוך המיני-נגן ועם עמודי קול מרקדים",
@@ -1969,6 +1972,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Share a link or playlist to OS Music, My listening, a play queue, song of the day, duplicate finder, Shabbat-eve shortcut, Play next and a theme by the hour",
           "Screens slide in the direction you are going (deeper or back), mirrored for Hebrew",
           "Screen-reader names for the selection boxes, and a few small fixes",
           "A livelier player: it glows in the colours of the song, grows up out of the mini player, and has dancing sound bars",

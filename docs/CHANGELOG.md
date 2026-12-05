@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.23
+- Catalog: OS Music 0.27.0 (share-in, listening, queue, song of the day, duplicates, real navigation).
+
 ## 1.5.22
 - Catalog: OS Music 0.24.0 (directional screen transitions).
 
