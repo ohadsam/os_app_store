@@ -1952,10 +1952,13 @@
           }
         }
       ],
-      "version": "0.29.0",
+      "version": "0.32.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "מעבר חלק ועדין בין שירים, איזון עוצמת שמע, שינה עד סוף השיר או הרשימה, והחלקה בכרטיס הנגן לשיר הבא",
+          "מיקס לשעה הזו, מיקס שירי חג, \"עוד כמו זה\", מצב ילדים וזיהוי כפילויות חכם יותר",
+          "צבעי חג, תמונת השיר במסך הנעילה, ניגון בפקודה קולית, קיצורי דרך על האייקון, בדיקה שהשירים עדיין זמינים ושליחת דוח בוואטסאפ",
           "באנר ברכה בחגים במסך הבית לפי הלוח העברי, המיני-נגן גדל לנגן המלא, ובחירה בין עמודי שמע מהמוזיקה עצמה לאנימציה שלנו",
           "עד שלושה רקדנים בנגן, דמויות שונות או אותה דמות, ומתג בהגדרות להסתרת תמונת השיר המטושטשת",
           "שיתוף קישור או רשימת השמעה אל OS Music, ההאזנה שלי, תור השמעה, השיר של היום, איתור כפילויות, קיצור ערב שבת, נגן אחר כך וערכת נושא לפי השעה",
@@ -1974,6 +1977,9 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "A gentle fade between songs, even loudness, sleep until the song or list ends, and swipe the player card for the next song",
+          "A mix for this time of day, holiday song mixes, \"More like this\", Kids mode and smarter duplicate finding",
+          "Holiday colours, the song picture on the lock screen, voice play, icon shortcuts, a check that your songs are still there and sending a report on WhatsApp",
           "A holiday greeting banner on Home (Hebrew calendar), the mini player grows into the full player, and a choice of equalizer bars from the music itself or our animation",
           "Up to three dancers on the player, different characters or the same, and a Settings switch to hide the blurred song picture",
           "Share a link or playlist to OS Music, My listening, a play queue, song of the day, duplicate finder, Shabbat-eve shortcut, Play next and a theme by the hour",

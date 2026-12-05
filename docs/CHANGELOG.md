@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.26
+- Catalog: OS Music 0.32.0 (0.30-0.32: smooth playback, mixes, kids mode, voice and shortcuts, library health check).
+
 ## 1.5.25
 - Catalog: OS Music 0.29.0 (holiday banner, shared player card, equalizer source choice).
 
