@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.33
+- Catalog: SonRise 1.51.0 (move to a new phone).
+
 ## 1.5.32
 - Catalog: "Move to a new phone" shipped in SoundLikeIt 0.38.0, StepUp 0.36.0, ClockWise 0.6.0, Find my car 1.58.0, Special events 0.37.0 and Smart alarm clock 1.16.0.
 - Fixed my own earlier catalog mistake: the SoundLikeIt rename and version lines had been written into the StepUp entry. StepUp is back to its own notes, and SoundLikeIt carries its real version.

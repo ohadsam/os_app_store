@@ -422,7 +422,7 @@
         "free"
       ],
       "released": "2026-11-03",
-      "updated": "2026-11-12",
+      "updated": "2026-12-05",
       "color": "#f59e0b",
       "icon": "art/icons/sonrise.png",
       "links": {
@@ -465,16 +465,14 @@
           }
         }
       ],
-      "version": "1.50.0",
+      "version": "1.51.0",
       "status": "stable",
       "whatsNew": {
         "he": [
-          "כפתור \"בדיקת גרסה חדשה\" בהגדרות (באנדרואיד).",
-          "הרשאת אינטרנט חדשה, רק לכפתור הזה."
+          "מעבר לטלפון חדש: בהגדרות \"שליחה לטלפון החדש\" ובוחרים בלוטות, Nearby Share או וואטסאפ; בטלפון החדש כפתור הייבוא. עוברים השגרות, ההיסטוריה, התחושות, הדמויות וההגדרות; היומן הפרטי נשאר בטלפון הישן"
         ],
         "en": [
-          "A new \"Check for a new version\" button in Settings (Android).",
-          "A new internet permission, used only by that button."
+          "Move to a new phone: in Settings \"Send to the new phone\" and choose Bluetooth, Nearby Share or WhatsApp; on the new phone use the import button. Routines, history, feelings, avatars and settings move; the private journal stays on the old phone"
         ]
       },
       "source": {
