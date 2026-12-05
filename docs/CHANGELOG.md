@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.29
+- Catalog: OS Music 0.35.0 (illustrated holiday symbols and playlist covers, animated logo opening) and a holiday-banner screenshot.
+
 ## 1.5.28
 - Catalog: OS Music 0.34.0 (new dancers Mochi and Cloudy) and a six-dancers screenshot.
 

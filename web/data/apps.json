@@ -1882,6 +1882,13 @@
           }
         },
         {
+          "file": "art/shots/os-music/home-holiday-he.jpg",
+          "caption": {
+            "he": "ברכת חג עם סמל מאויר",
+            "en": "A holiday greeting with an illustrated symbol"
+          }
+        },
+        {
           "file": "art/shots/os-music/youtube-he.jpg",
           "caption": {
             "he": "חיפוש שירים מיוטיוב",
@@ -1966,10 +1973,11 @@
           }
         }
       ],
-      "version": "0.34.0",
+      "version": "0.35.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "סמלי חג מאוירים בבאנר הברכה, עטיפות מאוירות לרשימות בשמות כמו ילדים, שינה ומסיבה, ופתיחה מונפשת עם עמודי הקול של הלוגו",
           "שני רקדנים חדשים: מוצי החתולה וקלאודי הענן, בהגדרות או כחלק מהלהקה",
           "רקע הנגן נושם עם המוזיקה, הכרטיס מחליק כשהשיר מתחלף, רשימות נכנסות באנימציה ולב קופץ, צבעי רקע וזוהר לפי שעות היום",
           "כפתור מילים, להאזנה אחר כך בתפריט השיר ומסך כבוי לשינה ולנהיגת לילה",
@@ -1994,6 +2002,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Illustrated holiday symbols on the greeting banner, illustrated covers for playlists named Kids, Sleep, Party and more, and an animated opening with the logo's sound bars",
           "Two new dancers, Mochi the cat and Cloudy the cloud, in Settings or as part of the crew",
           "The player background breathes with the music, the card slides when the song changes, lists animate in and the heart pops, background colours and a time-of-day glow",
           "A Lyrics button, Listen later in the song menu and a screen-off look for sleeping or night driving",
