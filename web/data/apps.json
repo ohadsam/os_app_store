@@ -1952,10 +1952,12 @@
           }
         }
       ],
-      "version": "0.32.0",
+      "version": "0.33.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "רקע הנגן נושם עם המוזיקה, הכרטיס מחליק כשהשיר מתחלף, רשימות נכנסות באנימציה ולב קופץ, צבעי רקע וזוהר לפי שעות היום",
+          "כפתור מילים, להאזנה אחר כך בתפריט השיר ומסך כבוי לשינה ולנהיגת לילה",
           "מעבר חלק ועדין בין שירים, איזון עוצמת שמע, שינה עד סוף השיר או הרשימה, והחלקה בכרטיס הנגן לשיר הבא",
           "מיקס לשעה הזו, מיקס שירי חג, \"עוד כמו זה\", מצב ילדים וזיהוי כפילויות חכם יותר",
           "צבעי חג, תמונת השיר במסך הנעילה, ניגון בפקודה קולית, קיצורי דרך על האייקון, בדיקה שהשירים עדיין זמינים ושליחת דוח בוואטסאפ",
@@ -1977,6 +1979,8 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "The player background breathes with the music, the card slides when the song changes, lists animate in and the heart pops, background colours and a time-of-day glow",
+          "A Lyrics button, Listen later in the song menu and a screen-off look for sleeping or night driving",
           "A gentle fade between songs, even loudness, sleep until the song or list ends, and swipe the player card for the next song",
           "A mix for this time of day, holiday song mixes, \"More like this\", Kids mode and smarter duplicate finding",
           "Holiday colours, the song picture on the lock screen, voice play, icon shortcuts, a check that your songs are still there and sending a report on WhatsApp",

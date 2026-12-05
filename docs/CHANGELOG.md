@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.27
+- Catalog: OS Music 0.33.0 (live player glow, card slide, list animations, background colours, lyrics, listen later, screen-off look).
+
 ## 1.5.26
 - Catalog: OS Music 0.32.0 (0.30-0.32: smooth playback, mixes, kids mode, voice and shortcuts, library health check).
 
