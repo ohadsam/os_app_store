@@ -1950,10 +1950,11 @@
           }
         }
       ],
-      "version": "0.23.2",
+      "version": "0.24.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "מסכים מחליקים פנימה לפי הכיוון שבו הולכים (קדימה או חזרה), בהיפוך לעברית",
           "שמות לקורא מסך בתיבות הבחירה ותיקונים קטנים",
           "נגן חי יותר: זוהר בצבעי השיר, גדל מתוך המיני-נגן ועם עמודי קול מרקדים",
           "הצגת וידאו של שיר מיוטיוב (כבוי כברירת מחדל) וכפתור ניגון/השהיה בלוח ההתראות",
@@ -1968,6 +1969,7 @@
           "שיחה נכנסת עוצרת שירים ורדיו והם ממשיכים אוטומטית אחריה"
         ],
         "en": [
+          "Screens slide in the direction you are going (deeper or back), mirrored for Hebrew",
           "Screen-reader names for the selection boxes, and a few small fixes",
           "A livelier player: it glows in the colours of the song, grows up out of the mini player, and has dancing sound bars",
           "Show the video of a YouTube song (off by default) and a Play / pause tile for the notification shade",

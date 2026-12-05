@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.22
+- Catalog: OS Music 0.24.0 (directional screen transitions).
+
 ## 1.5.21
 - Catalog: ClockWise 0.5.1 (OS Music is optional).
 
