@@ -294,16 +294,18 @@
           }
         }
       ],
-      "version": "0.35.0",
+      "version": "0.36.0",
       "status": "stable",
       "whatsNew": {
         "he": [
+          "האפליקציה נקראת עכשיו SoundLikeIt (קודם OS Music): אותה אפליקציה, והעדכון מותקן מעל הקיימת",
           "אפליקציה לשעוני Wear OS: מתחילים הליכה או ריצה מהשעון, גם בלי הטלפון; האימונים עוברים לטלפון מעצמם כשהוא קרוב.",
           "תזכורות ישיבה עם מרווח מותאם ו\"תזכירו לי בעוד 15 / 30 / 60 דק׳\", גם כשהאפליקציה סגורה.",
           "תגיות לאימונים (לבד, עם חבר, קבוצה): סינון והשוואה בהיסטוריה, בלוח הבקרה ובהמלצות, והצעה לתייג אימון שדומה לתגית או שונה מהרגיל.",
           "נקודת סיום ביניים עם אנרגיה, מדידה אוטומטית של הליכת השחרור אחרי ריצה, ואנימציות מצוירות לכל תרגילי החימום והשחרור."
         ],
         "en": [
+          "The app is now called SoundLikeIt (formerly OS Music): the same app, and the update installs over the existing one",
           "Wear OS watch app: start a walk or a run on the watch, even without the phone; workouts reach the phone by themselves when it is near.",
           "Sitting reminders with a gap you choose and \"Remind me in 15 / 30 / 60 min\", also while the app is closed.",
           "Workout tags (alone, with a friend, a group): filter and compare in History, the dashboard and Recommendations, with a suggestion to tag a workout that looks like a tag or differs from your usual.",
@@ -1412,7 +1414,7 @@
           "טיימר מרווחים (עבודה / מנוחה / סבבים), שעוני עצר וטיימרים מרובים",
           "גיבוי לקובץ, קיצורי דרך ושיתוף האפליקציה בוואטסאפ ובמייל",
           "אריח תאריך לשעון Wear OS (קובץ APK נפרד באותו עמוד)",
-          "באנר מוזיקה קטן שמופיע כשאפליקציית OS Music מנגנת"
+          "באנר מוזיקה קטן שמופיע כשאפליקציית SoundLikeIt מנגנת"
         ],
         "en": [
           "Flip, digital or analog clock with full transparency, and separate settings per widget",
@@ -1421,7 +1423,7 @@
           "An interval timer (work / rest / rounds), plus several stopwatches and timers",
           "Backup to a file, shortcuts, and sharing the app on WhatsApp or e-mail",
           "A date tile for a Wear OS watch (a separate APK on the same page)",
-          "A small music banner while OS Music plays"
+          "A small music banner while SoundLikeIt plays"
         ]
       },
       "platforms": [
@@ -1462,14 +1464,14 @@
       "version": "0.5.1",
       "whatsNew": {
         "he": [
-          "אפליקציית OS Music אופציונלית: אם היא לא מותקנת, ההגדרות אומרות זאת ושום דבר לא נכשל",
-          "באנר מוזיקה חדש בווידג'ט: כשאפליקציית OS Music מנגנת, מופיע פס קטן עם השיר הנוכחי, השיר הבא וכפתורי נגן / עצור / דלג",
+          "אפליקציית SoundLikeIt אופציונלית: אם היא לא מותקנת, ההגדרות אומרות זאת ושום דבר לא נכשל",
+          "באנר מוזיקה חדש בווידג'ט: כשאפליקציית SoundLikeIt מנגנת, מופיע פס קטן עם השיר הנוכחי, השיר הבא וכפתורי נגן / עצור / דלג",
           "בשידור רדיו מוצג שם התחנה בלבד",
           "אפשר להסתיר את הפס בהגדרות (\"באנר מוזיקה\"); דורש אישור חד-פעמי של \"גישה להתראות\" (האפליקציה לא קוראת התראות)"
         ],
         "en": [
-          "OS Music is optional: when it is not installed, Settings says so and nothing fails",
-          "New music banner on the widget: while OS Music plays, a small bar shows the current song, the next song and play / pause / skip buttons.",
+          "SoundLikeIt is optional: when it is not installed, Settings says so and nothing fails",
+          "New music banner on the widget: while SoundLikeIt plays, a small bar shows the current song, the next song and play / pause / skip buttons.",
           "For a radio broadcast it shows the station only.",
           "Hide it in Settings (\"Music banner\"); needs a one-time \"Notification access\" approval (the app does not read your notifications)."
         ]
@@ -1527,8 +1529,8 @@
         {
           "id": "notification_access",
           "why": {
-            "he": "אופציונלי: באנר המוזיקה (מה מתנגן ב-OS Music, ונגן / דלג).",
-            "en": "Optional: the music banner (what OS Music plays, and play / skip)."
+            "he": "אופציונלי: באנר המוזיקה (מה מתנגן ב-SoundLikeIt, ונגן / דלג).",
+            "en": "Optional: the music banner (what SoundLikeIt plays, and play / skip)."
           }
         },
         {
@@ -1793,16 +1795,16 @@
     {
       "id": "os-music",
       "name": {
-        "he": "OS Music",
-        "en": "OS Music"
+        "he": "SoundLikeIt",
+        "en": "SoundLikeIt"
       },
       "tagline": {
         "he": "רדיו, שירים מיוטיוב וספרייה חכמה באפליקציית נגן אחת",
         "en": "Radio, YouTube songs and a smart library in one music player"
       },
       "description": {
-        "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לשימוש אישי: תחנות רדיו ושירים מיוטיוב כאודיו, ספרייה חכמה עם תיוגים, וידג׳טים והשמעה מתוזמנת. הגרסה הנוכחית היא השלד הראשון: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף. עוד יכולות מגיעות בעדכונים.",
-        "en": "A native Android app (Kotlin + Compose) for personal use: radio stations and YouTube songs as audio, a smart tagged library, widgets and scheduled playback. The current version is the first skeleton: Hebrew and English, a guide, in-app updates and sharing. More arrives in updates."
+        "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לשימוש אישי: תחנות רדיו ושירים מיוטיוב כאודיו, ספרייה חכמה עם תיוגים, וידג׳טים והשמעה מתוזמנת. הגרסה הנוכחית היא השלד הראשון: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף. עוד יכולות מגיעות בעדכונים. (לשעבר OS Music)",
+        "en": "A native Android app (Kotlin + Compose) for personal use: radio stations and YouTube songs as audio, a smart tagged library, widgets and scheduled playback. The current version is the first skeleton: Hebrew and English, a guide, in-app updates and sharing. More arrives in updates. (formerly OS Music)"
       },
       "highlights": {
         "he": [
@@ -1986,7 +1988,7 @@
           "צבעי חג, תמונת השיר במסך הנעילה, ניגון בפקודה קולית, קיצורי דרך על האייקון, בדיקה שהשירים עדיין זמינים ושליחת דוח בוואטסאפ",
           "באנר ברכה בחגים במסך הבית לפי הלוח העברי, המיני-נגן גדל לנגן המלא, ובחירה בין עמודי שמע מהמוזיקה עצמה לאנימציה שלנו",
           "עד שלושה רקדנים בנגן, דמויות שונות או אותה דמות, ומתג בהגדרות להסתרת תמונת השיר המטושטשת",
-          "שיתוף קישור או רשימת השמעה אל OS Music, ההאזנה שלי, תור השמעה, השיר של היום, איתור כפילויות, קיצור ערב שבת, נגן אחר כך וערכת נושא לפי השעה",
+          "שיתוף קישור או רשימת השמעה אל SoundLikeIt, ההאזנה שלי, תור השמעה, השיר של היום, איתור כפילויות, קיצור ערב שבת, נגן אחר כך וערכת נושא לפי השעה",
           "מסכים מחליקים פנימה לפי הכיוון שבו הולכים (קדימה או חזרה), בהיפוך לעברית",
           "שמות לקורא מסך בתיבות הבחירה ותיקונים קטנים",
           "נגן חי יותר: זוהר בצבעי השיר, גדל מתוך המיני-נגן ועם עמודי קול מרקדים",
@@ -2011,7 +2013,7 @@
           "Holiday colours, the song picture on the lock screen, voice play, icon shortcuts, a check that your songs are still there and sending a report on WhatsApp",
           "A holiday greeting banner on Home (Hebrew calendar), the mini player grows into the full player, and a choice of equalizer bars from the music itself or our animation",
           "Up to three dancers on the player, different characters or the same, and a Settings switch to hide the blurred song picture",
-          "Share a link or playlist to OS Music, My listening, a play queue, song of the day, duplicate finder, Shabbat-eve shortcut, Play next and a theme by the hour",
+          "Share a link or playlist to SoundLikeIt, My listening, a play queue, song of the day, duplicate finder, Shabbat-eve shortcut, Play next and a theme by the hour",
           "Screens slide in the direction you are going (deeper or back), mirrored for Hebrew",
           "Screen-reader names for the selection boxes, and a few small fixes",
           "A livelier player: it glows in the colours of the song, grows up out of the mini player, and has dancing sound bars",

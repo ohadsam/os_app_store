@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.30
+- Catalog: OS Music is now called SoundLikeIt (0.36.0); the store id, APK link and updates are unchanged; the old name stays searchable in the description.
+
 ## 1.5.29
 - Catalog: OS Music 0.35.0 (illustrated holiday symbols and playlist covers, animated logo opening) and a holiday-banner screenshot.
 
