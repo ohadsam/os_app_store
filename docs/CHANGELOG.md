@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.21
+- Catalog: ClockWise 0.5.1 (OS Music is optional).
+
 ## 1.5.20
 - Catalog: OS Music 0.23.2 (review fixes).
 

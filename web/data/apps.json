@@ -1459,14 +1459,16 @@
         }
       },
       "shots": [],
-      "version": "0.5.0",
+      "version": "0.5.1",
       "whatsNew": {
         "he": [
+          "אפליקציית OS Music אופציונלית: אם היא לא מותקנת, ההגדרות אומרות זאת ושום דבר לא נכשל",
           "באנר מוזיקה חדש בווידג'ט: כשאפליקציית OS Music מנגנת, מופיע פס קטן עם השיר הנוכחי, השיר הבא וכפתורי נגן / עצור / דלג",
           "בשידור רדיו מוצג שם התחנה בלבד",
           "אפשר להסתיר את הפס בהגדרות (\"באנר מוזיקה\"); דורש אישור חד-פעמי של \"גישה להתראות\" (האפליקציה לא קוראת התראות)"
         ],
         "en": [
+          "OS Music is optional: when it is not installed, Settings says so and nothing fails",
           "New music banner on the widget: while OS Music plays, a small bar shows the current song, the next song and play / pause / skip buttons.",
           "For a radio broadcast it shows the station only.",
           "Hide it in Settings (\"Music banner\"); needs a one-time \"Notification access\" approval (the app does not read your notifications)."
