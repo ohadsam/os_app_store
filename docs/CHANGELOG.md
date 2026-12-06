@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.37
+- Catalog: SoundLikeIt 0.39.2 (16 playlist covers redrawn).
+
 ## 1.5.36
 - Catalog: SoundLikeIt 0.39.1 (five holiday symbols redrawn).
 
