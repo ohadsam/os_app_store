@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.47
+- Catalog: SoundLikeIt 0.49.0 (forgotten songs cleanup).
+
 ## 1.5.46
 - Catalog: SoundLikeIt 0.48.0 (big widget).
 
