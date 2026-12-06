@@ -1959,10 +1959,11 @@
           }
         }
       ],
-      "version": "0.45.0",
+      "version": "0.46.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "תור שמתאים לרגע: שינה, נהיגה או שבת בלחיצה",
           "השנה שלך: כרטיס בהאזנה שלי עם השירים, סוגי המוזיקה והרקדן האהוב",
           "שיתוף שיר ככרטיס תמונה (שיר, עטיפה ורקדן) לוואטסאפ",
           "מילים חיות בנגן: המילים עוקבות אחרי השיר (אתם בוחרים להפעיל)",
@@ -1971,10 +1972,10 @@
           "בתיבות החיפוש יש X לניקוי הטקסט ומיקרופון כדי להגיד את שם השיר",
           "מסך היסטוריה בבית עם כל מה שהשמעתם וחיפשתם",
           "מסך החיפוש ביוטיוב מתקפל בגלילה כדי לתת יותר מקום לתוצאות",
-          "הרקדנים מגיבים לשיר: רגוע מתנדנד, מסיבה משתולל, ושקט עוצר אותם",
-          "מיקס לפי שעות היום עובד גם בלי היסטוריה"
+          "הרקדנים מגיבים לשיר: רגוע מתנדנד, מסיבה משתולל, ושקט עוצר אותם"
         ],
         "en": [
+          "A queue that fits the moment: Sleep, Driving or Shabbat in one tap",
           "Your year: a card in My listening with your songs, kinds of music and favourite dancer",
           "Share a song as a picture card (song, artwork and a dancer) to WhatsApp",
           "Live lyrics on the player: the words follow the song (you choose to turn it on)",
@@ -1983,8 +1984,7 @@
           "Search boxes have an X to clear the text and a microphone to say the song name",
           "A History screen on Home with everything you played and searched",
           "The YouTube search folds away as you scroll so results get more room",
-          "The dancers react to the song: calm sways, party goes wild, silence pauses them",
-          "The time-of-day mix works even without history"
+          "The dancers react to the song: calm sways, party goes wild, silence pauses them"
         ]
       },
       "source": {
