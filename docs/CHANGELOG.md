@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.45
+- Catalog: SoundLikeIt 0.47.0 (more like this, say a song).
+
 ## 1.5.44
 - Catalog: SoundLikeIt 0.46.0 (context queue).
 
