@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.46
+- Catalog: SoundLikeIt 0.48.0 (big widget).
+
 ## 1.5.45
 - Catalog: SoundLikeIt 0.47.0 (more like this, say a song).
 
