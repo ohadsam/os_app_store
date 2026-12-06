@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.39
+- Catalog: SoundLikeIt 0.41.1 (Hebrew texts fix, search X and voice, History screen, foldable search, dancers react to the song).
+
 ## 1.5.38
 - Catalog: SoundLikeIt 0.40.0 (designed wordmark; round-5 art complete).
 
