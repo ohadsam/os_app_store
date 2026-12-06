@@ -1959,10 +1959,11 @@
           }
         }
       ],
-      "version": "0.41.1",
+      "version": "0.42.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "להתעורר עם שיר: צלצול מתעורר עולה בהדרגה ושיר לכניסת שבת בלוח הזמנים",
           "תוקן: העברית מופיעה עכשיו בכל הטקסטים, לא רק בכיוון",
           "בתיבות החיפוש יש X לניקוי הטקסט ומיקרופון כדי להגיד את שם השיר",
           "מסך היסטוריה בבית עם כל מה שהשמעתם וחיפשתם",
@@ -1971,11 +1972,10 @@
           "מיקס לפי שעות היום עובד גם בלי היסטוריה",
           "לוגו כתוב מעוצב חדש במסך הבית",
           "עטיפות הרשימות מצוירות מחדש, חדות וצבעוניות יותר",
-          "סמלי פורים, פסח, יום העצמאות, ל״ג בעומר ושבועות מצוירים מחדש",
-          "Cloudy רוקד חד יותר: ריקוד, שירה, חגיגה ותנוחות מצוירים מחדש",
-          "Mochi רוקד חד ובגודל אחיד יותר (ריקוד נינוח וריקוד נלהב חדשים)"
+          "סמלי פורים, פסח, יום העצמאות, ל״ג בעומר ושבועות מצוירים מחדש"
         ],
         "en": [
+          "Wake up to a song: a rising wake-up call and a Friday Shabbat song in Schedule",
           "Fixed: Hebrew now shows in all the texts, not only the direction",
           "Search boxes have an X to clear the text and a microphone to say the song name",
           "A History screen on Home with everything you played and searched",
@@ -1984,9 +1984,7 @@
           "The time-of-day mix works even without history",
           "A new designed SoundLikeIt wordmark on Home",
           "The playlist covers are redrawn, crisper and more colourful",
-          "New holiday symbols for Purim, Pesach, Independence Day, Lag BaOmer and Shavuot",
-          "Cloudy is crisper: idle, singing, celebration and poses redrawn",
-          "Mochi dances crisper and at one size (new sway and new lively dance)"
+          "New holiday symbols for Purim, Pesach, Independence Day, Lag BaOmer and Shavuot"
         ]
       },
       "source": {

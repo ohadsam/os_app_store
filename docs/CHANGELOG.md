@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.40
+- Catalog: SoundLikeIt 0.42.0 (song alarm and Shabbat song).
+
 ## 1.5.39
 - Catalog: SoundLikeIt 0.41.1 (Hebrew texts fix, search X and voice, History screen, foldable search, dancers react to the song).
 
