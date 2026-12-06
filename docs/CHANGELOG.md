@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.41
+- Catalog: SoundLikeIt 0.43.0 (live lyrics, opt-in).
+
 ## 1.5.40
 - Catalog: SoundLikeIt 0.42.0 (song alarm and Shabbat song).
 

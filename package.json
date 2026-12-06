@@ -1,6 +1,6 @@
 {
   "name": "os-app-store",
-  "version": "1.5.40",
+  "version": "1.5.41",
   "private": true,
   "type": "module",
   "description": "OS APPs & Downs - the app store PWA",
