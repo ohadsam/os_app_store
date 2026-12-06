@@ -1959,10 +1959,11 @@
           }
         }
       ],
-      "version": "0.43.0",
+      "version": "0.44.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שיתוף שיר ככרטיס תמונה (שיר, עטיפה ורקדן) לוואטסאפ",
           "מילים חיות בנגן: המילים עוקבות אחרי השיר (אתם בוחרים להפעיל)",
           "להתעורר עם שיר: צלצול מתעורר עולה בהדרגה ושיר לכניסת שבת בלוח הזמנים",
           "תוקן: העברית מופיעה עכשיו בכל הטקסטים, לא רק בכיוון",
@@ -1971,10 +1972,10 @@
           "מסך החיפוש ביוטיוב מתקפל בגלילה כדי לתת יותר מקום לתוצאות",
           "הרקדנים מגיבים לשיר: רגוע מתנדנד, מסיבה משתולל, ושקט עוצר אותם",
           "מיקס לפי שעות היום עובד גם בלי היסטוריה",
-          "לוגו כתוב מעוצב חדש במסך הבית",
-          "עטיפות הרשימות מצוירות מחדש, חדות וצבעוניות יותר"
+          "לוגו כתוב מעוצב חדש במסך הבית"
         ],
         "en": [
+          "Share a song as a picture card (song, artwork and a dancer) to WhatsApp",
           "Live lyrics on the player: the words follow the song (you choose to turn it on)",
           "Wake up to a song: a rising wake-up call and a Friday Shabbat song in Schedule",
           "Fixed: Hebrew now shows in all the texts, not only the direction",
@@ -1983,8 +1984,7 @@
           "The YouTube search folds away as you scroll so results get more room",
           "The dancers react to the song: calm sways, party goes wild, silence pauses them",
           "The time-of-day mix works even without history",
-          "A new designed SoundLikeIt wordmark on Home",
-          "The playlist covers are redrawn, crisper and more colourful"
+          "A new designed SoundLikeIt wordmark on Home"
         ]
       },
       "source": {

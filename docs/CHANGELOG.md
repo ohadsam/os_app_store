@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.42
+- Catalog: SoundLikeIt 0.44.0 (share card).
+
 ## 1.5.41
 - Catalog: SoundLikeIt 0.43.0 (live lyrics, opt-in).
 
