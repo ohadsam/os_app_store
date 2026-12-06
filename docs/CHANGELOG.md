@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.38
+- Catalog: SoundLikeIt 0.40.0 (designed wordmark; round-5 art complete).
+
 ## 1.5.37
 - Catalog: SoundLikeIt 0.39.2 (16 playlist covers redrawn).
 

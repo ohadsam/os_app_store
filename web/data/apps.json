@@ -1959,10 +1959,11 @@
           }
         }
       ],
-      "version": "0.39.2",
+      "version": "0.40.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "לוגו כתוב מעוצב חדש במסך הבית",
           "עטיפות הרשימות מצוירות מחדש, חדות וצבעוניות יותר",
           "סמלי פורים, פסח, יום העצמאות, ל״ג בעומר ושבועות מצוירים מחדש",
           "Cloudy רוקד חד יותר: ריקוד, שירה, חגיגה ותנוחות מצוירים מחדש",
@@ -1977,6 +1978,7 @@
           "מיקס לשעה הזו, מיקס שירי חג, \"עוד כמו זה\", מצב ילדים וזיהוי כפילויות חכם יותר"
         ],
         "en": [
+          "A new designed SoundLikeIt wordmark on Home",
           "The playlist covers are redrawn, crisper and more colourful",
           "New holiday symbols for Purim, Pesach, Independence Day, Lag BaOmer and Shavuot",
           "Cloudy is crisper: idle, singing, celebration and poses redrawn",
