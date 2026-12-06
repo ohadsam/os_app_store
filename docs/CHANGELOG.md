@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.43
+- Catalog: SoundLikeIt 0.45.0 (your year).
+
 ## 1.5.42
 - Catalog: SoundLikeIt 0.44.0 (share card).
 
