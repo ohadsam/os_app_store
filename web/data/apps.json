@@ -1959,10 +1959,11 @@
           }
         }
       ],
-      "version": "0.49.0",
+      "version": "0.50.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "גיבוי שבועי אוטומטי לתיקייה שבחרתם (בהגדרות)",
           "באחסון: מציאת שירים שלא הושמעו יותר משנה והצעה להסיר אותם אחרי אישור",
           "וידג׳ט נגן גדול חדש עם רקדן גדול, השיר והשיר הבא",
           "עוד כמו זה לכל שיר ומיקרופון אמור שיר בנגן (הבא, חזור, עצור או שם שיר)",
@@ -1971,10 +1972,10 @@
           "שיתוף שיר ככרטיס תמונה (שיר, עטיפה ורקדן) לוואטסאפ",
           "מילים חיות בנגן: המילים עוקבות אחרי השיר (אתם בוחרים להפעיל)",
           "להתעורר עם שיר: צלצול מתעורר עולה בהדרגה ושיר לכניסת שבת בלוח הזמנים",
-          "תוקן: העברית מופיעה עכשיו בכל הטקסטים, לא רק בכיוון",
-          "בתיבות החיפוש יש X לניקוי הטקסט ומיקרופון כדי להגיד את שם השיר"
+          "תוקן: העברית מופיעה עכשיו בכל הטקסטים, לא רק בכיוון"
         ],
         "en": [
+          "Weekly automatic backup to a folder you choose (Settings)",
           "Storage now finds songs not played for over a year and offers to remove them after you confirm",
           "A new big player widget with a big dancer, the song and the next song",
           "More like this for any song and a Say a song microphone on the player (next, back, pause or a song name)",
@@ -1983,8 +1984,7 @@
           "Share a song as a picture card (song, artwork and a dancer) to WhatsApp",
           "Live lyrics on the player: the words follow the song (you choose to turn it on)",
           "Wake up to a song: a rising wake-up call and a Friday Shabbat song in Schedule",
-          "Fixed: Hebrew now shows in all the texts, not only the direction",
-          "Search boxes have an X to clear the text and a microphone to say the song name"
+          "Fixed: Hebrew now shows in all the texts, not only the direction"
         ]
       },
       "source": {
