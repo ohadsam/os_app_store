@@ -1959,10 +1959,11 @@
           }
         }
       ],
-      "version": "0.38.1",
+      "version": "0.39.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "Cloudy רוקד חד יותר: ריקוד, שירה, חגיגה ותנוחות מצוירים מחדש",
           "Mochi רוקד חד ובגודל אחיד יותר (ריקוד נינוח וריקוד נלהב חדשים)",
           "מעבר לטלפון חדש: בהגדרות \"שלח לטלפון החדש\" ובוחרים בלוטות, Quick Share או וואטסאפ; בטלפון החדש \"קבל מהטלפון הישן\". עוברים הרשימות, הלמידה וההגדרות; קובצי השמע עצמם לא עוברים",
           "האפליקציה נקראת עכשיו SoundLikeIt (קודם OS Music): אותה אפליקציה, והעדכון מותקן מעל הקיימת",
@@ -1974,6 +1975,7 @@
           "מיקס לשעה הזו, מיקס שירי חג, \"עוד כמו זה\", מצב ילדים וזיהוי כפילויות חכם יותר"
         ],
         "en": [
+          "Cloudy is crisper: idle, singing, celebration and poses redrawn",
           "Mochi dances crisper and at one size (new sway and new lively dance)",
           "Move to a new phone: in Settings tap \"Send to my new phone\" and choose Bluetooth, Quick Share or WhatsApp; on the new phone \"Receive from the old phone\". Your playlists, learning and settings move; the audio files themselves do not",
           "The app is now called SoundLikeIt (formerly OS Music): the same app, and the update installs over the existing one",

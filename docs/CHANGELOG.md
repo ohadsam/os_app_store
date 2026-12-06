@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.35
+- Catalog: SoundLikeIt 0.39.0 (Cloudy redrawn).
+
 ## 1.5.34
 - Catalog: SoundLikeIt 0.38.1 (Mochi sway and hype redrawn).
 
