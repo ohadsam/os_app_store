@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.36
+- Catalog: SoundLikeIt 0.39.1 (five holiday symbols redrawn).
+
 ## 1.5.35
 - Catalog: SoundLikeIt 0.39.0 (Cloudy redrawn).
 
