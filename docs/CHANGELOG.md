@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.56
+- Catalog: SoundLikeIt 0.61.0 (auto update offer, review suggested songs, shuffle everywhere).
+
 ## 1.5.55
 - Catalog: SoundLikeIt 0.59.0 (queue drag, continue playlist).
 
