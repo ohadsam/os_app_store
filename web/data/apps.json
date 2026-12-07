@@ -1959,10 +1959,12 @@
           }
         }
       ],
-      "version": "0.58.0",
+      "version": "0.59.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "גרירת שירים בתור ההשמעה",
+          "המשך של כל רשימת ההשמעה שהשמעת",
           "מצב נהיגה משודרג: כפתורים ענקיים, מסך דלוק, עמעום, החלקה",
           "גודל טקסט וניגודיות חזקה בהגדרות",
           "ביטול אחרי מחיקה ושמירת התור כרשימה",
@@ -1971,15 +1973,11 @@
           "שירה בציבור עם מילים ענקיות וחיפוש קריוקי",
           "שליחת שיר או רשימה למכשיר קרוב בבלוטות או Quick Share",
           "תפריט הצעות במסך הבית",
-          "אשף רשימות: כמה נושאים, עוד שירים, השמעה חד פעמית",
-          "הצעות דברים דומים: אותו אמן, אמנים דומים, סגנון, מצב רוח ונושא - בנגן, בתפריט השיר, ברשימות ובחיפוש",
-          "שירים שנעלמו מיוטיוב אפשר להחליף בגרסה אחרת בלחיצה (באחסון)",
-          "גיבוי שבועי אוטומטי לתיקייה שבחרתם (בהגדרות)",
-          "באחסון: מציאת שירים שלא הושמעו יותר משנה והצעה להסיר אותם אחרי אישור",
-          "וידג׳ט נגן גדול חדש עם רקדן גדול, השיר והשיר הבא",
-          "עוד כמו זה לכל שיר ומיקרופון אמור שיר בנגן (הבא, חזור, עצור או שם שיר)"
+          "אשף רשימות: כמה נושאים, עוד שירים, השמעה חד פעמית"
         ],
         "en": [
+          "Drag songs in the play queue",
+          "Continue the whole playlist you were playing",
           "Driving mode v2: huge buttons, screen on, dim, swipe",
           "Text size and strong contrast in Settings",
           "Undo after deleting and save the queue as a playlist",
@@ -1988,13 +1986,7 @@
           "Sing along with huge lyrics and karaoke search",
           "Send a song or playlist to a nearby phone with Bluetooth or Quick Share",
           "A Suggestions menu on Home",
-          "Playlist wizard: several subjects, find more songs, play once",
-          "Similar-things chips: same artist, similar artists, style, mood and topic - in the player, song menu, playlists and search",
-          "Songs that disappeared from YouTube can be replaced by another version in one tap (Storage)",
-          "Weekly automatic backup to a folder you choose (Settings)",
-          "Storage now finds songs not played for over a year and offers to remove them after you confirm",
-          "A new big player widget with a big dancer, the song and the next song",
-          "More like this for any song and a Say a song microphone on the player (next, back, pause or a song name)"
+          "Playlist wizard: several subjects, find more songs, play once"
         ]
       },
       "source": {

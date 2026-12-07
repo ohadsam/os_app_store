@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.55
+- Catalog: SoundLikeIt 0.59.0 (queue drag, continue playlist).
+
 ## 1.5.54
 - Catalog: SoundLikeIt 0.58.0 (driving v2, accessibility, undo, easy mode, sing along).
 
