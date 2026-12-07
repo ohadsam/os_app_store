@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.57
+- Catalog: SoundLikeIt 0.62.0 (widget fixes, fold-away buttons).
+
 ## 1.5.56
 - Catalog: SoundLikeIt 0.61.0 (auto update offer, review suggested songs, shuffle everywhere).
 

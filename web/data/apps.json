@@ -1959,10 +1959,12 @@
           }
         }
       ],
-      "version": "0.61.0",
+      "version": "0.62.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "לחיצה על ווידג׳ט פותחת את האפליקציה, ובווידג׳ט הגדול כפתור לבחירת רשימת השמעה",
+          "אפשר להסתיר את הכפתורים במסך בחירת השירים",
           "צפייה ובחירת שירים בהצעות, ערבוב בכל רשימה, והאפליקציה מזהה לבד גרסה חדשה ומציעה להתקין",
           "גרירה בתור והמשך רשימה שלמה",
           "גרירת שירים בתור ההשמעה",
@@ -1971,11 +1973,11 @@
           "גודל טקסט וניגודיות חזקה בהגדרות",
           "ביטול אחרי מחיקה ושמירת התור כרשימה",
           "חיפוש אחד לכול עם חיפוש ביוטיוב",
-          "מצב קל לבית עם שישה כפתורים",
-          "שירה בציבור עם מילים ענקיות וחיפוש קריוקי",
-          "שליחת שיר או רשימה למכשיר קרוב בבלוטות או Quick Share"
+          "מצב קל לבית עם שישה כפתורים"
         ],
         "en": [
+          "Tapping a widget opens the app, and the big widget has a button to pick a playlist",
+          "Hide the buttons on the song-choosing screen",
           "View and choose songs in suggestions, shuffle everywhere, and the app finds a new version by itself and offers to install it",
           "Drag in the queue and continue a whole playlist",
           "Drag songs in the play queue",
@@ -1984,9 +1986,7 @@
           "Text size and strong contrast in Settings",
           "Undo after deleting and save the queue as a playlist",
           "One search box for everything, with YouTube",
-          "Easy mode with six big buttons",
-          "Sing along with huge lyrics and karaoke search",
-          "Send a song or playlist to a nearby phone with Bluetooth or Quick Share"
+          "Easy mode with six big buttons"
         ]
       },
       "source": {
