@@ -25,3 +25,6 @@ The Settings tab sets the language (Hebrew is the default, English is available)
 
 ## What's new in all apps
 On the store front, next to "Recently updated", tap **All news** to see the latest changes of every app in one list. **Send to family** opens WhatsApp with a ready message (app name, version, a few notes and the app link).
+
+## New phone kit
+Settings > **Open the kit** walks you through moving to a new phone: save a backup in each app, install the store and the apps on the new phone, restore, and tick each app as you go. Apps cannot read each other's settings, so each one is restored from its own backup.

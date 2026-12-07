@@ -101,3 +101,9 @@ test('news feed: newest first, skips apps without notes, family message has name
   const m = updateMessage(cat.apps[1], 'he', (k, v) => `${k}|${v.name}|${v.v}|${v.notes}|${v.url}`);
   assert.match(m, /b\|1\.0\|• y\n• z\|.*#\/app\/b/);
 });
+
+import { kitApps } from '../../web/js/ui/phone.js';
+test('phone kit lists installable apps only', () => {
+  const a = { id: 'a', platforms: ['android'], apk: { state: 'direct' }, links: { web: null } }, b = { id: 'b', platforms: ['android'], apk: { state: 'none' }, links: { web: null } }, c = { id: 'c', platforms: ['web'], apk: { state: 'none' }, links: { web: 'https://x.test' } };
+  assert.deepEqual(kitApps({ apps: [a, b, c] }).map((x) => x.id), ['a', 'c']);
+});

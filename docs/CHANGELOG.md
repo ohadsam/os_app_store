@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.51
+- New "New phone kit" page (`#/phone`, from Settings): old-phone / new-phone steps, a per-app installed tick list, and an honest note that apps cannot share settings.
+
 ## 1.5.50
 - New "What's new in all apps" page (`#/news`, link next to "Recently updated"): every app's latest notes, newest first, with a one-tap WhatsApp message to the family.
 
