@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.49
+- Catalog: SoundLikeIt 0.51.0 (replace gone songs).
+
 ## 1.5.48
 - Catalog: SoundLikeIt 0.50.0 (weekly auto-backup).
 
