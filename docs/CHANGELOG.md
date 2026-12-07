@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.54
+- Catalog: SoundLikeIt 0.58.0 (driving v2, accessibility, undo, easy mode, sing along).
+
 ## 1.5.53
 - Catalog: SoundLikeIt 0.55.0 (suggestions menu, wizard options, send to nearby phone).
 
