@@ -1959,10 +1959,11 @@
           }
         }
       ],
-      "version": "0.51.0",
+      "version": "0.52.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "הצעות דברים דומים: אותו אמן, אמנים דומים, סגנון, מצב רוח ונושא - בנגן, בתפריט השיר, ברשימות ובחיפוש",
           "שירים שנעלמו מיוטיוב אפשר להחליף בגרסה אחרת בלחיצה (באחסון)",
           "גיבוי שבועי אוטומטי לתיקייה שבחרתם (בהגדרות)",
           "באחסון: מציאת שירים שלא הושמעו יותר משנה והצעה להסיר אותם אחרי אישור",
@@ -1971,10 +1972,10 @@
           "תור שמתאים לרגע: שינה, נהיגה או שבת בלחיצה",
           "השנה שלך: כרטיס בהאזנה שלי עם השירים, סוגי המוזיקה והרקדן האהוב",
           "שיתוף שיר ככרטיס תמונה (שיר, עטיפה ורקדן) לוואטסאפ",
-          "מילים חיות בנגן: המילים עוקבות אחרי השיר (אתם בוחרים להפעיל)",
-          "להתעורר עם שיר: צלצול מתעורר עולה בהדרגה ושיר לכניסת שבת בלוח הזמנים"
+          "מילים חיות בנגן: המילים עוקבות אחרי השיר (אתם בוחרים להפעיל)"
         ],
         "en": [
+          "Similar-things chips: same artist, similar artists, style, mood and topic - in the player, song menu, playlists and search",
           "Songs that disappeared from YouTube can be replaced by another version in one tap (Storage)",
           "Weekly automatic backup to a folder you choose (Settings)",
           "Storage now finds songs not played for over a year and offers to remove them after you confirm",
@@ -1983,8 +1984,7 @@
           "A queue that fits the moment: Sleep, Driving or Shabbat in one tap",
           "Your year: a card in My listening with your songs, kinds of music and favourite dancer",
           "Share a song as a picture card (song, artwork and a dancer) to WhatsApp",
-          "Live lyrics on the player: the words follow the song (you choose to turn it on)",
-          "Wake up to a song: a rising wake-up call and a Friday Shabbat song in Schedule"
+          "Live lyrics on the player: the words follow the song (you choose to turn it on)"
         ]
       },
       "source": {

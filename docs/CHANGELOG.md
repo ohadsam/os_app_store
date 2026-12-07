@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.52
+- Catalog: SoundLikeIt 0.52.0 (similar-things suggestions).
+
 ## 1.5.51
 - New "New phone kit" page (`#/phone`, from Settings): old-phone / new-phone steps, a per-app installed tick list, and an honest note that apps cannot share settings.
 
