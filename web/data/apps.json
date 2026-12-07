@@ -1959,10 +1959,12 @@
           }
         }
       ],
-      "version": "0.62.0",
+      "version": "0.63.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שמירת רשימה שלמה בטלפון, עותק אחד לכל שיר, ומחיקת רשימה שמציעה למחוק גם את שיריה",
+          "ווידג׳טים נפתחים בלחיצה וכפתור רשימות בווידג׳ט הגדול",
           "לחיצה על ווידג׳ט פותחת את האפליקציה, ובווידג׳ט הגדול כפתור לבחירת רשימת השמעה",
           "אפשר להסתיר את הכפתורים במסך בחירת השירים",
           "צפייה ובחירת שירים בהצעות, ערבוב בכל רשימה, והאפליקציה מזהה לבד גרסה חדשה ומציעה להתקין",
@@ -1971,11 +1973,11 @@
           "המשך של כל רשימת ההשמעה שהשמעת",
           "מצב נהיגה משודרג: כפתורים ענקיים, מסך דלוק, עמעום, החלקה",
           "גודל טקסט וניגודיות חזקה בהגדרות",
-          "ביטול אחרי מחיקה ושמירת התור כרשימה",
-          "חיפוש אחד לכול עם חיפוש ביוטיוב",
-          "מצב קל לבית עם שישה כפתורים"
+          "ביטול אחרי מחיקה ושמירת התור כרשימה"
         ],
         "en": [
+          "Save a whole playlist, one copy per song, and deleting a playlist can also delete its songs",
+          "Widgets open the app and the big widget has a playlists button",
           "Tapping a widget opens the app, and the big widget has a button to pick a playlist",
           "Hide the buttons on the song-choosing screen",
           "View and choose songs in suggestions, shuffle everywhere, and the app finds a new version by itself and offers to install it",
@@ -1984,9 +1986,7 @@
           "Continue the whole playlist you were playing",
           "Driving mode v2: huge buttons, screen on, dim, swipe",
           "Text size and strong contrast in Settings",
-          "Undo after deleting and save the queue as a playlist",
-          "One search box for everything, with YouTube",
-          "Easy mode with six big buttons"
+          "Undo after deleting and save the queue as a playlist"
         ]
       },
       "source": {
