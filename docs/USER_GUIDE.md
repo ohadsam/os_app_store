@@ -22,3 +22,6 @@ Each Android app page has **Permissions and steps after install**: what the app 
 
 ## Settings
 The Settings tab sets the language (Hebrew is the default, English is available), light/dark, and resets favourites and install marks on this device.
+
+## What's new in all apps
+On the store front, next to "Recently updated", tap **All news** to see the latest changes of every app in one list. **Send to family** opens WhatsApp with a ready message (app name, version, a few notes and the app link).

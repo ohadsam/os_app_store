@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.50
+- New "What's new in all apps" page (`#/news`, link next to "Recently updated"): every app's latest notes, newest first, with a one-tap WhatsApp message to the family.
+
 ## 1.5.49
 - Catalog: SoundLikeIt 0.51.0 (replace gone songs).
 

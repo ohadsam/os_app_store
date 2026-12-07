@@ -91,3 +91,13 @@ test('permissions: a documented dictionary, valid ids per app, and a reason for 
 test('the brand lockups spell the name with an ampersand and the share card exists', () => {
   assert.ok(existsSync('web/art/store/social/share-card.png')); const idx = readFileSync('web/index.html', 'utf8'); assert.match(idx, /og:image" content="https:\/\/ohadsam\.github\.io\/os_app_store\/art\/store\/social\/share-card\.png/); assert.match(idx, /OS APPs &amp; Downs/);
 });
+
+import { newsItems, updateMessage } from '../../web/js/ui/news.js';
+test('news feed: newest first, skips apps without notes, family message has name, version, notes', () => {
+  const mk = (id, updated, he) => ({ id, updated, version: '1.0', name: { he: id, en: id }, whatsNew: { he, en: he } });
+  const cat = { apps: [mk('a', '2026-01-01', ['x']), mk('b', '2026-03-01', ['y', 'z']), mk('c', '2026-05-01', [])] };
+  assert.deepEqual(newsItems(cat, 'he').map((x) => x.app.id), ['b', 'a']);
+  globalThis.location ??= { href: 'https://example.test/' };
+  const m = updateMessage(cat.apps[1], 'he', (k, v) => `${k}|${v.name}|${v.v}|${v.notes}|${v.url}`);
+  assert.match(m, /b\|1\.0\|• y\n• z\|.*#\/app\/b/);
+});

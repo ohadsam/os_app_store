@@ -10,6 +10,7 @@ import { detailPage } from './ui/detail.js';
 import { guidePage } from './ui/guide.js';
 import { aboutPage } from './ui/about.js';
 import { settingsPage } from './ui/settings.js';
+import { newsPage } from './ui/news.js';
 import { art } from './ui/art.js';
 
 let catalog = null, offline = false;
@@ -41,6 +42,7 @@ function render() {
   if (parts[1] === 'app' && parts[2]) view = detailPage(catalog, parts[2]);
   else if (parts[1] === 'guide') view = guidePage();
   else if (parts[1] === 'about') view = aboutPage(catalog);
+  else if (parts[1] === 'news') view = newsPage(catalog);
   else if (parts[1] === 'settings') view = settingsPage(render);
   else view = homePage(catalog, render);
   setChildren(main, offline ? h('p', { class: 'note offline' }, art('states/offline', { w: 48, h: 36, cls: 'inline' }), t('offline')) : null, view);
