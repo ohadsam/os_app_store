@@ -1959,10 +1959,13 @@
           }
         }
       ],
-      "version": "0.52.0",
+      "version": "0.55.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שליחת שיר או רשימה למכשיר קרוב בבלוטות או Quick Share",
+          "תפריט הצעות במסך הבית",
+          "אשף רשימות: כמה נושאים, עוד שירים, השמעה חד פעמית",
           "הצעות דברים דומים: אותו אמן, אמנים דומים, סגנון, מצב רוח ונושא - בנגן, בתפריט השיר, ברשימות ובחיפוש",
           "שירים שנעלמו מיוטיוב אפשר להחליף בגרסה אחרת בלחיצה (באחסון)",
           "גיבוי שבועי אוטומטי לתיקייה שבחרתם (בהגדרות)",
@@ -1971,10 +1974,12 @@
           "עוד כמו זה לכל שיר ומיקרופון אמור שיר בנגן (הבא, חזור, עצור או שם שיר)",
           "תור שמתאים לרגע: שינה, נהיגה או שבת בלחיצה",
           "השנה שלך: כרטיס בהאזנה שלי עם השירים, סוגי המוזיקה והרקדן האהוב",
-          "שיתוף שיר ככרטיס תמונה (שיר, עטיפה ורקדן) לוואטסאפ",
-          "מילים חיות בנגן: המילים עוקבות אחרי השיר (אתם בוחרים להפעיל)"
+          "שיתוף שיר ככרטיס תמונה (שיר, עטיפה ורקדן) לוואטסאפ"
         ],
         "en": [
+          "Send a song or playlist to a nearby phone with Bluetooth or Quick Share",
+          "A Suggestions menu on Home",
+          "Playlist wizard: several subjects, find more songs, play once",
           "Similar-things chips: same artist, similar artists, style, mood and topic - in the player, song menu, playlists and search",
           "Songs that disappeared from YouTube can be replaced by another version in one tap (Storage)",
           "Weekly automatic backup to a folder you choose (Settings)",
@@ -1983,8 +1988,7 @@
           "More like this for any song and a Say a song microphone on the player (next, back, pause or a song name)",
           "A queue that fits the moment: Sleep, Driving or Shabbat in one tap",
           "Your year: a card in My listening with your songs, kinds of music and favourite dancer",
-          "Share a song as a picture card (song, artwork and a dancer) to WhatsApp",
-          "Live lyrics on the player: the words follow the song (you choose to turn it on)"
+          "Share a song as a picture card (song, artwork and a dancer) to WhatsApp"
         ]
       },
       "source": {

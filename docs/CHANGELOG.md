@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.53
+- Catalog: SoundLikeIt 0.55.0 (suggestions menu, wizard options, send to nearby phone).
+
 ## 1.5.52
 - Catalog: SoundLikeIt 0.52.0 (similar-things suggestions).
 
