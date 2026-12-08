@@ -1453,9 +1453,15 @@
    "shots": [],
    "version": "0.6.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תוקנה חסימת ההתקנה של Google Play Protect (\"האפליקציה נחסמה כדי להגן על המכשיר\"). הסיבה הייתה הרשאת \"גישה להתראות\" של באנר המוזיקה, והיא הוסרה.",
+     "באנר המוזיקה כבוי כרגע ויחזור כשאפליקציית המוזיקה תוכל לשלוח את המידע בעצמה, בלי הרשאה.",
+     "התקנה מעל גרסה קיימת ממשיכה לעבוד: אותו שם חבילה ואותו מפתח חתימה."
+    ],
     "en": [
-     "FIX: Google Play Protect blocked the install (\"App blocked to protect the device ... sensitive personal information\"). Cause: the 0.5.0 music banner declared a Notification-access service. It is re..."
+     "Fixed the install being blocked by Google Play Protect (\"App blocked to protect the device\"). The cause was the music banner's \"Notification access\" permission, which is now removed.",
+     "The music banner is off for now and will return when the music app can send its state itself, with no permission.",
+     "Updating over an existing install still works: same package name and signing key."
     ]
    },
    "source": {
