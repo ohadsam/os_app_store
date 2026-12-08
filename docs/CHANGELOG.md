@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.59
+- Catalog: SoundLikeIt 0.64.0 (close buttons, clear history, suggestion thumbnails).
+
 ## 1.5.58
 - Catalog: SoundLikeIt 0.63.0 (smart song repository, save whole playlist, delete playlist with songs).
 
