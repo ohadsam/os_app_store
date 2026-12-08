@@ -1704,12 +1704,19 @@
    "version": "0.19.0",
    "status": "stable",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "חיפוש אחד לכל האפליקציה: פרקים, פסוקים, מועדפים, שמות, סימניות, תזכורות והגדרות",
+     "מראה חדש: פינות מעוגלות, צבעים חמים אחידים ומסך ״עוד״ מסודר",
+     "ווידג׳ט הקריאה: כפתור 📕 שמחזיר למסך הנחיתה בלחיצה אחת",
+     "עדכונים: בדיקה אוטומטית יומית, התראה על גרסה חדשה והתקנה מתוך האפליקציה",
+     "שיתוף וחלוקת תהילים בין כמה אנשים בוואטסאפ ובאימייל"
+    ],
     "en": [
-     "Global search (SPEC C9): GlobalSearch (pure, tested) over chapters / verse refs (\"כג\", \"פרק קי״ט\", \"כג:ד\" — Hebrew letters count as a number only in canonical form, so ordinary words are not read a...",
-     "Visual polish: rounded Shapes, warm tonal surface-container levels derived from each palette (the default Material greys clashed with parchment/navy; withTonalSurfaces), calmer typography weights, ...",
-     "Reading widget: 📕 \"close the book\" pill sits beside the bookmark button (before it) and returns to the landing screen in one tap from any chapter.",
-     "Updates: besides the check on app start, the midnight/date-change broadcast runs a rate-limited daily background check (UpdateController.backgroundCheck) and posts a quiet \"new version\" notificatio..."
+     "One search for the whole app: chapters, verses, favorites, names, bookmarks, reminders and settings",
+     "Fresh look: rounded corners, warm consistent colours and a tidier More screen",
+     "Reading widget: a 📕 button that returns to the landing screen in one tap",
+     "Updates: daily automatic check, a notification for new versions and install from inside the app",
+     "Share and divide Tehilim between several people via WhatsApp or e-mail"
     ]
    },
    "source": {
