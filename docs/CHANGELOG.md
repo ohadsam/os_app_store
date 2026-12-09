@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.64
+- Catalog: SoundLikeIt 0.70.0 (search by popularity).
+
 ## 1.5.63
 - Catalog: SoundLikeIt 0.69.0 (paste link, year filter).
 
