@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.62
+- Catalog: SoundLikeIt 0.68.0 (search order, always-on more results).
+
 ## 1.5.61
 - Catalog: SoundLikeIt 0.67.0 (pick the next song automatically).
 
