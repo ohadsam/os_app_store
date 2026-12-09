@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -589,7 +589,7 @@
     "backup"
    ],
    "released": "2026-06-25",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "color": "#2563eb",
    "icon": "art/icons/findmycar.png",
    "links": {
@@ -631,16 +631,14 @@
      }
     }
    ],
-   "version": "1.60.0",
+   "version": "1.61.0",
    "status": "stable",
    "whatsNew": {
     "he": [],
     "en": [
-     "GpsDecisionEngine.corroboratedSpeed: מהירות מדווחת מתקבלת רק אם התזוזה שנמדדה היא לפחות 60% מ-מהירות×זמן, ורק על פני מרווח של 5 שניות ומעלה. אחרת היא \"לא ידועה\", לא ראיה. נסיעה אמיתית עומדת בזה מעצ...",
-     "קריאת מהירות שהמקלט עצמו מסמן כלא בטוחה (speedAccuracy מעל 3 מ'/ש', אנדרואיד 8+) נזרקת.",
-     "הזמן נמדד לפי רגע הקליטה (elapsedRealtimeNanos / pos.timestamp) ולא לפי רגע ההגעה: קליטות שמגיעות באיחור ובקבוצות נראו כתזוזה גדולה בזמן קצר.",
-     "זיהוי הליכה מהרכב (walk-away) לא השתנה.",
-     "אבחון: badSpeeds= בשורת הדופק כשנזרקו קריאות מהירות סותרות."
+     "ראיה לנסיעה למרחק חייבת להיות רצף אחד (bestRunMs), לא סכום. מהירות נמוכה מאפסת את הרצף. הסכום עדיין משמש לטריגר המהירות (2 דקות).",
+     "מהירות מעל 70 מ'/ש' (250 קמ\"ש), מדווחת או נגזרת, נזרקת כתקלה.",
+     "הדופק מציג vehEvid= = הרצף הארוך ביותר."
     ]
    },
    "source": {
@@ -1849,7 +1847,7 @@
     "no-account"
    ],
    "released": "2026-12-03",
-   "updated": "2026-12-07",
+   "updated": "2026-12-09",
    "color": "#7c3aed",
    "icon": "art/icons/os-music.svg",
    "links": {
@@ -1969,34 +1967,12 @@
      }
     }
    ],
-   "version": "0.64.0",
+   "version": "0.65.0",
    "status": "beta",
    "whatsNew": {
-    "he": [
-     "כפתור ✕ לסגירת מה שמתנגן (ווידג׳טים, מיני-נגן, נגן מלא, כרטיס המשך), ניקוי היסטוריה מהבית, ותמונות קטנות בהצעות שירים",
-     "שמירת רשימה שלמה ועותק אחד לכל שיר",
-     "שמירת רשימה שלמה בטלפון, עותק אחד לכל שיר, ומחיקת רשימה שמציעה למחוק גם את שיריה",
-     "ווידג׳טים נפתחים בלחיצה וכפתור רשימות בווידג׳ט הגדול",
-     "לחיצה על ווידג׳ט פותחת את האפליקציה, ובווידג׳ט הגדול כפתור לבחירת רשימת השמעה",
-     "אפשר להסתיר את הכפתורים במסך בחירת השירים",
-     "צפייה ובחירת שירים בהצעות, ערבוב בכל רשימה, והאפליקציה מזהה לבד גרסה חדשה ומציעה להתקין",
-     "גרירה בתור והמשך רשימה שלמה",
-     "גרירת שירים בתור ההשמעה",
-     "המשך של כל רשימת ההשמעה שהשמעת",
-     "מצב נהיגה משודרג: כפתורים ענקיים, מסך דלוק, עמעום, החלקה"
-    ],
+    "he": [],
     "en": [
-     "A ✕ to close what plays (widgets, mini and full player, Continue card), clear history from Home, and small pictures in suggested songs",
-     "Save a whole playlist and one copy per song",
-     "Save a whole playlist, one copy per song, and deleting a playlist can also delete its songs",
-     "Widgets open the app and the big widget has a playlists button",
-     "Tapping a widget opens the app, and the big widget has a button to pick a playlist",
-     "Hide the buttons on the song-choosing screen",
-     "View and choose songs in suggestions, shuffle everywhere, and the app finds a new version by itself and offers to install it",
-     "Drag in the queue and continue a whole playlist",
-     "Drag songs in the play queue",
-     "Continue the whole playlist you were playing",
-     "Driving mode v2: huge buttons, screen on, dim, swipe"
+     "Request 107 (owner, 2026-12-09): let ClockWise show what plays, without a notification-listener permission (Google Play Protect blocks side-loaded apps that declare one). - integration/NowPlaying.k..."
     ]
    },
    "source": {
