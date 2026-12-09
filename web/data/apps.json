@@ -1451,13 +1451,19 @@
    "shots": [],
    "version": "0.10.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "שעון כיס זהוב קטן ליד השעון הדיגיטלי הגדול",
+     "\"הקרא לי את היום\" בכרטיס היום, ומחר בערב: האירוע הראשון של מחר",
+     "חניות הרכבים: כפתור ניווט לרכב ותזכורת אחרי כמה שעות (לפי בחירה)",
+     "גיבוי שבועי אוטומטי לתיקיית ההורדות (אנדרואיד 10 ומעלה)",
+     "מגרסה 0.9: אירועים יהודיים, אזהרות מזג אוויר, שעת זהב, צבע טקסט ורקע חצי שקוף"
+    ],
     "en": [
-     "Pocket watch beside the digital clock replaces the golden-hour card on the clock (golden hour stays on the sun card).",
-     "Today card: \"Read my day aloud\"; from 18:00 the first event of tomorrow.",
-     "Parked vehicles: \"Navigate to the car\" and an opt-in reminder after N hours (parkedReminderHours).",
-     "Weekly automatic backup to Downloads (weeklyBackup, Android 10+).",
-     "Still not built: seasonal ornaments, themes gallery, hourly strip, Wear tile, steps goal ring, radio logo art, music tap-to-open."
+     "A small gold pocket watch beside the big digital clock",
+     "\"Read my day aloud\" on the Today card, and tomorrow's first event in the evening",
+     "Parked vehicles: navigate to the car and an optional reminder after N hours",
+     "Automatic weekly backup to Downloads (Android 10+)",
+     "Since 0.9: Jewish events, weather warnings, golden hour, text colour and soft plate"
     ]
    },
    "source": {
