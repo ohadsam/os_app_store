@@ -1451,11 +1451,11 @@
    "shots": [],
    "version": "0.7.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "פס המוזיקה חזר, בלי \"גישה להתראות\": אשר פעם אחת \"מה מתנגן\" בהרשאות (דורש SoundLikeIt 0.65 ומעלה)."
+    ],
     "en": [
-     "The music bar is back, without \"Notification access\": SoundLikeIt 0.65.0 publishes its media-session token through a read-only provider guarded by its own permission READ_NOW_PLAYING; MusicWatcher ...",
-     "Docs: docs/MUSIC_INTEGRATION.md, DATA_AND_PRIVACY permission table, USER_GUIDE, SETTINGS_REFERENCE.",
-     "Not verified on a real phone: the permission prompt, token validity after SoundLikeIt restarts, redraw timing."
+     "The music bar is back, without \"Notification access\": allow \"Now playing\" once in Permissions (needs SoundLikeIt 0.65+)."
     ]
    },
    "source": {
