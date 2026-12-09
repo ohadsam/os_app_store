@@ -1449,21 +1449,13 @@
     }
    },
    "shots": [],
-   "version": "0.11.0",
+   "version": "0.12.0",
    "whatsNew": {
-    "he": [
-     "גלריית ערכות נושא: שבע מראות מוכנים בלחיצה אחת",
-     "פס 6 השעות הקרובות בווידג'ט גדול: אייקון, טמפרטורה וסיכוי לגשם",
-     "כרטיס הצעדים: טבעת יעד שבועי ורצף ימים ביעד",
-     "שעון כיס זהוב קטן ליד השעון הדיגיטלי, \"הקרא לי את היום\", ניווט לרכב וגיבוי שבועי",
-     "אירועים יהודיים, אזהרות מזג אוויר, שעת זהב וטקסט קריא על רקע בהיר"
-    ],
+    "he": [],
     "en": [
-     "Themes gallery: seven ready-made looks in one tap",
-     "Next six hours row in large widgets: icon, temperature and rain chance",
-     "Steps card: weekly goal ring and a streak",
-     "Small gold pocket watch beside the digital clock, read my day aloud, navigate to the car, weekly backup",
-     "Jewish events, weather warnings, golden hour and readable text on light wallpapers"
+     "Round 9 art integrated: 12 Hebrew-month ornaments, Shabbat candles, radio badge (MonthOrnaments); six more badges are in the app for a later per-station choice.",
+     "Known art issue: radio_badge_4 (violet) and radio_badge_6 (rose) lose colour in keying (magenta-leaning, as with the Purim mask); they are not used yet; regenerate them on a different key colour be...",
+     "Not verified on a real phone: how the ornaments look in the corner and the radio badge in the music bar."
     ]
    },
    "source": {
