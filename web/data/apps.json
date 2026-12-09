@@ -1449,21 +1449,15 @@
     }
    },
    "shots": [],
-   "version": "0.9.1",
+   "version": "0.10.0",
    "whatsNew": {
-    "he": [
-     "אירועים יהודיים: ראש חודש, צומות וחגים קרובים בשורת התאריך ובכרטיס חדש",
-     "אזהרות מזג אוויר: חום, רוח חזקה ו-UV גבוה (גם כהתראה, לפי בחירה)",
-     "שעת זהב ושעה כחולה בכרטיס השמש, וכרטיס שעת זהב ליד השעון הדיגיטלי",
-     "צבע טקסט ורקע חצי שקוף מאחורי שורות הטקסט – קריא גם על רקע בהיר",
-     "מצב לילה רגוע, וגופן מספרים ומספר מקומות לכל ווידג'ט בנפרד"
-    ],
+    "he": [],
     "en": [
-     "Jewish events: upcoming Rosh Chodesh, fasts and holidays on the date line and in a new card",
-     "Weather warnings: heat, strong wind and high UV (optional notification)",
-     "Golden and blue hour on the sun card, and a golden-hour card beside the digital clock",
-     "Text colour and a soft plate behind text lines, readable on light wallpapers",
-     "Calm night mode, plus number font and place count per widget"
+     "Pocket watch beside the digital clock replaces the golden-hour card on the clock (golden hour stays on the sun card).",
+     "Today card: \"Read my day aloud\"; from 18:00 the first event of tomorrow.",
+     "Parked vehicles: \"Navigate to the car\" and an opt-in reminder after N hours (parkedReminderHours).",
+     "Weekly automatic backup to Downloads (weeklyBackup, Android 10+).",
+     "Still not built: seasonal ornaments, themes gallery, hourly strip, Wear tile, steps goal ring, radio logo art, music tap-to-open."
     ]
    },
    "source": {
