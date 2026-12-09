@@ -1451,11 +1451,17 @@
    "shots": [],
    "version": "0.12.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "קישוט מצויר בפינת הווידג'ט לכל חודש עברי, ונרות שבת מיום שישי אחר הצהריים עד צאת השבת",
+     "תג רדיו עגול בפס המוזיקה בשידור חי",
+     "גלריית ערכות נושא, פס 6 השעות הקרובות וטבעת יעד צעדים שבועי",
+     "שעון כיס זהוב קטן ליד השעון הדיגיטלי, \"הקרא לי את היום\", ניווט לרכב וגיבוי שבועי"
+    ],
     "en": [
-     "Round 9 art integrated: 12 Hebrew-month ornaments, Shabbat candles, radio badge (MonthOrnaments); six more badges are in the app for a later per-station choice.",
-     "Known art issue: radio_badge_4 (violet) and radio_badge_6 (rose) lose colour in keying (magenta-leaning, as with the Purim mask); they are not used yet; regenerate them on a different key colour be...",
-     "Not verified on a real phone: how the ornaments look in the corner and the radio badge in the music bar."
+     "A painted corner ornament for each Hebrew month, and Shabbat candles from Friday afternoon to the end of Shabbat",
+     "A round radio badge in the music bar for live broadcasts",
+     "Themes gallery, next six hours row and a weekly steps goal ring",
+     "Small gold pocket watch beside the digital clock, read my day aloud, navigate to the car, weekly backup"
     ]
    },
    "source": {
