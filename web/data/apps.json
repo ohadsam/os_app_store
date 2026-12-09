@@ -1451,11 +1451,19 @@
    "shots": [],
    "version": "0.9.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "אירועים יהודיים: ראש חודש, צומות וחגים קרובים בשורת התאריך ובכרטיס חדש",
+     "אזהרות מזג אוויר: חום, רוח חזקה ו-UV גבוה (גם כהתראה, לפי בחירה)",
+     "שעת זהב ושעה כחולה בכרטיס השמש, וכרטיס שעת זהב ליד השעון הדיגיטלי",
+     "צבע טקסט ורקע חצי שקוף מאחורי שורות הטקסט – קריא גם על רקע בהיר",
+     "מצב לילה רגוע, וגופן מספרים ומספר מקומות לכל ווידג'ט בנפרד"
+    ],
     "en": [
-     "Text on the wallpaper (date line, alarm, timers, world clocks, sun times): choose its colour and an optional soft plate behind it (textColor, textPlatePct).",
-     "Golden-hour card beside the digital clock (goldenClock).",
-     "Not verified on a real phone: looks and sizes."
+     "Jewish events: upcoming Rosh Chodesh, fasts and holidays on the date line and in a new card",
+     "Weather warnings: heat, strong wind and high UV (optional notification)",
+     "Golden and blue hour on the sun card, and a golden-hour card beside the digital clock",
+     "Text colour and a soft plate behind text lines, readable on light wallpapers",
+     "Calm night mode, plus number font and place count per widget"
     ]
    },
    "source": {
