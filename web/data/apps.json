@@ -631,14 +631,14 @@
      }
     }
    ],
-   "version": "1.61.0",
+   "version": "1.62.0",
    "status": "stable",
    "whatsNew": {
     "he": [],
     "en": [
-     "ראיה לנסיעה למרחק חייבת להיות רצף אחד (bestRunMs), לא סכום. מהירות נמוכה מאפסת את הרצף. הסכום עדיין משמש לטריגר המהירות (2 דקות).",
-     "מהירות מעל 70 מ'/ש' (250 קמ\"ש), מדווחת או נגזרת, נזרקת כתקלה.",
-     "הדופק מציג vehEvid= = הרצף הארוך ביותר."
+     "ParkingProvider (קריאה בלבד, authority com.ohadsam.findmycar.public, call(\"parkings\")) מחזיר לכל רכב חונה: שם, אייקון, כתובת, קואורדינטות וזמן. מוגן בהרשאה com.ohadsam.findmycar.permission.READ_PAR...",
+     "הנתונים באים מאותו מראה (vehicles_json) שהווידג'טים קוראים, ולכן זה עובד גם כשהאפליקציה סגורה ובלי WebView.",
+     "לא נבדק על מכשיר אמיתי."
     ]
    },
    "source": {
@@ -1449,13 +1449,15 @@
     }
    },
    "shots": [],
-   "version": "0.7.0",
+   "version": "0.8.0",
    "whatsNew": {
-    "he": [
-     "פס המוזיקה חזר, בלי \"גישה להתראות\": אשר פעם אחת \"מה מתנגן\" בהרשאות (דורש SoundLikeIt 0.65 ומעלה)."
-    ],
+    "he": [],
     "en": [
-     "The music bar is back, without \"Notification access\": allow \"Now playing\" once in Permissions (needs SoundLikeIt 0.65+)."
+     "Weather: up to 3 saved places side by side in the widget panel (weatherPlaceCount); a small tomorrow high/low (showTomorrow); number fonts (numberFont) for clock digits and temperatures.",
+     "Settings: the live widget preview is pinned at the top (SettingsPreview).",
+     "Alarm: the widget's alarm tap goes through our own openalarm screen (owner app, system list, known clock apps, in-app card); Settings shows the alarm the system reports and its owner app, with \"Ign...",
+     "Updates: daily check (UpdateCheckWorker) with a Home banner and one quiet notification (autoUpdateCheck).",
+     "\"Our apps\": download and install PresentSimple, SoundLikeIt and FindMyCar from inside the app (AppInstaller)."
     ]
    },
    "source": {
