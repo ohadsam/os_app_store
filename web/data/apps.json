@@ -1449,21 +1449,15 @@
     }
    },
    "shots": [],
-   "version": "0.10.0",
+   "version": "0.11.0",
    "whatsNew": {
-    "he": [
-     "שעון כיס זהוב קטן ליד השעון הדיגיטלי הגדול",
-     "\"הקרא לי את היום\" בכרטיס היום, ומחר בערב: האירוע הראשון של מחר",
-     "חניות הרכבים: כפתור ניווט לרכב ותזכורת אחרי כמה שעות (לפי בחירה)",
-     "גיבוי שבועי אוטומטי לתיקיית ההורדות (אנדרואיד 10 ומעלה)",
-     "מגרסה 0.9: אירועים יהודיים, אזהרות מזג אוויר, שעת זהב, צבע טקסט ורקע חצי שקוף"
-    ],
+    "he": [],
     "en": [
-     "A small gold pocket watch beside the big digital clock",
-     "\"Read my day aloud\" on the Today card, and tomorrow's first event in the evening",
-     "Parked vehicles: navigate to the car and an optional reminder after N hours",
-     "Automatic weekly backup to Downloads (Android 10+)",
-     "Since 0.9: Jewish events, weather warnings, golden hour, text colour and soft plate"
+     "Themes gallery in Settings -> Look (seven ready-made looks).",
+     "Next six hours row in large wide widgets (showHourly): icon, temperature, rain-chance bar.",
+     "Steps card: weekly goal ring and streak (stepsDailyGoal).",
+     "Still not built: seasonal Hebrew-month ornaments and radio-station logos (need ChatGPT art, prompts in docs/prompts), Wear OS tile.",
+     "Not verified on a real phone: the hourly row layout, the ring."
     ]
    },
    "source": {
