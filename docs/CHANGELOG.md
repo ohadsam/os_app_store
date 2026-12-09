@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.60
+- Catalog: SoundLikeIt 0.66.0 (more search results, videos, year added).
+
 ## 1.5.59
 - Catalog: SoundLikeIt 0.64.0 (close buttons, clear history, suggestion thumbnails).
 

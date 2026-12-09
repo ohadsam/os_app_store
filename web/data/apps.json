@@ -1,2380 +1,2384 @@
 {
- "schema": 1,
- "generated": "2026-12-09",
- "tags": {
-  "workout": {
-   "he": "אימון",
-   "en": "Workout"
+  "schema": 1,
+  "generated": "2026-12-09",
+  "tags": {
+    "workout": {
+      "he": "אימון",
+      "en": "Workout"
+    },
+    "gps": {
+      "he": "GPS",
+      "en": "GPS"
+    },
+    "weather": {
+      "he": "מזג אוויר",
+      "en": "Weather"
+    },
+    "routines": {
+      "he": "שגרות",
+      "en": "Routines"
+    },
+    "kids": {
+      "he": "ילדים",
+      "en": "Kids"
+    },
+    "alarm": {
+      "he": "שעון מעורר",
+      "en": "Alarm"
+    },
+    "widget": {
+      "he": "וידג׳ט",
+      "en": "Widget"
+    },
+    "calendar": {
+      "he": "לוח שנה",
+      "en": "Calendar"
+    },
+    "hebrew-calendar": {
+      "he": "לוח עברי",
+      "en": "Hebrew calendar"
+    },
+    "reminders": {
+      "he": "תזכורות",
+      "en": "Reminders"
+    },
+    "greetings": {
+      "he": "ברכות",
+      "en": "Greetings"
+    },
+    "backup": {
+      "he": "גיבוי",
+      "en": "Backup"
+    },
+    "seating": {
+      "he": "הושבה",
+      "en": "Seating"
+    },
+    "diagram": {
+      "he": "דיאגרמות",
+      "en": "Diagrams"
+    },
+    "architecture": {
+      "he": "ארכיטקטורה",
+      "en": "Architecture"
+    },
+    "files": {
+      "he": "קבצים",
+      "en": "Files"
+    },
+    "duplicates": {
+      "he": "כפילויות",
+      "en": "Duplicates"
+    },
+    "parking": {
+      "he": "חניה",
+      "en": "Parking"
+    },
+    "map": {
+      "he": "מפה",
+      "en": "Map"
+    },
+    "navigation": {
+      "he": "ניווט",
+      "en": "Navigation"
+    },
+    "torah": {
+      "he": "תורה",
+      "en": "Torah"
+    },
+    "tehilim": {
+      "he": "תהילים",
+      "en": "Tehilim"
+    },
+    "prayer": {
+      "he": "תפילה",
+      "en": "Prayer"
+    },
+    "print": {
+      "he": "הדפסה",
+      "en": "Printing"
+    },
+    "offline": {
+      "he": "עובד בלי אינטרנט",
+      "en": "Works offline"
+    },
+    "no-account": {
+      "he": "בלי חשבון",
+      "en": "No account"
+    },
+    "free": {
+      "he": "חינם",
+      "en": "Free"
+    },
+    "productivity": {
+      "he": "פרודוקטיביות",
+      "en": "Productivity"
+    },
+    "ai": {
+      "he": "בינה מלאכותית",
+      "en": "AI"
+    },
+    "export": {
+      "he": "ייצוא",
+      "en": "Export"
+    },
+    "sharing": {
+      "he": "שיתוף",
+      "en": "Sharing"
+    },
+    "events": {
+      "he": "אירועים",
+      "en": "Events"
+    },
+    "time": {
+      "he": "זמן",
+      "en": "Time"
+    },
+    "wearos": {
+      "he": "Wear OS",
+      "en": "Wear OS"
+    },
+    "timer": {
+      "he": "טיימר",
+      "en": "Timer"
+    }
   },
-  "gps": {
-   "he": "GPS",
-   "en": "GPS"
+  "categories": {
+    "health": {
+      "he": "בריאות וכושר",
+      "en": "Health & fitness",
+      "icon": "🏃"
+    },
+    "family": {
+      "he": "משפחה ושגרה",
+      "en": "Family & routine",
+      "icon": "👨‍👩‍👧"
+    },
+    "faith": {
+      "he": "יהדות ולימוד",
+      "en": "Judaism & learning",
+      "icon": "📖"
+    },
+    "tools": {
+      "he": "כלים",
+      "en": "Tools",
+      "icon": "🛠️"
+    },
+    "time": {
+      "he": "זמן ושעונים",
+      "en": "Time & clocks",
+      "icon": "⏰"
+    },
+    "events": {
+      "he": "אירועים",
+      "en": "Events",
+      "icon": "🎉"
+    },
+    "files": {
+      "he": "קבצים",
+      "en": "Files",
+      "icon": "📁"
+    },
+    "dev": {
+      "he": "פיתוח ועיצוב",
+      "en": "Design & dev",
+      "icon": "🧩"
+    },
+    "travel": {
+      "he": "נסיעות",
+      "en": "Travel",
+      "icon": "🚗"
+    }
   },
-  "weather": {
-   "he": "מזג אוויר",
-   "en": "Weather"
-  },
-  "routines": {
-   "he": "שגרות",
-   "en": "Routines"
-  },
-  "kids": {
-   "he": "ילדים",
-   "en": "Kids"
-  },
-  "alarm": {
-   "he": "שעון מעורר",
-   "en": "Alarm"
-  },
-  "widget": {
-   "he": "וידג׳ט",
-   "en": "Widget"
-  },
-  "calendar": {
-   "he": "לוח שנה",
-   "en": "Calendar"
-  },
-  "hebrew-calendar": {
-   "he": "לוח עברי",
-   "en": "Hebrew calendar"
-  },
-  "reminders": {
-   "he": "תזכורות",
-   "en": "Reminders"
-  },
-  "greetings": {
-   "he": "ברכות",
-   "en": "Greetings"
-  },
-  "backup": {
-   "he": "גיבוי",
-   "en": "Backup"
-  },
-  "seating": {
-   "he": "הושבה",
-   "en": "Seating"
-  },
-  "diagram": {
-   "he": "דיאגרמות",
-   "en": "Diagrams"
-  },
-  "architecture": {
-   "he": "ארכיטקטורה",
-   "en": "Architecture"
-  },
-  "files": {
-   "he": "קבצים",
-   "en": "Files"
-  },
-  "duplicates": {
-   "he": "כפילויות",
-   "en": "Duplicates"
-  },
-  "parking": {
-   "he": "חניה",
-   "en": "Parking"
-  },
-  "map": {
-   "he": "מפה",
-   "en": "Map"
-  },
-  "navigation": {
-   "he": "ניווט",
-   "en": "Navigation"
-  },
-  "torah": {
-   "he": "תורה",
-   "en": "Torah"
-  },
-  "tehilim": {
-   "he": "תהילים",
-   "en": "Tehilim"
-  },
-  "prayer": {
-   "he": "תפילה",
-   "en": "Prayer"
-  },
-  "print": {
-   "he": "הדפסה",
-   "en": "Printing"
-  },
-  "offline": {
-   "he": "עובד בלי אינטרנט",
-   "en": "Works offline"
-  },
-  "no-account": {
-   "he": "בלי חשבון",
-   "en": "No account"
-  },
-  "free": {
-   "he": "חינם",
-   "en": "Free"
-  },
-  "productivity": {
-   "he": "פרודוקטיביות",
-   "en": "Productivity"
-  },
-  "ai": {
-   "he": "בינה מלאכותית",
-   "en": "AI"
-  },
-  "export": {
-   "he": "ייצוא",
-   "en": "Export"
-  },
-  "sharing": {
-   "he": "שיתוף",
-   "en": "Sharing"
-  },
-  "events": {
-   "he": "אירועים",
-   "en": "Events"
-  },
-  "time": {
-   "he": "זמן",
-   "en": "Time"
-  },
-  "wearos": {
-   "he": "Wear OS",
-   "en": "Wear OS"
-  },
-  "timer": {
-   "he": "טיימר",
-   "en": "Timer"
+  "apps": [
+    {
+      "id": "stepup",
+      "name": {
+        "he": "StepUp",
+        "en": "StepUp"
+      },
+      "tagline": {
+        "he": "הליכה וריצה עם GPS, מאמן קצב ולוח בקרה חכם",
+        "en": "Walk and run with GPS, a rhythm coach and a smart dashboard"
+      },
+      "description": {
+        "he": "StepUp מלווה אתכם בהליכות וריצות: מרחק, קצב וחלוקות לפי GPS, מאמן קצב שמקשיב לצעדים ומקליק איתם, ולוח בקרה שמראה מאמץ, עקביות ושיאים. הכול נשמר רק במכשיר, בלי חשבון ובלי שרת.",
+        "en": "StepUp goes with you on walks and runs: GPS distance, pace and splits, a rhythm coach that listens to your steps and clicks with them, and a dashboard of effort, consistency and records. Everything stays on your device - no account, no server."
+      },
+      "highlights": {
+        "he": [
+          "מצב אימון עם GPS, הפסקה, נעילת מסך והמשך אחרי הפעלה מחדש",
+          "מאמן קצב: פעימה רגועה והנחיית נשימה",
+          "לוח בקרה מותאם אישית: מאמץ, צעדים, מרחק, קצב, שיאים",
+          "תזכורות, חיפוש כללי ומזג אוויר לכל אימון",
+          "עברית (ברירת מחדל) ואנגלית, עובד גם בלי אינטרנט",
+          "אפליקציה לשעון Wear OS שמקליטה גם בלי הטלפון"
+        ],
+        "en": [
+          "Workout mode with GPS, pause, screen lock and resume after a restart",
+          "Rhythm coach: a calm pulse and a breathing guide",
+          "Custom dashboard: effort, steps, distance, pace, records",
+          "Reminders, global search and weather per workout",
+          "Hebrew (default) and English, works offline",
+          "A Wear OS watch app that records even without the phone"
+        ]
+      },
+      "platforms": [
+        "pwa",
+        "android"
+      ],
+      "category": "health",
+      "tags": [
+        "workout",
+        "gps",
+        "weather",
+        "offline",
+        "no-account",
+        "free"
+      ],
+      "released": "2026-11-13",
+      "updated": "2026-12-05",
+      "color": "#0f766e",
+      "icon": "art/icons/stepup.png",
+      "links": {
+        "web": "https://ohadsam.github.io/distance_analyzer/",
+        "apk": "https://github.com/ohadsam/distance_analyzer/releases/latest/download/stepup.apk",
+        "sha": "https://github.com/ohadsam/distance_analyzer/releases/latest/download/stepup.apk.sha256",
+        "releases": "https://github.com/ohadsam/distance_analyzer/releases",
+        "repo": "https://github.com/ohadsam/distance_analyzer",
+        "changelog": "https://github.com/ohadsam/distance_analyzer/blob/main/docs/CHANGELOG.md"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.stepup.app",
+        "minAndroid": 8,
+        "note": {
+          "he": "לשעון Wear OS יש קובץ נפרד: stepup-wear.apk (בדף הגרסאות של האפליקציה); מתקינים אותו בשעון, למשל עם adb.",
+          "en": "The Wear OS watch app is a separate file, stepup-wear.apk (on the app's releases page); install it on the watch, for example with adb."
+        }
+      },
+      "shots": [
+        {
+          "file": "art/shots/stepup/dashboard.jpg",
+          "caption": {
+            "he": "לוח הבקרה",
+            "en": "Dashboard"
+          }
+        },
+        {
+          "file": "art/shots/stepup/running.jpg",
+          "caption": {
+            "he": "אימון פעיל",
+            "en": "Active workout"
+          }
+        },
+        {
+          "file": "art/shots/stepup/history.jpg",
+          "caption": {
+            "he": "היסטוריה",
+            "en": "History"
+          }
+        },
+        {
+          "file": "art/shots/stepup/map.jpg",
+          "caption": {
+            "he": "מפה ומדידה",
+            "en": "Map and measuring"
+          }
+        },
+        {
+          "file": "art/shots/stepup/settings.jpg",
+          "caption": {
+            "he": "הגדרות",
+            "en": "Settings"
+          }
+        }
+      ],
+      "version": "0.36.0",
+      "status": "stable",
+      "whatsNew": {
+        "he": [
+          "מעבר לטלפון חדש: בגיבוי לוחצים \"שלח לטלפון החדש\" ובוחרים בלוטות, Quick Share או וואטסאפ; בטלפון החדש משחזרים מהקובץ",
+          "אפליקציה לשעוני Wear OS: מתחילים הליכה או ריצה מהשעון, גם בלי הטלפון; האימונים עוברים לטלפון מעצמם כשהוא קרוב.",
+          "תזכורות ישיבה עם מרווח מותאם ו\"תזכירו לי בעוד 15 / 30 / 60 דק׳\", גם כשהאפליקציה סגורה.",
+          "תגיות לאימונים (לבד, עם חבר, קבוצה): סינון והשוואה בהיסטוריה, בלוח הבקרה ובהמלצות.",
+          "נקודת סיום ביניים עם אנרגיה, מדידה אוטומטית של הליכת השחרור אחרי ריצה, ואנימציות מצוירות לכל תרגילי החימום והשחרור."
+        ],
+        "en": [
+          "Move to a new phone: in Backup tap \"Send to the new phone\" and choose Bluetooth, Quick Share or WhatsApp; on the new phone restore from the file",
+          "Wear OS watch app: start a walk or a run on the watch, even without the phone; workouts reach the phone by themselves when it is near.",
+          "Sitting reminders with a gap you choose and \"Remind me in 15 / 30 / 60 min\", also while the app is closed.",
+          "Workout tags (alone, with a friend, a group): filter and compare in History, the dashboard and Recommendations.",
+          "A mid-way finish point with energy, automatic measuring of the cool-down walk after a run, and drawn animations for every warm-up and cool-down exercise."
+        ]
+      },
+      "source": {
+        "repo": "distance_analyzer",
+        "file": "web/version.json",
+        "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## {v}"
+      },
+      "permissions": [
+        {
+          "id": "location",
+          "why": {
+            "he": "מרחק, קצב ומסלול האימון לפי GPS, רק בזמן אימון.",
+            "en": "Workout distance, pace and route by GPS, only during a workout."
+          }
+        },
+        {
+          "id": "activity",
+          "why": {
+            "he": "ספירת צעדים לאורך היום. מבוקש רק כשמפעילים זאת בהגדרות.",
+            "en": "All-day step counting. Asked only when you turn it on in Settings."
+          }
+        },
+        {
+          "id": "notifications",
+          "why": {
+            "he": "תזכורות והמלצות, וההתראה הקבועה בזמן אימון.",
+            "en": "Reminders and recommendations, and the persistent workout notification."
+          }
+        },
+        {
+          "id": "install_packages",
+          "why": {
+            "he": "עדכון האפליקציה מתוך האפליקציה (\"בדיקת עדכונים\").",
+            "en": "Updating the app from inside it (\"Check for updates\")."
+          }
+        },
+        {
+          "id": "foreground_service",
+          "why": {
+            "he": "המשך הקלטת אימון כשהמסך כבוי.",
+            "en": "Keep recording a workout with the screen off."
+          }
+        },
+        {
+          "id": "internet",
+          "why": {
+            "he": "מזג אוויר, מפה ומתכנן מסלולים (אפשר לכבות) והורדת עדכון.",
+            "en": "Weather, map and route planner (can be switched off) and the update download."
+          }
+        },
+        {
+          "id": "boot"
+        }
+      ],
+      "setup": {
+        "he": [
+          "לספירת צעדים כל היום הפעילו זאת בהגדרות; רק אז תתבקשו לאשר \"פעילות גופנית\".",
+          "לאימון עם מסך כבוי: בחרו מיקום \"בזמן השימוש באפליקציה\" והתחילו את האימון כשהאפליקציה פתוחה; השירות ימשיך ברקע עם התראה קבועה."
+        ],
+        "en": [
+          "For all-day steps, turn it on in Settings; only then are you asked for \"Physical activity\".",
+          "For a workout with the screen off: choose location \"While using the app\" and start the workout with the app open; the service keeps going in the background with a persistent notification."
+        ]
+      }
+    },
+    {
+      "id": "sonrise",
+      "name": {
+        "he": "SonRise",
+        "en": "SonRise"
+      },
+      "tagline": {
+        "he": "שגרות בוקר לילדים ולכולם, עם טיימר, סטטיסטיקות ושעון מעורר",
+        "en": "Morning routines for kids and everyone, with timers, stats and alarms"
+      },
+      "description": {
+        "he": "בונים שגרות בוקר, מודדים כל משימה ורואים איך נהיים מהירים יותר. מצב ריצה עם טבעת ספירה לאחור, סיכום והמלצות להתאמת הזמנים, שרשרת שעונים מעוררים וווידג׳ט במסך הבית.",
+        "en": "Build morning routines, time every task and watch yourself get faster. Run mode with a countdown ring, summaries and tips for tuning the times, a chain of wake-up alarms and a home-screen widget."
+      },
+      "highlights": {
+        "he": [
+          "שגרות ומשימות עם זמן בדקות ושניות וגרירה לסידור",
+          "מצב ריצה: טבעת, צפצוף לפני הסוף, דילוג ו-+1 דקה",
+          "סיכום וסטטיסטיקות עם תובנות להאצה או הארכה",
+          "שעונים מעוררים בשרשרת (אנדרואיד) וווידג׳ט",
+          "פרופילי משפחה, יומן ומדריך משתמש"
+        ],
+        "en": [
+          "Routines and tasks with minutes+seconds and drag to reorder",
+          "Run mode: ring, beep before the end, skip and +1 min",
+          "Summary and statistics with insights to speed up or extend",
+          "Chained wake-up alarms (Android) and a widget",
+          "Family profiles, journal and a user guide"
+        ]
+      },
+      "platforms": [
+        "pwa",
+        "android"
+      ],
+      "category": "family",
+      "tags": [
+        "routines",
+        "kids",
+        "alarm",
+        "widget",
+        "offline",
+        "no-account",
+        "free"
+      ],
+      "released": "2026-11-03",
+      "updated": "2026-12-05",
+      "color": "#f59e0b",
+      "icon": "art/icons/sonrise.png",
+      "links": {
+        "web": "https://ohadsam.github.io/morning_organizer/",
+        "apk": "https://github.com/ohadsam/morning_organizer/releases/latest/download/morning-organizer.apk",
+        "sha": "https://github.com/ohadsam/morning_organizer/releases/latest/download/morning-organizer.apk.sha256",
+        "releases": "https://github.com/ohadsam/morning_organizer/releases",
+        "repo": "https://github.com/ohadsam/morning_organizer",
+        "changelog": "https://github.com/ohadsam/morning_organizer/blob/main/docs/CHANGELOG.md"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.morningorganizer.app",
+        "minAndroid": 8,
+        "note": {
+          "he": "",
+          "en": ""
+        }
+      },
+      "shots": [
+        {
+          "file": "art/shots/sonrise/home.jpg",
+          "caption": {
+            "he": "מסך הבית",
+            "en": "Home"
+          }
+        },
+        {
+          "file": "art/shots/sonrise/guide.jpg",
+          "caption": {
+            "he": "מדריך",
+            "en": "Guide"
+          }
+        },
+        {
+          "file": "art/shots/sonrise/settings.jpg",
+          "caption": {
+            "he": "הגדרות",
+            "en": "Settings"
+          }
+        }
+      ],
+      "version": "1.51.0",
+      "status": "stable",
+      "whatsNew": {
+        "he": [
+          "מעבר לטלפון חדש: בהגדרות \"שליחה לטלפון החדש\" ובוחרים בלוטות, Nearby Share או וואטסאפ; בטלפון החדש כפתור הייבוא. עוברים השגרות, ההיסטוריה, התחושות, הדמויות וההגדרות; היומן הפרטי נשאר בטלפון הישן"
+        ],
+        "en": [
+          "Move to a new phone: in Settings \"Send to the new phone\" and choose Bluetooth, Nearby Share or WhatsApp; on the new phone use the import button. Routines, history, feelings, avatars and settings move; the private journal stays on the old phone"
+        ]
+      },
+      "source": {
+        "repo": "morning_organizer",
+        "file": "web/version.json",
+        "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## {v}"
+      },
+      "permissions": [
+        {
+          "id": "notifications",
+          "why": {
+            "he": "תזכורות לשגרה ולשעונים המעוררים.",
+            "en": "Reminders for routines and wake-up alarms."
+          }
+        },
+        {
+          "id": "full_screen",
+          "why": {
+            "he": "להציג שעון מעורר על מסך נעול.",
+            "en": "Show a wake-up alarm on the lock screen."
+          }
+        },
+        {
+          "id": "microphone",
+          "why": {
+            "he": "הערות קוליות ביומן והכתבה. פעיל רק בזמן הקלטה.",
+            "en": "Voice notes in the journal and dictation. On only while recording."
+          }
+        },
+        {
+          "id": "bluetooth",
+          "why": {
+            "he": "חיבור הורה-ילד בין שני טלפונים מצומדים.",
+            "en": "The parent-child link between two paired phones."
+          }
+        },
+        {
+          "id": "nfc",
+          "why": {
+            "he": "שיתוף שגרה בתג NFC.",
+            "en": "Sharing a routine with an NFC tag."
+          }
+        },
+        {
+          "id": "internet",
+          "why": {
+            "he": "רק לכפתור \"בדיקת גרסה חדשה\" בהגדרות, כשלוחצים עליו.",
+            "en": "Only for the \"Check for a new version\" button in Settings, when you tap it."
+          }
+        },
+        {
+          "id": "boot"
+        },
+        {
+          "id": "vibrate"
+        }
+      ],
+      "setup": {
+        "he": [
+          "לשעונים מעוררים ברקע אשרו \"התראות במסך מלא\" אם הוא כבוי.",
+          "הוספת וידג׳ט: לחיצה ארוכה על מסך הבית ← וידג׳טים ← SonRise."
+        ],
+        "en": [
+          "For wake-up alarms, allow \"Full-screen notifications\" if it is off.",
+          "Adding the widget: long-press the home screen → Widgets → SonRise."
+        ]
+      }
+    },
+    {
+      "id": "findmycar",
+      "name": {
+        "he": "FindMyCar",
+        "en": "FindMyCar"
+      },
+      "tagline": {
+        "he": "שומרים את מקום החניה ומוצאים את הרכב בקלות",
+        "en": "Save where you parked and find your car with ease"
+      },
+      "description": {
+        "he": "שמירת מיקום החניה בלחיצה אחת עם GPS, מפה, תמונה, הקלטה קולית והערות. מציג מרחק בזמן אמת, טיימר חניה והיסטוריה, ופותח ניווט ב-Waze, Google Maps או Apple Maps.",
+        "en": "Save your parking spot in one tap with GPS, a map, a photo, a voice note and text. Shows live distance, a parking timer and history, and opens navigation in Waze, Google Maps or Apple Maps."
+      },
+      "highlights": {
+        "he": [
+          "מיקום GPS מדויק ומפה אינטראקטיבית",
+          "צילום, הקלטה והערה לכל חניה",
+          "מרחק בזמן אמת וטיימר חניה",
+          "ניווט ב-Waze / Google Maps / Apple Maps ושיתוף מיקום",
+          "כמה רכבים, היסטוריה, מצב לילה וגיבוי נתונים"
+        ],
+        "en": [
+          "Accurate GPS position and an interactive map",
+          "Photo, voice note and text for each spot",
+          "Live distance and a parking timer",
+          "Navigate with Waze / Google Maps / Apple Maps and share the spot",
+          "Several cars, history, night mode and data backup"
+        ]
+      },
+      "platforms": [
+        "pwa",
+        "android"
+      ],
+      "category": "travel",
+      "tags": [
+        "parking",
+        "gps",
+        "map",
+        "navigation",
+        "offline",
+        "no-account",
+        "free",
+        "backup"
+      ],
+      "released": "2026-06-25",
+      "updated": "2026-12-09",
+      "color": "#2563eb",
+      "icon": "art/icons/findmycar.png",
+      "links": {
+        "web": "https://ohadsam.github.io/find_my_car/",
+        "apk": "https://github.com/ohadsam/find_my_car/releases/latest/download/FindMyCar.apk",
+        "releases": "https://github.com/ohadsam/find_my_car/releases",
+        "repo": "https://github.com/ohadsam/find_my_car",
+        "changelog": "https://github.com/ohadsam/find_my_car/blob/main/CHANGELOG.md"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.ohadsam.findmycar",
+        "minAndroid": 8,
+        "note": {
+          "he": "",
+          "en": ""
+        }
+      },
+      "shots": [
+        {
+          "file": "art/shots/findmycar/home.jpg",
+          "caption": {
+            "he": "מסך הבית",
+            "en": "Home"
+          }
+        },
+        {
+          "file": "art/shots/findmycar/history.jpg",
+          "caption": {
+            "he": "היסטוריה",
+            "en": "History"
+          }
+        },
+        {
+          "file": "art/shots/findmycar/vehicles.jpg",
+          "caption": {
+            "he": "הרכבים שלי",
+            "en": "My cars"
+          }
+        }
+      ],
+      "version": "1.61.0",
+      "status": "stable",
+      "whatsNew": {
+        "he": [],
+        "en": [
+          "ראיה לנסיעה למרחק חייבת להיות רצף אחד (bestRunMs), לא סכום. מהירות נמוכה מאפסת את הרצף. הסכום עדיין משמש לטריגר המהירות (2 דקות).",
+          "מהירות מעל 70 מ'/ש' (250 קמ\"ש), מדווחת או נגזרת, נזרקת כתקלה.",
+          "הדופק מציג vehEvid= = הרצף הארוך ביותר."
+        ]
+      },
+      "source": {
+        "repo": "find_my_car",
+        "file": "android/app/build.gradle",
+        "regex": "versionName\\s+\"([^\"]+)\"",
+        "changelog": "CHANGELOG.md",
+        "heading": "## [{v}]"
+      },
+      "permissions": [
+        {
+          "id": "location",
+          "why": {
+            "he": "שמירת מיקום החניה והצגת מרחק לרכב.",
+            "en": "Saving the parking spot and showing the distance to the car."
+          }
+        },
+        {
+          "id": "background_location",
+          "why": {
+            "he": "זיהוי התרחקות מהרכב כשהאפליקציה סגורה. מבוקש ממדריך \"הגדרת זיהוי ברקע\", לא בהפעלה ראשונה.",
+            "en": "Detecting that you walked away from the car while the app is closed. Asked from the \"background detection\" setup guide, not on first launch."
+          }
+        },
+        {
+          "id": "bluetooth",
+          "why": {
+            "he": "זיהוי התחברות וניתוק מה-Bluetooth של הרכב.",
+            "en": "Detecting connection and disconnection of the car's Bluetooth."
+          }
+        },
+        {
+          "id": "camera",
+          "why": {
+            "he": "צילום מקום החניה.",
+            "en": "Photographing the parking spot."
+          }
+        },
+        {
+          "id": "microphone",
+          "why": {
+            "he": "תיאור קולי של מקום החניה.",
+            "en": "A voice description of the spot."
+          }
+        },
+        {
+          "id": "notifications",
+          "why": {
+            "he": "הצעות לשמירה וסיום חניה, וההתראה הקבועה.",
+            "en": "Suggestions to save and end a parking, and the persistent notification."
+          }
+        },
+        {
+          "id": "battery",
+          "why": {
+            "he": "כדי שזיהוי הרקע לא ייעצר.",
+            "en": "So background detection is not stopped."
+          }
+        },
+        {
+          "id": "install_packages",
+          "why": {
+            "he": "עדכון האפליקציה מתוך האפליקציה.",
+            "en": "Updating the app from inside it."
+          }
+        },
+        {
+          "id": "foreground_service"
+        },
+        {
+          "id": "internet",
+          "why": {
+            "he": "אריחי מפה וחיפוש כתובת.",
+            "en": "Map tiles and address lookup."
+          }
+        },
+        {
+          "id": "boot"
+        }
+      ],
+      "setup": {
+        "he": [
+          "אחרי ההתקנה נפתח מדריך \"הגדרת זיהוי ברקע\". עוברים עליו בסדר: מיקום \"כל הזמן\", פטור מסוללה, ובמכשירי Xiaomi גם \"הפעלה אוטומטית\".",
+          "כדי שזיהוי ה-Bluetooth יעבוד כשהאפליקציה סגורה אין לסגור אותה מ\"אפליקציות אחרונות\" בהחלקה (במכשירים מסוימים)."
+        ],
+        "en": [
+          "After install a \"background detection\" guide opens. Go through it in order: location \"all the time\", battery exemption, and on Xiaomi also \"Autostart\".",
+          "For Bluetooth detection to work while the app is closed, do not swipe it away from Recents (on some devices)."
+        ]
+      }
+    },
+    {
+      "id": "kodesh",
+      "name": {
+        "he": "עיתים",
+        "en": "Itim"
+      },
+      "tagline": {
+        "he": "לימוד תורה יומי: סידור, פרשה, תהילים, דף יומי ועוד",
+        "en": "Daily Torah learning: siddur, parasha, Tehilim, Daf Yomi and more"
+      },
+      "description": {
+        "he": "אפליקציית PWA בעברית ללימוד ותפילה יומיים: לוח עברי וזמני היום, סידור בשלושה נוסחים, הלכה יומית, דף יומי, משנה, 929, תהילים, פרשת השבוע, לשון הרע ועוד. התוכן מגיע מספריא והתצוגה רגועה וגדולה.",
+        "en": "A Hebrew PWA for daily learning and prayer: the Hebrew calendar and daily times, a siddur in three nusachim, daily halacha, Daf Yomi, Mishna, 929, Tehilim, the weekly parasha, Chofetz Chaim and more. Content comes from Sefaria, in calm, large type."
+      },
+      "highlights": {
+        "he": [
+          "לוח עברי, זמני היום וחגים",
+          "סידור: שחרית, מנחה, ערבית וברכת המזון בשלושה נוסחים",
+          "דף יומי, משנה, 929, רמב״ם ותהילים לפי היום בחודש",
+          "פרשת השבוע עם עליות ורש״י",
+          "התקנה כ-PWA ושימוש גם בלי אינטרנט (לתוכן שנטען)"
+        ],
+        "en": [
+          "Hebrew calendar, daily times and holidays",
+          "Siddur: Shacharit, Mincha, Arvit and Birkat HaMazon in three nusachim",
+          "Daf Yomi, Mishna, 929, Rambam and Tehilim by day of month",
+          "Weekly parasha with aliyot and Rashi",
+          "Install as a PWA and keep using loaded content offline"
+        ]
+      },
+      "platforms": [
+        "pwa"
+      ],
+      "category": "faith",
+      "tags": [
+        "torah",
+        "tehilim",
+        "prayer",
+        "hebrew-calendar",
+        "offline",
+        "no-account",
+        "free"
+      ],
+      "released": "2026-03-17",
+      "updated": "2026-11-24",
+      "color": "#a16207",
+      "icon": "art/icons/kodesh.png",
+      "links": {
+        "web": "https://ohadsam.github.io/kodesh-app/",
+        "repo": "https://github.com/ohadsam/kodesh-app"
+      },
+      "apk": {
+        "state": "none",
+        "note": {
+          "he": "זו אפליקציית PWA בלבד: מתקינים מהדפדפן.",
+          "en": "A PWA only: install from the browser."
+        },
+        "pkg": "",
+        "minAndroid": 8
+      },
+      "shots": [
+        {
+          "file": "art/shots/kodesh/tehilim.jpg",
+          "caption": {
+            "he": "תהילים לפי יום",
+            "en": "Tehilim by day"
+          }
+        }
+      ],
+      "version": "5.146",
+      "status": "stable",
+      "whatsNew": {
+        "he": [
+          "הגרסה האחרונה של האפליקציה, כולל תיקוני הקראת התורה."
+        ],
+        "en": [
+          "The latest version, including Torah-reading fixes."
+        ]
+      },
+      "source": {
+        "repo": "kodesh-app",
+        "file": "sw.js",
+        "regex": "APP_VERSION\\s*=\\s*'([^']+)'"
+      },
+      "permissions": [
+        {
+          "id": "location",
+          "why": {
+            "he": "מצפן תפילה וזמני היום לפי מקום.",
+            "en": "The prayer compass and daily times by place."
+          },
+          "how": {
+            "he": "הדפדפן ישאל \"לאפשר לאתר לדעת את מיקומך?\". בוחרים \"בזמן השימוש באתר\". אם סירבתם: סמל המנעול ליד הכתובת ← הרשאות ← מיקום.",
+            "en": "The browser asks \"Allow this site to know your location?\". Choose \"While visiting the site\". If you declined: the lock icon by the address → Permissions → Location."
+          }
+        }
+      ],
+      "setup": {
+        "he": [],
+        "en": []
+      }
+    },
+    {
+      "id": "seating",
+      "name": {
+        "he": "מארגן ההושבה",
+        "en": "Seating Planner"
+      },
+      "tagline": {
+        "he": "תכנון הושבה לאירועים על קנבס: שולחנות, אורחים והושבה אוטומטית",
+        "en": "Plan event seating on a canvas: tables, guests and auto-assign"
+      },
+      "description": {
+        "he": "כלי עברי לתכנון הושבה באירועים: גוררים שולחנות ואלמנטים על קנבס, מנהלים רשימת אורחים, מגדירים קרבה ואילוצים ומקבלים הושבה אוטומטית. בגרסה 2.2 נוספו קטגוריות לאורחים, כללי הסקה וקשרי אורחים בפריסות גרף. כולל היסטוריה, ייצוא והדפסה. אתר בלבד, ללא שרת.",
+        "en": "A Hebrew event seating tool: drag tables and elements on a canvas, manage the guest list, set proximity and constraints and get automatic seating. Version 2.2 adds guest categories, inference rules and graph layouts of guest relations. Includes history, export and printing. A website only, no server."
+      },
+      "highlights": {
+        "he": [
+          "קנבס עם זום, גרירה ושולחנות בצורות שונות",
+          "ניהול אורחים, תגיות והושבה אוטומטית",
+          "הדפסה, ייצוא ושמירה בדפדפן",
+          "פרויקט דוגמה לטעינה בלחיצה",
+          "קטגוריות לאורחים, כללי הסקה ופריסות גרף (גרסה 2.2)"
+        ],
+        "en": [
+          "A canvas with zoom, drag and tables of several shapes",
+          "Guest management, tags and automatic seating",
+          "Printing, export and saving in the browser",
+          "A demo project you can load in one tap",
+          "Guest categories, inference rules and graph layouts (version 2.2)"
+        ]
+      },
+      "platforms": [
+        "web"
+      ],
+      "category": "events",
+      "tags": [
+        "seating",
+        "events",
+        "print",
+        "export",
+        "no-account",
+        "free"
+      ],
+      "released": "2026-06-06",
+      "updated": "2026-06-28",
+      "color": "#9333ea",
+      "icon": "art/icons/seating.svg",
+      "links": {
+        "web": "https://ohadsam.github.io/table_orginizer/",
+        "repo": "https://github.com/ohadsam/table_orginizer"
+      },
+      "apk": {
+        "state": "none",
+        "note": {
+          "he": "אתר בלבד: נפתח בדפדפן.",
+          "en": "A website: opens in the browser."
+        },
+        "pkg": "",
+        "minAndroid": 8
+      },
+      "shots": [
+        {
+          "file": "art/shots/seating/planner.jpg",
+          "caption": {
+            "he": "קנבס ההושבה",
+            "en": "Seating canvas"
+          }
+        }
+      ],
+      "version": "2.2",
+      "status": "stable",
+      "whatsNew": {
+        "he": [
+          "קטגוריות לאורחים",
+          "כללי הסקה",
+          "פריסות גרף",
+          "מערכת גרסאות ו\"מה חדש\""
+        ],
+        "en": [
+          "Guest categories",
+          "Inference rules",
+          "Graph layouts",
+          "A version system and \"What's new\""
+        ]
+      },
+      "source": {
+        "repo": "table_orginizer",
+        "file": "js/config.js",
+        "regex": "APP_VERSION:\\s*'([^']+)'"
+      },
+      "permissions": [],
+      "setup": {
+        "he": [],
+        "en": []
+      }
+    },
+    {
+      "id": "system-designer",
+      "name": {
+        "he": "System Designer",
+        "en": "System Designer"
+      },
+      "tagline": {
+        "he": "בונים דיאגרמות ארכיטקטורה מעל 600 רכיבים, ישירות בדפדפן",
+        "en": "Build architecture diagrams from 600+ components, right in the browser"
+      },
+      "description": {
+        "he": "בונה דיאגרמות מערכת בצד הלקוח: גוררים רכיבים מספרייה של 600+ פריטים (AWS, מסדי נתונים, תורים, פריימוורקים, דפוסי תכן ורכיבי AI), מחברים בחיצים שמנתבים עצמם, מעצבים ומייצאים. בלי שרת ובלי חשבון.",
+        "en": "A client-side system diagram builder: drag components from a library of 600+ items (AWS, databases, queues, frameworks, design patterns and AI blocks), connect them with auto-routing arrows, style and export. No server, no account."
+      },
+      "highlights": {
+        "he": [
+          "ספרייה של 600+ רכיבים ב-28 קטגוריות",
+          "מחברים עם ניתוב אוטומטי סביב מכשולים",
+          "דיאגרמות רצף, תצוגת תלת-ממד ופרויקטי דוגמה",
+          "פלטת פקודות וייצוא"
+        ],
+        "en": [
+          "A library of 600+ components in 28 categories",
+          "Connectors that auto-route around obstacles",
+          "Sequence diagrams, a 3D view and demo projects",
+          "A command palette and export"
+        ]
+      },
+      "platforms": [
+        "pwa"
+      ],
+      "category": "dev",
+      "tags": [
+        "diagram",
+        "architecture",
+        "ai",
+        "export",
+        "offline",
+        "no-account",
+        "free",
+        "productivity"
+      ],
+      "released": "2026-08-14",
+      "updated": "2026-09-09",
+      "color": "#4f46e5",
+      "icon": "art/icons/system-designer.svg",
+      "links": {
+        "web": "https://ohadsam.github.io/system_diagram/",
+        "repo": "https://github.com/ohadsam/system_diagram",
+        "changelog": "https://github.com/ohadsam/system_diagram/blob/main/docs/CHANGELOG.md"
+      },
+      "apk": {
+        "state": "none",
+        "note": {
+          "he": "אתר / PWA: נפתח ומותקן מהדפדפן.",
+          "en": "Website / PWA: opens and installs from the browser."
+        },
+        "pkg": "",
+        "minAndroid": 8
+      },
+      "shots": [
+        {
+          "file": "art/shots/system-designer/canvas-overview.jpg",
+          "caption": {
+            "he": "קנבס העבודה",
+            "en": "The canvas"
+          }
+        },
+        {
+          "file": "art/shots/system-designer/connectors.jpg",
+          "caption": {
+            "he": "מחברים",
+            "en": "Connectors"
+          }
+        },
+        {
+          "file": "art/shots/system-designer/command-palette.jpg",
+          "caption": {
+            "he": "פלטת פקודות",
+            "en": "Command palette"
+          }
+        },
+        {
+          "file": "art/shots/system-designer/demo-projects.jpg",
+          "caption": {
+            "he": "פרויקטי דוגמה",
+            "en": "Demo projects"
+          }
+        }
+      ],
+      "version": "1.61.0",
+      "status": "stable",
+      "whatsNew": {
+        "he": [],
+        "en": []
+      },
+      "source": {
+        "repo": "system_diagram",
+        "file": "js/version.js",
+        "regex": "APP_VERSION\\s*=\\s*'([^']+)'",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## v{v}"
+      },
+      "permissions": [],
+      "setup": {
+        "he": [],
+        "en": []
+      }
+    },
+    {
+      "id": "special-events",
+      "name": {
+        "he": "PresentSimple",
+        "en": "PresentSimple"
+      },
+      "tagline": {
+        "he": "ימי הולדת, נישואין ואזכרות עם לוח עברי, תזכורות וברכות — בנגיעה אחת",
+        "en": "Birthdays, anniversaries and memorials with a Hebrew calendar, reminders and greetings"
+      },
+      "description": {
+        "he": "אפליקציית אנדרואיד נייטיב לניהול אירועים מיוחדים: הזנת תאריך עברי או לועזי, קבוצות ותגיות, תצוגות יום/שבוע/חודש/שנה, כללי תזכורת, תבניות ברכה בוואטסאפ ובמייל, גיבוי, הדפסה וווידג׳טים.",
+        "en": "A native Android app for special events: Hebrew or Gregorian dates, groups and tags, day/week/month/year views, reminder rules, greeting templates for WhatsApp and e-mail, backup, printing and widgets."
+      },
+      "highlights": {
+        "he": [
+          "תאריך עברי או לועזי, סוגים, קבוצות ותגיות",
+          "תצוגות קרובים, יום, שבוע, חודש ושנה",
+          "תזכורות וברכות בנגיעה אחת בוואטסאפ ובמייל",
+          "גיבוי (JSON, CSV, ICS), שיתוף והדפסה",
+          "וידג׳טים, סנכרון דו-כיווני ליומן גוגל וייבוא חכם, ונעילת אפליקציה",
+          "סיכום שנתי וממשק בעברית ובאנגלית"
+        ],
+        "en": [
+          "Hebrew or Gregorian dates, types, groups and tags",
+          "Upcoming, day, week, month and year views",
+          "One-tap reminders and greetings on WhatsApp and e-mail",
+          "Backup (JSON, CSV, ICS), sharing and printing",
+          "Widgets, two-way Google Calendar sync with smart import, and an app lock",
+          "A year in review, and a Hebrew and English interface"
+        ]
+      },
+      "platforms": [
+        "android"
+      ],
+      "category": "events",
+      "tags": [
+        "events",
+        "hebrew-calendar",
+        "reminders",
+        "greetings",
+        "widget",
+        "backup",
+        "print",
+        "sharing"
+      ],
+      "released": "2026-10-17",
+      "updated": "2026-12-05",
+      "color": "#c2185b",
+      "icon": "art/icons/special-events.svg",
+      "links": {
+        "apk": "https://github.com/ohadsam/special_events/releases/download/latest/SpecialEvents.apk",
+        "releases": "https://github.com/ohadsam/special_events/releases/tag/latest",
+        "repo": "https://github.com/ohadsam/special_events",
+        "changelog": "https://github.com/ohadsam/special_events/blob/main/docs/CHANGELOG.md"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.ohadsam.specialevents",
+        "minAndroid": 8,
+        "note": {
+          "he": "",
+          "en": ""
+        }
+      },
+      "shots": [
+        {
+          "file": "art/shots/special-events/upcoming.jpg",
+          "caption": {
+            "he": "אירועים קרובים עם ספירה לאחור",
+            "en": "Upcoming events with a countdown"
+          }
+        },
+        {
+          "file": "art/shots/special-events/event.jpg",
+          "caption": {
+            "he": "פרטי אירוע: תאריך עברי ולועזי וגילאים",
+            "en": "Event details: Hebrew and Gregorian dates and ages"
+          }
+        },
+        {
+          "file": "art/shots/special-events/calendar.jpg",
+          "caption": {
+            "he": "לוח שנה עברי-לועזי עם האירועים שלך",
+            "en": "A Hebrew and Gregorian calendar with your events"
+          }
+        },
+        {
+          "file": "art/shots/special-events/review.jpg",
+          "caption": {
+            "he": "סיכום שנתי: אירועים, ברכות ומתנות",
+            "en": "Year in review: events, greetings and gifts"
+          }
+        }
+      ],
+      "version": "0.37.0",
+      "status": "stable",
+      "whatsNew": {
+        "he": [
+          "מעבר לטלפון חדש: בגיבוי ושיתוף \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים האירועים, התזכורות, הרשימות, הברכות והקבוצות"
+        ],
+        "en": [
+          "Move to a new phone: in Backup and sharing \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Events, reminders, lists, greetings and groups move"
+        ]
+      },
+      "source": {
+        "repo": "special_events",
+        "file": "app/build.gradle.kts",
+        "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## {v}"
+      },
+      "permissions": [
+        {
+          "id": "notifications",
+          "why": {
+            "he": "תזכורות לימי הולדת, נישואין ואזכרות.",
+            "en": "Reminders for birthdays, anniversaries and memorials."
+          }
+        },
+        {
+          "id": "exact_alarms",
+          "why": {
+            "he": "תזכורת בדקה המדויקת.",
+            "en": "A reminder at the exact minute."
+          }
+        },
+        {
+          "id": "contacts",
+          "why": {
+            "he": "רק כשמייבאים ימי הולדת מאנשי הקשר.",
+            "en": "Only when importing birthdays from your contacts."
+          }
+        },
+        {
+          "id": "calendar",
+          "why": {
+            "he": "במסך סנכרון היומן, ובסנכרון האוטומטי ליומן גוגל אם הפעלת אותו.",
+            "en": "On the calendar-sync screen, and for automatic Google Calendar sync if you turn it on."
+          }
+        },
+        {
+          "id": "microphone",
+          "why": {
+            "he": "רק בזמן הקלטת ברכה קולית.",
+            "en": "Only while recording a voice greeting."
+          }
+        },
+        {
+          "id": "sms",
+          "why": {
+            "he": "רק לכלל תזכורת שהגדרתם לשלוח SMS בעצמו.",
+            "en": "Only for a reminder rule you set to send an SMS by itself."
+          }
+        },
+        {
+          "id": "install_packages",
+          "why": {
+            "he": "עדכון האפליקציה מתוך האפליקציה.",
+            "en": "Updating the app from inside it."
+          }
+        },
+        {
+          "id": "internet",
+          "why": {
+            "he": "רק לבדיקת עדכון והורדתו.",
+            "en": "Only to check for and download an update."
+          }
+        },
+        {
+          "id": "boot"
+        },
+        {
+          "id": "vibrate"
+        }
+      ],
+      "setup": {
+        "he": [
+          "ההרשאות נשאלות רק כשנכנסים למסך שצריך אותן (אנשי קשר, יומן, מיקרופון). אפשר לסרב לכל אחת ולהמשיך להשתמש באפליקציה.",
+          "אם התזכורות מגיעות באיחור: \"שעונים מעוררים ותזכורות\" וסוללה \"ללא הגבלה\"."
+        ],
+        "en": [
+          "Permissions are asked only when you open the screen that needs them (contacts, calendar, microphone). You may decline any and keep using the app.",
+          "If reminders arrive late: \"Alarms & reminders\" and \"Unrestricted\" battery."
+        ]
+      }
+    },
+    {
+      "id": "smartring",
+      "name": {
+        "he": "SmartRing",
+        "en": "SmartRing"
+      },
+      "tagline": {
+        "he": "שעון מעורר חכם לאנדרואיד שלא מפספס",
+        "en": "A smart alarm clock for Android that never misses"
+      },
+      "description": {
+        "he": "שעון מעורר באנדרואיד נייטיב (Kotlin + Compose): התראות שחוצות מצב חיסכון, שירות עם wake lock רציף, ווידג׳טים חיים בארבעה גדלים, התאמה לבהיר וכהה, ועדכון ישיר מתוך האפליקציה.",
+        "en": "A native Android alarm clock (Kotlin + Compose): alarms that cut through Doze, a service with a continuous wake lock, live widgets in four sizes, light and dark support and in-app updating."
+      },
+      "highlights": {
+        "he": [
+          "התראות מדויקות שפטורות ממצב Doze",
+          "ווידג׳טים חיים עם ספירה לאחור",
+          "התאמה לצליל או רטט כשהצליל לא זמין",
+          "בדיקת עדכונים, הורדה והתקנה מתוך האפליקציה"
+        ],
+        "en": [
+          "Precise alarms exempt from Doze",
+          "Live widgets with a countdown",
+          "Falls back to the default sound or vibration",
+          "Check, download and install updates inside the app"
+        ]
+      },
+      "platforms": [
+        "android"
+      ],
+      "category": "time",
+      "tags": [
+        "alarm",
+        "widget",
+        "time",
+        "reminders"
+      ],
+      "released": "2026-09-04",
+      "updated": "2026-12-05",
+      "color": "#5b8df6",
+      "icon": "art/icons/smartring.svg",
+      "links": {
+        "apk": "https://github.com/ohadsam/smart_alarm_clock/releases/latest/download/smartring.apk",
+        "sha": "https://github.com/ohadsam/smart_alarm_clock/releases/latest/download/smartring.apk.sha256",
+        "releases": "https://github.com/ohadsam/smart_alarm_clock/releases",
+        "repo": "https://github.com/ohadsam/smart_alarm_clock",
+        "changelog": "https://github.com/ohadsam/smart_alarm_clock/blob/main/docs/CHANGELOG.md"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.smartring.app",
+        "minAndroid": 8,
+        "note": {
+          "he": "",
+          "en": ""
+        }
+      },
+      "shots": [],
+      "version": "1.16.0",
+      "status": "stable",
+      "whatsNew": {
+        "he": [
+          "מעבר לטלפון חדש: בהגדרות \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים השעמורים והתבניות; צלילים אישיים, היסטוריה וצימוד מכשירים לא עוברים"
+        ],
+        "en": [
+          "Move to a new phone: in Settings \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Alarms and templates move; custom sounds, history and device pairing do not"
+        ]
+      },
+      "source": {
+        "repo": "smart_alarm_clock",
+        "file": "app/build.gradle.kts",
+        "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## v{v}"
+      },
+      "permissions": [
+        {
+          "id": "notifications",
+          "why": {
+            "he": "התראת השעון המעורר והודעות האפליקציה.",
+            "en": "The alarm notification and app messages."
+          }
+        },
+        {
+          "id": "exact_alarms",
+          "why": {
+            "he": "צלצול בדקה המדויקת.",
+            "en": "Ringing at the exact minute."
+          }
+        },
+        {
+          "id": "full_screen",
+          "why": {
+            "he": "מסך הצלצול מעל מסך נעול.",
+            "en": "The ringing screen over the lock screen."
+          }
+        },
+        {
+          "id": "battery",
+          "why": {
+            "he": "כדי שהשעון המעורר יפעל גם כשהמכשיר \"ישן\".",
+            "en": "So the alarm works even when the device is \"asleep\"."
+          }
+        },
+        {
+          "id": "audio_files",
+          "why": {
+            "he": "בחירת צליל התראה מהמוזיקה שלכם.",
+            "en": "Choosing an alarm sound from your music."
+          }
+        },
+        {
+          "id": "bluetooth",
+          "why": {
+            "he": "זיווג עם טלפון או שעון.",
+            "en": "Pairing with a phone or watch."
+          }
+        },
+        {
+          "id": "install_packages",
+          "why": {
+            "he": "עדכון האפליקציה מתוך האפליקציה.",
+            "en": "Updating the app from inside it."
+          }
+        },
+        {
+          "id": "nfc"
+        },
+        {
+          "id": "internet",
+          "why": {
+            "he": "רק לבדיקת עדכון והורדתו.",
+            "en": "Only to check for and download an update."
+          }
+        },
+        {
+          "id": "boot"
+        },
+        {
+          "id": "vibrate"
+        },
+        {
+          "id": "foreground_service"
+        }
+      ],
+      "setup": {
+        "he": [
+          "בשעון מעורר זה קריטי: אשרו התראות, \"שעונים מעוררים ותזכורות\", \"התראות במסך מלא\" ו\"ללא הגבלה\" בסוללה, אחרת הצלצול עלול להתעכב.",
+          "אחרי ההתקנה בדקו שעון מעורר לעוד דקה אחת לפני שסומכים עליו בבוקר."
+        ],
+        "en": [
+          "For an alarm clock this matters: allow notifications, \"Alarms & reminders\", \"Full-screen notifications\" and \"Unrestricted\" battery, otherwise ringing may be late.",
+          "After installing, test an alarm one minute ahead before relying on it in the morning."
+        ]
+      }
+    },
+    {
+      "id": "clockwise",
+      "name": {
+        "he": "ClockWise",
+        "en": "ClockWise"
+      },
+      "tagline": {
+        "he": "ווידג׳ט שעון ומזג אוויר גדול ושקוף, עם לוח בקרה, טיימרים ושעון Wear OS",
+        "en": "A big transparent clock and weather widget, with a dashboard, timers and a Wear OS tile"
+      },
+      "description": {
+        "he": "אפליקציית אנדרואיד נייטיב שבנויה סביב ווידג׳ט ענק, שקוף ובגודל משתנה: שעון פליפ / דיגיטלי / אנלוגי, מזג אוויר עם תחזית גשם, תאריך עברי ולועזי עם חגים, השעון המעורר הבא ואירועי יומן. באפליקציה לוח בקרה עם כרטיסים (היום והבא, מזג אוויר, מקומות, אירועים, שקיעה והדלקת נרות, צעדים, שעונים בעולם, מפה), שעוני עצר וטיימרים, מצב שבת וחג, פרשת השבוע וספירת העומר, וגיבוי. כולל גם אריח תאריך לשעון Wear OS.",
+        "en": "A native Android app built around a huge, transparent, resizable widget: flip / digital / analog clock, weather with a rain outlook, Hebrew and Gregorian dates with holidays, the next alarm and calendar events. The app adds a dashboard of cards (today and next, weather, places, events, sunset and candle lighting, steps, world clocks, map), stopwatches and timers, Shabbat and Yom Tov mode, the weekly portion and Omer count, and backup. It also includes a date tile for a Wear OS watch."
+      },
+      "highlights": {
+        "he": [
+          "שעון פליפ, דיגיטלי או אנלוגי בשקיפות מלאה, ולכל ווידג׳ט הגדרות משלו",
+          "לוח בקרה עם כרטיס \"היום והבא\": חג, מזג אוויר, שעון מעורר, אירועים וטיימרים ברשימה אחת",
+          "מצב שבת וחג, פרשת השבוע, ספירת העומר והתראת הדלקת נרות",
+          "טיימר מרווחים (עבודה / מנוחה / סבבים), שעוני עצר וטיימרים מרובים",
+          "גיבוי לקובץ, קיצורי דרך ושיתוף האפליקציה בוואטסאפ ובמייל",
+          "אריח תאריך לשעון Wear OS (קובץ APK נפרד באותו עמוד)",
+          "באנר מוזיקה קטן שמופיע כשאפליקציית SoundLikeIt מנגנת"
+        ],
+        "en": [
+          "Flip, digital or analog clock with full transparency, and separate settings per widget",
+          "A dashboard with a \"Today and next\" card: holiday, weather, alarm, events and timers in one list",
+          "Shabbat and Yom Tov mode, the weekly portion, Omer count and a candle-lighting alert",
+          "An interval timer (work / rest / rounds), plus several stopwatches and timers",
+          "Backup to a file, shortcuts, and sharing the app on WhatsApp or e-mail",
+          "A date tile for a Wear OS watch (a separate APK on the same page)",
+          "A small music banner while SoundLikeIt plays"
+        ]
+      },
+      "platforms": [
+        "android"
+      ],
+      "category": "time",
+      "tags": [
+        "widget",
+        "weather",
+        "hebrew-calendar",
+        "calendar",
+        "time",
+        "timer",
+        "wearos"
+      ],
+      "status": "beta",
+      "released": "2026-11-19",
+      "updated": "2026-12-08",
+      "color": "#0b2a3c",
+      "icon": "art/icons/clockwise.svg",
+      "links": {
+        "releases": "https://github.com/ohadsam/clock_weather_widget/releases/tag/latest",
+        "repo": "https://github.com/ohadsam/clock_weather_widget",
+        "changelog": "https://github.com/ohadsam/clock_weather_widget/blob/main/docs/CHANGELOG.md",
+        "apk": "https://github.com/ohadsam/clock_weather_widget/releases/download/latest/ClockWise.apk",
+        "sha": "https://github.com/ohadsam/clock_weather_widget/releases/download/latest/ClockWise.apk.sha256"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.clockweather.app",
+        "minAndroid": 8,
+        "note": {
+          "he": "זו גרסת Pre-release שמתעדכנת בכל שינוי. באותו עמוד ההורדות יש גם ClockWiseWear.apk לשעון Wear OS.",
+          "en": "This is a pre-release that updates with every change. The same release page also has ClockWiseWear.apk for a Wear OS watch."
+        }
+      },
+      "shots": [],
+      "version": "0.6.1",
+      "whatsNew": {
+        "he": [
+          "תוקנה חסימת ההתקנה של Google Play Protect (\"האפליקציה נחסמה כדי להגן על המכשיר\"). הסיבה הייתה הרשאת \"גישה להתראות\" של באנר המוזיקה, והיא הוסרה.",
+          "באנר המוזיקה כבוי כרגע ויחזור כשאפליקציית המוזיקה תוכל לשלוח את המידע בעצמה, בלי הרשאה.",
+          "התקנה מעל גרסה קיימת ממשיכה לעבוד: אותו שם חבילה ואותו מפתח חתימה."
+        ],
+        "en": [
+          "Fixed the install being blocked by Google Play Protect (\"App blocked to protect the device\"). The cause was the music banner's \"Notification access\" permission, which is now removed.",
+          "The music banner is off for now and will return when the music app can send its state itself, with no permission.",
+          "Updating over an existing install still works: same package name and signing key."
+        ]
+      },
+      "source": {
+        "repo": "clock_weather_widget",
+        "file": "app/build.gradle.kts",
+        "regex": "appVersionName\\s*=\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## {v}"
+      },
+      "permissions": [
+        {
+          "id": "location",
+          "why": {
+            "he": "אופציונלי: מקום \"נוכחי\" (מדויק-בערך בלבד) למזג האוויר. עיר קבועה לא דורשת הרשאה.",
+            "en": "Optional: a \"current\" place (approximate only) for the weather. A fixed city needs no permission."
+          }
+        },
+        {
+          "id": "calendar",
+          "why": {
+            "he": "אופציונלי: באנר אירועי היום (קריאה בלבד).",
+            "en": "Optional: the today's-events banner (read only)."
+          }
+        },
+        {
+          "id": "activity",
+          "why": {
+            "he": "אופציונלי: צעדי היום מחיישן הצעדים.",
+            "en": "Optional: today's steps from the step sensor."
+          }
+        },
+        {
+          "id": "notifications",
+          "why": {
+            "he": "אופציונלי: התראת סיום ספירה ו\"גשם בדרך\".",
+            "en": "Optional: countdown-finished and \"rain is coming\" alerts."
+          }
+        },
+        {
+          "id": "events_link",
+          "why": {
+            "he": "אופציונלי: אירועים קרובים מאפליקציית \"PresentSimple\".",
+            "en": "Optional: upcoming events from the \"PresentSimple\" app."
+          }
+        },
+        {
+          "id": "exact_alarms",
+          "why": {
+            "he": "שעון הפליפ צריך להתחלף בדקה המדויקת.",
+            "en": "The flip clock must change on the exact minute."
+          }
+        },
+        {
+          "id": "notification_access",
+          "why": {
+            "he": "אופציונלי: באנר המוזיקה (מה מתנגן ב-SoundLikeIt, ונגן / דלג).",
+            "en": "Optional: the music banner (what SoundLikeIt plays, and play / skip)."
+          }
+        },
+        {
+          "id": "install_packages",
+          "why": {
+            "he": "עדכון האפליקציה מתוך האפליקציה.",
+            "en": "Updating the app from inside it."
+          }
+        },
+        {
+          "id": "internet",
+          "why": {
+            "he": "מזג אוויר וחיפוש מקום (אפשר לכבות).",
+            "en": "Weather and place search (can be switched off)."
+          }
+        },
+        {
+          "id": "boot"
+        }
+      ],
+      "setup": {
+        "he": [
+          "זהו ווידג׳ט: אחרי ההתקנה לוחצים ארוכות על מסך הבית ← וידג׳טים ← ClockWise, וגוררים. אפשר לשנות גודל.",
+          "כל ההרשאות אופציונליות; בלעדיהן הווידג׳ט עובד עם עיר קבועה.",
+          "שעון Wear OS: מורידים את ClockWiseWear.apk מאותו עמוד release ומתקינים אותו על השעון (דרך אפליקציית השעון של היצרן או ADB)."
+        ],
+        "en": [
+          "This is a widget: after installing, long-press the home screen → Widgets → ClockWise, and drag it. You can resize it.",
+          "Every permission is optional; without them the widget works with a fixed city.",
+          "Wear OS watch: download ClockWiseWear.apk from the same release page and install it on the watch (through the watch maker's app or ADB)."
+        ]
+      }
+    },
+    {
+      "id": "file-manager",
+      "name": {
+        "he": "Extended File Manager",
+        "en": "Extended File Manager"
+      },
+      "tagline": {
+        "he": "מנהל קבצים מתקדם: סינון, קיבוץ, כפילויות ותצוגה מקדימה",
+        "en": "An advanced file manager: filters, grouping, duplicates and previews"
+      },
+      "description": {
+        "he": "מנהל קבצים נייטיב (Kotlin + Compose) עם סינון, מיון וקיבוץ, חיפוש טקסט מלא, איתור כפילויות ברקע, תצוגה מקדימה של תמונות, וידאו, שמע ו-PDF, מועדפות עם תגיות, סל מחזור, יועץ אחסון ויומן פעולות.",
+        "en": "A native file manager (Kotlin + Compose) with filtering, sorting and grouping, full-text search, background duplicate finder, previews of images, video, audio and PDF, favorites with tags, an undoable trash, a storage advisor and an audit log."
+      },
+      "highlights": {
+        "he": [
+          "סינון, מיון וקיבוץ גמישים וחיפוש מלא",
+          "איתור כפילויות ומחיקה קבוצתית",
+          "תצוגה מקדימה לתמונות, וידאו, שמע ו-PDF",
+          "מועדפות, תגיות, נעילה מפני מחיקה והערות",
+          "דחיסה וחילוץ, סל מחזור ויועץ אחסון"
+        ],
+        "en": [
+          "Flexible filter, sort and group, and full search",
+          "Duplicate finder with bulk delete",
+          "Previews for images, video, audio and PDF",
+          "Favorites, tags, delete-lock and notes",
+          "Compress and extract, a trash and a storage advisor"
+        ]
+      },
+      "platforms": [
+        "android"
+      ],
+      "category": "files",
+      "tags": [
+        "files",
+        "duplicates",
+        "backup",
+        "productivity"
+      ],
+      "status": "beta",
+      "released": "2026-09-28",
+      "updated": "2026-10-09",
+      "color": "#2e5c8a",
+      "icon": "art/icons/file-manager.svg",
+      "links": {
+        "repo": "https://github.com/ohadsam/ExtendedFileManager",
+        "changelog": "https://github.com/ohadsam/ExtendedFileManager/blob/main/docs/CHANGELOG.md"
+      },
+      "apk": {
+        "state": "none",
+        "pkg": "com.efm.filemanager",
+        "minAndroid": 8,
+        "note": {
+          "he": "אין כרגע קובץ APK ציבורי. הגרסאות נבנות ב-GitHub Actions ודורשות התחברות ל-GitHub.",
+          "en": "No public APK yet. Builds come from GitHub Actions and need a GitHub sign-in."
+        }
+      },
+      "shots": [],
+      "version": "0.23.8",
+      "whatsNew": {
+        "he": [
+          "ייצוא וייבוא של פריסות שמורות."
+        ],
+        "en": [
+          "Export and import of saved layouts."
+        ]
+      },
+      "source": {
+        "repo": "ExtendedFileManager",
+        "file": "app/build.gradle.kts",
+        "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## v{v}"
+      },
+      "permissions": [
+        {
+          "id": "notifications",
+          "why": {
+            "he": "התראות על פעולות ארוכות ברקע, כמו סריקת כפילויות.",
+            "en": "Alerts for long background jobs such as the duplicate scan."
+          }
+        }
+      ],
+      "setup": {
+        "he": [
+          "האפליקציה לא מבקשת \"גישה לכל הקבצים\": בוחרים תיקיות דרך בוחר הקבצים של המערכת ולוחצים \"השתמש בתיקייה זו\"."
+        ],
+        "en": [
+          "The app does not ask for \"all files access\": you pick folders through the system file picker and tap \"Use this folder\"."
+        ]
+      }
+    },
+    {
+      "id": "tehilim",
+      "name": {
+        "he": "תהילים יומי",
+        "en": "Tehilim Daily"
+      },
+      "tagline": {
+        "he": "קריאת תהילים לפי היום, עם תזכורות שמכבדות שבת וחג",
+        "en": "Read Tehilim by day, with reminders that respect Shabbat and Yom Tov"
+      },
+      "description": {
+        "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לקריאת תהילים לפי יום בחודש העברי או בשבוע, עם מועדפות לרפואה ולעילוי נשמה, סימניות, מעקב אמירה, תזכורות שמכבדות שבת וחג, וידג׳טים. הטקסט מספריא נשמר במכשיר.",
+        "en": "A native Android app (Kotlin + Compose) for reading Tehilim by Hebrew day of month or weekday, with favorites for healing and in memory, bookmarks, said-tracking, reminders that respect Shabbat and Yom Tov, and widgets. The Sefaria text is cached on the device."
+      },
+      "highlights": {
+        "he": [
+          "קריאה לפי יום בחודש העברי, יום בשבוע או לפי הסדר",
+          "מועדפות לרפואה ולעילוי נשמה",
+          "תזכורות שלא מופיעות בשבת ובחג",
+          "סימניות, מעקב אמירה וווידג׳טים"
+        ],
+        "en": [
+          "Read by Hebrew day of month, weekday or in order",
+          "Favorites for healing and in memory",
+          "Reminders that stay quiet on Shabbat and Yom Tov",
+          "Bookmarks, said-tracking and widgets"
+        ]
+      },
+      "platforms": [
+        "android"
+      ],
+      "category": "faith",
+      "tags": [
+        "tehilim",
+        "torah",
+        "prayer",
+        "reminders",
+        "widget",
+        "hebrew-calendar"
+      ],
+      "released": "2026-10-10",
+      "updated": "2026-12-08",
+      "color": "#f2c14e",
+      "icon": "art/icons/tehilim.svg",
+      "links": {
+        "releases": "https://github.com/ohadsam/Tehilim_Daily/releases/latest",
+        "repo": "https://github.com/ohadsam/Tehilim_Daily",
+        "changelog": "https://github.com/ohadsam/Tehilim_Daily/blob/main/docs/CHANGELOG.md",
+        "apk": "https://github.com/ohadsam/Tehilim_Daily/releases/latest/download/tehilim-daily.apk",
+        "sha": "https://github.com/ohadsam/Tehilim_Daily/releases/latest/download/tehilim-daily.apk.sha256"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.ohadsam.tehilim",
+        "minAndroid": 8,
+        "private": false,
+        "note": {
+          "he": "",
+          "en": ""
+        }
+      },
+      "shots": [],
+      "version": "0.19.0",
+      "status": "stable",
+      "whatsNew": {
+        "he": [
+          "חיפוש אחד לכל האפליקציה: פרקים, פסוקים, מועדפים, שמות, סימניות, תזכורות והגדרות",
+          "מראה חדש: פינות מעוגלות, צבעים חמים אחידים ומסך ״עוד״ מסודר",
+          "ווידג׳ט הקריאה: כפתור 📕 שמחזיר למסך הנחיתה בלחיצה אחת",
+          "עדכונים: בדיקה אוטומטית יומית, התראה על גרסה חדשה והתקנה מתוך האפליקציה",
+          "שיתוף וחלוקת תהילים בין כמה אנשים בוואטסאפ ובאימייל"
+        ],
+        "en": [
+          "One search for the whole app: chapters, verses, favorites, names, bookmarks, reminders and settings",
+          "Fresh look: rounded corners, warm consistent colours and a tidier More screen",
+          "Reading widget: a 📕 button that returns to the landing screen in one tap",
+          "Updates: daily automatic check, a notification for new versions and install from inside the app",
+          "Share and divide Tehilim between several people via WhatsApp or e-mail"
+        ]
+      },
+      "source": {
+        "repo": "Tehilim_Daily",
+        "file": "app/build.gradle.kts",
+        "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## {v}"
+      },
+      "permissions": [
+        {
+          "id": "notifications",
+          "why": {
+            "he": "תזכורות לקריאת תהילים (שלא מופיעות בשבת ובחג).",
+            "en": "Reminders to read Tehilim (silent on Shabbat and Yom Tov)."
+          }
+        },
+        {
+          "id": "exact_alarms",
+          "why": {
+            "he": "תזכורת בשעה המדויקת.",
+            "en": "A reminder at the exact time."
+          }
+        },
+        {
+          "id": "location",
+          "why": {
+            "he": "אופציונלי: זמני שבת וחג לפי מקום (מדויק-בערך בלבד).",
+            "en": "Optional: Shabbat and Yom Tov times by place (approximate only)."
+          }
+        },
+        {
+          "id": "install_packages",
+          "why": {
+            "he": "עדכון האפליקציה מתוך האפליקציה.",
+            "en": "Updating the app from inside it."
+          }
+        },
+        {
+          "id": "internet",
+          "why": {
+            "he": "הורדת נוסח הפרקים מספריא, ובדיקת עדכון.",
+            "en": "Downloading the chapters from Sefaria, and the update check."
+          }
+        },
+        {
+          "id": "boot"
+        },
+        {
+          "id": "vibrate"
+        }
+      ],
+      "setup": {
+        "he": [
+          "אחרי ההתקנה אפשר להוסיף וידג׳ט: לחיצה ארוכה על מסך הבית ← וידג׳טים ← תהילים יומי (או מתוך האפליקציה: עוד ← הוספת וידג׳ט).",
+          "אשרו התראות ו\"שעונים מעוררים ותזכורות\" כדי שהתזכורות יגיעו בזמן."
+        ],
+        "en": [
+          "After installing you can add a widget: long-press the home screen → Widgets → Tehilim Daily (or in the app: More → Add widget).",
+          "Allow notifications and \"Alarms & reminders\" so reminders arrive on time."
+        ]
+      }
+    },
+    {
+      "id": "os-music",
+      "name": {
+        "he": "SoundLikeIt",
+        "en": "SoundLikeIt"
+      },
+      "tagline": {
+        "he": "רדיו, שירים מיוטיוב וספרייה חכמה באפליקציית נגן אחת",
+        "en": "Radio, YouTube songs and a smart library in one music player"
+      },
+      "description": {
+        "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לשימוש אישי: תחנות רדיו ושירים מיוטיוב כאודיו, ספרייה חכמה עם תיוגים, וידג׳טים והשמעה מתוזמנת. הגרסה הנוכחית היא השלד הראשון: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף. עוד יכולות מגיעות בעדכונים. (לשעבר OS Music)",
+        "en": "A native Android app (Kotlin + Compose) for personal use: radio stations and YouTube songs as audio, a smart tagged library, widgets and scheduled playback. The current version is the first skeleton: Hebrew and English, a guide, in-app updates and sharing. More arrives in updates. (formerly OS Music)"
+      },
+      "highlights": {
+        "he": [
+          "רדיו: גלגלצ, רשת ג׳, גלי צה״ל ו-99FM",
+          "שירים מיוטיוב כאודיו: חיפוש או הדבקת קישור, בלי חשבון",
+          "ספרייה חכמה: תיקיות, תיוק אוטומטי לפי אמן, מועדפים, הכי מושמעים",
+          "שירים מהטלפון: מוסיפים קבצי שמע משלכם לספרייה",
+          "תיוג אוטומטי (יום הולדת, חגים, ילדים, סגנון...) וחיפוש בעברית ובאנגלית",
+          "שינוי שם עם הצעות לשמות נקיים, וחזרה לשם המקורי",
+          "רקדן ואקולייזר במסך הנגן שזזים לפי הקצב",
+          "ווידג'טים למסך הבית: רדיו, נגן קטן וספרייה (לחיצה אחת מנגנת מיקס מעורבב)",
+          "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
+          "הנמכה הדרגתית לפני שינה וכפתורי השתקה מהירים",
+          "חיפוש חכם ואשף פלייליסטים",
+          "השמעות מתוזמנות עם עלייה הדרגתית של הקול",
+          "גיבוי ושחזור בקובץ אחד",
+          "מצב נהיגה ומגבלת אחסון",
+          "וידאו לשיר מיוטיוב (כבוי כברירת מחדל) ולוח התראות: ניגון/השהיה",
+          "שיתוף קישור יוטיוב או רשימת השמעה אל האפליקציה, תור השמעה, ההאזנה שלי, השיר של היום ואיתור כפילויות"
+        ],
+        "en": [
+          "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
+          "YouTube songs as audio: search or paste a link, no account",
+          "Smart library: folders, automatic filing by artist, favorites, most played",
+          "Songs from the phone: add your own audio files to the library",
+          "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
+          "Rename with clean suggested names, or go back to the original",
+          "A dancer and an equalizer on the player that move to the beat",
+          "Home-screen widgets: radio, mini player and library (one tap plays a shuffled mix)",
+          "A full player that keeps playing with the screen off, lock-screen controls",
+          "Bedtime fade and quick mute buttons",
+          "Smart search and a playlist wizard",
+          "Scheduled plays with fade-in and auto-stop",
+          "Backup and restore in one file",
+          "Driving mode and a storage limit",
+          "Video for YouTube songs (off by default) and a Play / pause tile",
+          "Share a YouTube link or playlist to the app, a play queue, My listening, song of the day and a duplicate finder"
+        ]
+      },
+      "platforms": [
+        "android"
+      ],
+      "category": "tools",
+      "tags": [
+        "widget",
+        "reminders",
+        "sharing",
+        "no-account"
+      ],
+      "released": "2026-12-03",
+      "updated": "2026-12-07",
+      "color": "#7c3aed",
+      "icon": "art/icons/os-music.svg",
+      "links": {
+        "releases": "https://github.com/ohadsam/os_music/releases/latest",
+        "repo": "https://github.com/ohadsam/os_music",
+        "changelog": "https://github.com/ohadsam/os_music/blob/main/docs/CHANGELOG.md",
+        "apk": "https://github.com/ohadsam/os_music/releases/latest/download/os-music.apk",
+        "sha": "https://github.com/ohadsam/os_music/releases/latest/download/os-music.apk.sha256"
+      },
+      "apk": {
+        "state": "direct",
+        "pkg": "com.ohadsam.osmusic",
+        "minAndroid": 9,
+        "private": false,
+        "note": {
+          "he": "לשימוש אישי בלבד. התוכן מיוטיוב שייך לבעליו.",
+          "en": "For personal use only. YouTube content belongs to its owners."
+        }
+      },
+      "shots": [
+        {
+          "file": "art/shots/os-music/home-he.jpg",
+          "caption": {
+            "he": "מסך הבית",
+            "en": "Home"
+          }
+        },
+        {
+          "file": "art/shots/os-music/home-holiday-he.jpg",
+          "caption": {
+            "he": "ברכת חג עם סמל מאויר",
+            "en": "A holiday greeting with an illustrated symbol"
+          }
+        },
+        {
+          "file": "art/shots/os-music/youtube-he.jpg",
+          "caption": {
+            "he": "חיפוש שירים מיוטיוב",
+            "en": "Searching YouTube songs"
+          }
+        },
+        {
+          "file": "art/shots/os-music/playlists-he.jpg",
+          "caption": {
+            "he": "רשימות השמעה",
+            "en": "Playlists"
+          }
+        },
+        {
+          "file": "art/shots/os-music/search-he.jpg",
+          "caption": {
+            "he": "חיפוש בכל האפליקציה",
+            "en": "Search the whole app"
+          }
+        },
+        {
+          "file": "art/shots/os-music/storage-he.jpg",
+          "caption": {
+            "he": "שירים שמורים והצעת ניקוי",
+            "en": "Saved songs and cleanup suggestion"
+          }
+        },
+        {
+          "file": "art/shots/os-music/now-he.jpg",
+          "caption": {
+            "he": "הנגן המלא: רקדן, אקולייזר וכפתורים גדולים",
+            "en": "The full player: dancer, equalizer and big buttons"
+          }
+        },
+        {
+          "file": "art/shots/os-music/dancers-he.jpg",
+          "caption": {
+            "he": "שישה רקדנים, כולל מוצי וקלאודי החדשים",
+            "en": "Six dancers, including the new Mochi and Cloudy"
+          }
+        },
+        {
+          "file": "art/shots/os-music/kids-he.jpg",
+          "caption": {
+            "he": "מצב ילדים: אריחים גדולים וכפתור אחד",
+            "en": "Kids mode: big tiles and one button"
+          }
+        },
+        {
+          "file": "art/shots/os-music/library-empty-he.jpg",
+          "caption": {
+            "he": "ספרייה ריקה, עם פיפ",
+            "en": "An empty library, with Pip"
+          }
+        },
+        {
+          "file": "art/shots/os-music/library-he.jpg",
+          "caption": {
+            "he": "הספרייה: תיקיות ותיוגים אוטומטיים",
+            "en": "The library: folders and automatic tags"
+          }
+        },
+        {
+          "file": "art/shots/os-music/library-tags-en.jpg",
+          "caption": {
+            "he": "סינון לפי תיוגים (באנגלית, בהיר)",
+            "en": "Filtering by tags (English, light)"
+          }
+        },
+        {
+          "file": "art/shots/os-music/settings-he.jpg",
+          "caption": {
+            "he": "הגדרות והרשאות",
+            "en": "Settings and permissions"
+          }
+        },
+        {
+          "file": "art/shots/os-music/guide-he.jpg",
+          "caption": {
+            "he": "המדריך בתוך האפליקציה",
+            "en": "The in-app guide"
+          }
+        }
+      ],
+      "version": "0.66.0",
+      "status": "beta",
+      "whatsNew": {
+        "he": [
+          "בחיפוש ביוטיוב: הצג תוצאות נוספות, סרטונים לצד שירים ושנת הוספה עם מיון",
+          "ClockWise יכול להציג מה מתנגן",
+          "ClockWise יכול עכשיו להציג מה מתנגן באפליקציה, בלי הרשאות מיוחדות (אישור חד-פעמי)."
+        ],
+        "en": [
+          "YouTube search: show more results, videos next to songs, and year added with sorting",
+          "ClockWise can show what plays",
+          "ClockWise can now show what is playing here, without special permissions (one-time allow)."
+        ]
+      },
+      "source": {
+        "repo": "os_music",
+        "file": "version.json",
+        "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
+        "changelog": "docs/CHANGELOG.md",
+        "heading": "## {v}"
+      },
+      "permissions": [
+        {
+          "id": "internet",
+          "why": {
+            "he": "רדיו, חיפוש יוטיוב ובדיקת עדכון.",
+            "en": "Radio, YouTube search and the update check."
+          }
+        },
+        {
+          "id": "foreground_service",
+          "why": {
+            "he": "כדי שהמוזיקה תמשיך כשהמסך כבוי.",
+            "en": "So the music keeps playing with the screen off."
+          }
+        },
+        {
+          "id": "notifications",
+          "why": {
+            "he": "הנגן בהתראה ובמסך הנעילה.",
+            "en": "The player in the notification and lock screen."
+          }
+        },
+        {
+          "id": "battery",
+          "why": {
+            "he": "אופציונלי: שהטלפון לא יפסיק את המוזיקה ברקע.",
+            "en": "Optional: stops the phone pausing the music in the background."
+          }
+        },
+        {
+          "id": "install_packages",
+          "why": {
+            "he": "עדכון האפליקציה מתוך האפליקציה.",
+            "en": "Updating the app from inside it."
+          }
+        },
+        {
+          "id": "exact_alarms",
+          "why": {
+            "he": "כדי שהשמעה מתוזמנת תתחיל בדיוק בשעה שבחרת.",
+            "en": "So a scheduled play starts exactly at the time you chose."
+          }
+        },
+        {
+          "id": "boot",
+          "why": {
+            "he": "כדי שההשמעות המתוזמנות ימשיכו לעבוד אחרי הפעלה מחדש של הטלפון.",
+            "en": "So scheduled plays keep working after the phone restarts."
+          }
+        }
+      ],
+      "setup": {
+        "he": [
+          "הגרסה הראשונה היא שלד: רדיו, יוטיוב וספרייה מגיעים בעדכונים. העדכונים מתבצעים מתוך האפליקציה (הגדרות ← עדכונים); בפעם הראשונה אנדרואיד מבקש לאפשר התקנת עדכונים."
+        ],
+        "en": [
+          "The first version is a skeleton: radio, YouTube and the library arrive in updates. Updates run inside the app (Settings → Updates); the first time Android asks to allow installing updates."
+        ]
+      }
+    }
+  ],
+  "permissions": {
+    "notifications": {
+      "level": "ask",
+      "name": {
+        "he": "התראות",
+        "en": "Notifications"
+      },
+      "what": {
+        "he": "להציג תזכורות והודעות מהאפליקציה.",
+        "en": "To show reminders and messages from the app."
+      },
+      "how": {
+        "he": "באנדרואיד 13 ומעלה מופיע חלון \"לאפשר לאפליקציה לשלוח לך התראות?\". לוחצים \"אפשר\" (Allow).",
+        "en": "On Android 13+ a dialog asks \"Allow the app to send you notifications?\". Tap \"Allow\"."
+      }
+    },
+    "location": {
+      "level": "ask",
+      "name": {
+        "he": "מיקום",
+        "en": "Location"
+      },
+      "what": {
+        "he": "לדעת איפה אתם, לפי מה שהאפליקציה עושה.",
+        "en": "To know where you are, for what the app does."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר גישה למיקום המכשיר?\". בוחרים \"בזמן השימוש באפליקציה\" (While using the app), ואם יש בחירה גם \"מדויק\" (Precise).",
+        "en": "A dialog \"Allow access to this device's location?\" appears. Choose \"While using the app\", and \"Precise\" if offered."
+      }
+    },
+    "background_location": {
+      "level": "special",
+      "name": {
+        "he": "מיקום ברקע (\"תמיד\")",
+        "en": "Background location (\"all the time\")"
+      },
+      "what": {
+        "he": "כדי שזיהוי יעבוד כשהאפליקציה סגורה.",
+        "en": "So detection works while the app is closed."
+      },
+      "how": {
+        "he": "אי אפשר לאשר זאת בחלון קופץ רגיל: האפליקציה פותחת את דף ההרשאות שלה בהגדרות. נכנסים ל\"מיקום\" ובוחרים \"אפשר כל הזמן\" (Allow all the time).",
+        "en": "It cannot be granted from a normal pop-up: the app opens its permission page in Settings. Open \"Location\" and choose \"Allow all the time\"."
+      }
+    },
+    "activity": {
+      "level": "ask",
+      "name": {
+        "he": "פעילות גופנית",
+        "en": "Physical activity"
+      },
+      "what": {
+        "he": "לספור צעדים מחיישן הצעדים של הטלפון.",
+        "en": "To count steps from the phone's step sensor."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר גישה לפעילות הגופנית שלך?\". לוחצים \"אפשר\".",
+        "en": "A dialog \"Allow access to your physical activity?\" appears. Tap \"Allow\"."
+      }
+    },
+    "exact_alarms": {
+      "level": "special",
+      "name": {
+        "he": "התראות ושעונים מעוררים מדויקים",
+        "en": "Alarms & reminders (exact)"
+      },
+      "what": {
+        "he": "כדי שתזכורות ושעונים יצלצלו בדקה המדויקת.",
+        "en": "So reminders and alarms ring at the exact minute."
+      },
+      "how": {
+        "he": "באנדרואיד 12 ומטה, ובחלק מהמכשירים גם בגרסאות חדשות, צריך לאשר ידנית: הגדרות ← אפליקציות ← גישה מיוחדת ← \"שעונים מעוררים ותזכורות\" ← בוחרים את האפליקציה ומפעילים. באנדרואיד 13+ אפליקציות שעון מקבלות זאת אוטומטית.",
+        "en": "On Android 12 and below, and on some newer devices, allow it by hand: Settings → Apps → Special app access → \"Alarms & reminders\" → pick the app and turn it on. On Android 13+ clock apps get it automatically."
+      }
+    },
+    "full_screen": {
+      "level": "special",
+      "name": {
+        "he": "התראות במסך מלא",
+        "en": "Full-screen notifications"
+      },
+      "what": {
+        "he": "להציג שעון מעורר מעל מסך נעול.",
+        "en": "To show an alarm over the lock screen."
+      },
+      "how": {
+        "he": "באנדרואיד 14 ומעלה לפעמים כבוי כברירת מחדל: הגדרות ← אפליקציות ← גישה מיוחדת ← \"התראות במסך מלא\" ← מפעילים לאפליקציה.",
+        "en": "On Android 14+ it is sometimes off by default: Settings → Apps → Special app access → \"Full-screen notifications\" → turn it on for the app."
+      }
+    },
+    "battery": {
+      "level": "special",
+      "name": {
+        "he": "פטור מחיסכון בסוללה",
+        "en": "Battery optimisation exemption"
+      },
+      "what": {
+        "he": "כדי שהאפליקציה לא תיעצר ברקע.",
+        "en": "So the app is not stopped in the background."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר לאפליקציה לפעול תמיד ברקע?\" - לוחצים \"אפשר\". אם אין: הגדרות ← אפליקציות ← האפליקציה ← סוללה ← \"ללא הגבלה\" (Unrestricted). ב-Xiaomi גם \"הפעלה אוטומטית\" (Autostart).",
+        "en": "A dialog \"Let the app always run in the background?\" appears: tap \"Allow\". If not: Settings → Apps → the app → Battery → \"Unrestricted\". On Xiaomi also turn on \"Autostart\"."
+      }
+    },
+    "install_packages": {
+      "level": "special",
+      "name": {
+        "he": "התקנת אפליקציות לא מוכרות (לעדכון)",
+        "en": "Install unknown apps (for updating)"
+      },
+      "what": {
+        "he": "כדי לעדכן את האפליקציה מתוך עצמה.",
+        "en": "To update the app from inside itself."
+      },
+      "how": {
+        "he": "מופיע רק כשלוחצים \"התקנת העדכון\" בפעם הראשונה: אנדרואיד פותח הגדרות. מפעילים \"אפשר ממקור זה\" וחוזרים אחורה, ואז לוחצים שוב.",
+        "en": "Only appears the first time you tap \"Install update\": Android opens Settings. Turn on \"Allow from this source\", go back, and tap again."
+      }
+    },
+    "bluetooth": {
+      "level": "ask",
+      "name": {
+        "he": "מכשירים קרובים (Bluetooth)",
+        "en": "Nearby devices (Bluetooth)"
+      },
+      "what": {
+        "he": "לחבר או לזהות מכשיר Bluetooth.",
+        "en": "To connect to or detect a Bluetooth device."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר גישה למכשירים בקרבת מקום?\". לוחצים \"אפשר\".",
+        "en": "A dialog \"Allow access to nearby devices?\" appears. Tap \"Allow\"."
+      }
+    },
+    "camera": {
+      "level": "ask",
+      "name": {
+        "he": "מצלמה",
+        "en": "Camera"
+      },
+      "what": {
+        "he": "לצלם תמונה.",
+        "en": "To take a photo."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר צילום תמונות והקלטת וידאו?\". בוחרים \"בזמן השימוש באפליקציה\".",
+        "en": "A dialog \"Allow taking pictures and recording video?\" appears. Choose \"While using the app\"."
+      }
+    },
+    "microphone": {
+      "level": "ask",
+      "name": {
+        "he": "מיקרופון",
+        "en": "Microphone"
+      },
+      "what": {
+        "he": "להקליט קול.",
+        "en": "To record sound."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר הקלטת אודיו?\". בוחרים \"בזמן השימוש באפליקציה\". המיקרופון פעיל רק בזמן הקלטה.",
+        "en": "A dialog \"Allow recording audio?\" appears. Choose \"While using the app\". The microphone is only on while recording."
+      }
+    },
+    "calendar": {
+      "level": "ask",
+      "name": {
+        "he": "יומן",
+        "en": "Calendar"
+      },
+      "what": {
+        "he": "לקרוא או לעדכן אירועי יומן.",
+        "en": "To read or update calendar events."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר גישה ליומן?\". לוחצים \"אפשר\".",
+        "en": "A dialog \"Allow access to your calendar?\" appears. Tap \"Allow\"."
+      }
+    },
+    "contacts": {
+      "level": "ask",
+      "name": {
+        "he": "אנשי קשר",
+        "en": "Contacts"
+      },
+      "what": {
+        "he": "לייבא שמות ותאריכים מאנשי הקשר.",
+        "en": "To import names and dates from your contacts."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר גישה לאנשי הקשר?\". לוחצים \"אפשר\". אפשר לסרב ולהשתמש בבחירת איש קשר בודד דרך מסך המערכת.",
+        "en": "A dialog \"Allow access to your contacts?\" appears. Tap \"Allow\". You may decline and pick single contacts through the system picker."
+      }
+    },
+    "sms": {
+      "level": "ask",
+      "name": {
+        "he": "שליחת SMS",
+        "en": "Send SMS"
+      },
+      "what": {
+        "he": "לשלוח הודעות SMS בשמכם.",
+        "en": "To send SMS messages for you."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר שליחת הודעות SMS?\". אנדרואיד מזהיר שזה \"עלול לעלות כסף\" - זו אזהרה כללית. אפשר לסרב; שאר האפליקציה עובדת.",
+        "en": "A dialog \"Allow sending SMS messages?\" appears. Android warns it \"may cost money\" - a generic warning. You may decline; the rest of the app works."
+      }
+    },
+    "audio_files": {
+      "level": "ask",
+      "name": {
+        "he": "מוזיקה ואודיו",
+        "en": "Music and audio"
+      },
+      "what": {
+        "he": "לבחור צלילי התראה מהמכשיר.",
+        "en": "To pick alarm sounds from the device."
+      },
+      "how": {
+        "he": "מופיע חלון \"לאפשר גישה למוזיקה ולאודיו?\". לוחצים \"אפשר\".",
+        "en": "A dialog \"Allow access to music and audio?\" appears. Tap \"Allow\"."
+      }
+    },
+    "events_link": {
+      "level": "ask",
+      "name": {
+        "he": "אירועים מאפליקציית \"PresentSimple\"",
+        "en": "Events from the \"PresentSimple\" app"
+      },
+      "what": {
+        "he": "להציג אירועים קרובים משם.",
+        "en": "To show upcoming events from there."
+      },
+      "how": {
+        "he": "מופיע חלון הרשאה מותאם. לוחצים \"אפשר\". דורש שהאפליקציה \"PresentSimple\" מותקנת.",
+        "en": "A custom permission dialog appears. Tap \"Allow\". Needs the \"PresentSimple\" app installed."
+      }
+    },
+    "internet": {
+      "level": "auto",
+      "name": {
+        "he": "אינטרנט",
+        "en": "Internet"
+      },
+      "what": {
+        "he": "לטעון מידע (מזג אוויר, מפות, תוכן) ולבדוק עדכונים.",
+        "en": "To load data (weather, maps, content) and check for updates."
+      },
+      "how": {
+        "he": "ניתנת אוטומטית בהתקנה, בלי חלון.",
+        "en": "Granted automatically at install, no dialog."
+      }
+    },
+    "boot": {
+      "level": "auto",
+      "name": {
+        "he": "הפעלה אחרי אתחול",
+        "en": "Start after reboot"
+      },
+      "what": {
+        "he": "כדי שתזכורות ושעונים יחזרו לפעול אחרי הפעלה מחדש של הטלפון.",
+        "en": "So reminders and alarms come back after the phone restarts."
+      },
+      "how": {
+        "he": "ניתנת אוטומטית בהתקנה. ב-Xiaomi ייתכן שצריך גם \"הפעלה אוטומטית\".",
+        "en": "Granted automatically. On Xiaomi you may also need \"Autostart\"."
+      }
+    },
+    "foreground_service": {
+      "level": "auto",
+      "name": {
+        "he": "שירות ברקע עם התראה",
+        "en": "Background service with a notification"
+      },
+      "what": {
+        "he": "כדי להמשיך לפעול כשהמסך כבוי (אימון, זיהוי).",
+        "en": "To keep working with the screen off (workout, detection)."
+      },
+      "how": {
+        "he": "ניתנת אוטומטית; תראו התראה קבועה בזמן שהשירות פעיל.",
+        "en": "Granted automatically; you will see a persistent notification while it runs."
+      }
+    },
+    "nfc": {
+      "level": "auto",
+      "name": {
+        "he": "NFC",
+        "en": "NFC"
+      },
+      "what": {
+        "he": "לשתף בעזרת תג NFC.",
+        "en": "To share with an NFC tag."
+      },
+      "how": {
+        "he": "ניתנת אוטומטית.",
+        "en": "Granted automatically."
+      }
+    },
+    "vibrate": {
+      "level": "auto",
+      "name": {
+        "he": "רטט ושמירת מסך פעיל",
+        "en": "Vibration and wake lock"
+      },
+      "what": {
+        "he": "רטט בהתראות ושמירת המכשיר ער בזמן צלצול.",
+        "en": "Vibration for alerts and keeping the device awake while ringing."
+      },
+      "how": {
+        "he": "ניתנות אוטומטית.",
+        "en": "Granted automatically."
+      }
+    },
+    "notification_access": {
+      "level": "special",
+      "name": {
+        "he": "גישה להתראות (לקריאת מה שמתנגן)",
+        "en": "Notification access (to see what is playing)"
+      },
+      "what": {
+        "he": "כדי שאפליקציה אחת תוכל לראות מה מנגנת אפליקציית המוזיקה ולהציג זאת. היא לא קוראת את ההתראות שלך.",
+        "en": "So one app can see what the music app is playing and show it. It does not read your notifications."
+      },
+      "how": {
+        "he": "הגדרות ← התראות ← גישה להתראות במכשיר (או: אפליקציות ← גישה מיוחדת ← גישה להתראות) ← בוחרים את האפליקציה ומפעילים. באפליקציה עצמה יש כפתור שפותח את המסך הזה.",
+        "en": "Settings → Notifications → Device & app notifications (or Apps → Special app access → Notification access) → pick the app and turn it on. The app has a button that opens this screen."
+      }
+    }
   }
- },
- "categories": {
-  "health": {
-   "he": "בריאות וכושר",
-   "en": "Health & fitness",
-   "icon": "🏃"
-  },
-  "family": {
-   "he": "משפחה ושגרה",
-   "en": "Family & routine",
-   "icon": "👨‍👩‍👧"
-  },
-  "faith": {
-   "he": "יהדות ולימוד",
-   "en": "Judaism & learning",
-   "icon": "📖"
-  },
-  "tools": {
-   "he": "כלים",
-   "en": "Tools",
-   "icon": "🛠️"
-  },
-  "time": {
-   "he": "זמן ושעונים",
-   "en": "Time & clocks",
-   "icon": "⏰"
-  },
-  "events": {
-   "he": "אירועים",
-   "en": "Events",
-   "icon": "🎉"
-  },
-  "files": {
-   "he": "קבצים",
-   "en": "Files",
-   "icon": "📁"
-  },
-  "dev": {
-   "he": "פיתוח ועיצוב",
-   "en": "Design & dev",
-   "icon": "🧩"
-  },
-  "travel": {
-   "he": "נסיעות",
-   "en": "Travel",
-   "icon": "🚗"
-  }
- },
- "apps": [
-  {
-   "id": "stepup",
-   "name": {
-    "he": "StepUp",
-    "en": "StepUp"
-   },
-   "tagline": {
-    "he": "הליכה וריצה עם GPS, מאמן קצב ולוח בקרה חכם",
-    "en": "Walk and run with GPS, a rhythm coach and a smart dashboard"
-   },
-   "description": {
-    "he": "StepUp מלווה אתכם בהליכות וריצות: מרחק, קצב וחלוקות לפי GPS, מאמן קצב שמקשיב לצעדים ומקליק איתם, ולוח בקרה שמראה מאמץ, עקביות ושיאים. הכול נשמר רק במכשיר, בלי חשבון ובלי שרת.",
-    "en": "StepUp goes with you on walks and runs: GPS distance, pace and splits, a rhythm coach that listens to your steps and clicks with them, and a dashboard of effort, consistency and records. Everything stays on your device - no account, no server."
-   },
-   "highlights": {
-    "he": [
-     "מצב אימון עם GPS, הפסקה, נעילת מסך והמשך אחרי הפעלה מחדש",
-     "מאמן קצב: פעימה רגועה והנחיית נשימה",
-     "לוח בקרה מותאם אישית: מאמץ, צעדים, מרחק, קצב, שיאים",
-     "תזכורות, חיפוש כללי ומזג אוויר לכל אימון",
-     "עברית (ברירת מחדל) ואנגלית, עובד גם בלי אינטרנט",
-     "אפליקציה לשעון Wear OS שמקליטה גם בלי הטלפון"
-    ],
-    "en": [
-     "Workout mode with GPS, pause, screen lock and resume after a restart",
-     "Rhythm coach: a calm pulse and a breathing guide",
-     "Custom dashboard: effort, steps, distance, pace, records",
-     "Reminders, global search and weather per workout",
-     "Hebrew (default) and English, works offline",
-     "A Wear OS watch app that records even without the phone"
-    ]
-   },
-   "platforms": [
-    "pwa",
-    "android"
-   ],
-   "category": "health",
-   "tags": [
-    "workout",
-    "gps",
-    "weather",
-    "offline",
-    "no-account",
-    "free"
-   ],
-   "released": "2026-11-13",
-   "updated": "2026-12-05",
-   "color": "#0f766e",
-   "icon": "art/icons/stepup.png",
-   "links": {
-    "web": "https://ohadsam.github.io/distance_analyzer/",
-    "apk": "https://github.com/ohadsam/distance_analyzer/releases/latest/download/stepup.apk",
-    "sha": "https://github.com/ohadsam/distance_analyzer/releases/latest/download/stepup.apk.sha256",
-    "releases": "https://github.com/ohadsam/distance_analyzer/releases",
-    "repo": "https://github.com/ohadsam/distance_analyzer",
-    "changelog": "https://github.com/ohadsam/distance_analyzer/blob/main/docs/CHANGELOG.md"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.stepup.app",
-    "minAndroid": 8,
-    "note": {
-     "he": "לשעון Wear OS יש קובץ נפרד: stepup-wear.apk (בדף הגרסאות של האפליקציה); מתקינים אותו בשעון, למשל עם adb.",
-     "en": "The Wear OS watch app is a separate file, stepup-wear.apk (on the app's releases page); install it on the watch, for example with adb."
-    }
-   },
-   "shots": [
-    {
-     "file": "art/shots/stepup/dashboard.jpg",
-     "caption": {
-      "he": "לוח הבקרה",
-      "en": "Dashboard"
-     }
-    },
-    {
-     "file": "art/shots/stepup/running.jpg",
-     "caption": {
-      "he": "אימון פעיל",
-      "en": "Active workout"
-     }
-    },
-    {
-     "file": "art/shots/stepup/history.jpg",
-     "caption": {
-      "he": "היסטוריה",
-      "en": "History"
-     }
-    },
-    {
-     "file": "art/shots/stepup/map.jpg",
-     "caption": {
-      "he": "מפה ומדידה",
-      "en": "Map and measuring"
-     }
-    },
-    {
-     "file": "art/shots/stepup/settings.jpg",
-     "caption": {
-      "he": "הגדרות",
-      "en": "Settings"
-     }
-    }
-   ],
-   "version": "0.36.0",
-   "status": "stable",
-   "whatsNew": {
-    "he": [
-     "מעבר לטלפון חדש: בגיבוי לוחצים \"שלח לטלפון החדש\" ובוחרים בלוטות, Quick Share או וואטסאפ; בטלפון החדש משחזרים מהקובץ",
-     "אפליקציה לשעוני Wear OS: מתחילים הליכה או ריצה מהשעון, גם בלי הטלפון; האימונים עוברים לטלפון מעצמם כשהוא קרוב.",
-     "תזכורות ישיבה עם מרווח מותאם ו\"תזכירו לי בעוד 15 / 30 / 60 דק׳\", גם כשהאפליקציה סגורה.",
-     "תגיות לאימונים (לבד, עם חבר, קבוצה): סינון והשוואה בהיסטוריה, בלוח הבקרה ובהמלצות.",
-     "נקודת סיום ביניים עם אנרגיה, מדידה אוטומטית של הליכת השחרור אחרי ריצה, ואנימציות מצוירות לכל תרגילי החימום והשחרור."
-    ],
-    "en": [
-     "Move to a new phone: in Backup tap \"Send to the new phone\" and choose Bluetooth, Quick Share or WhatsApp; on the new phone restore from the file",
-     "Wear OS watch app: start a walk or a run on the watch, even without the phone; workouts reach the phone by themselves when it is near.",
-     "Sitting reminders with a gap you choose and \"Remind me in 15 / 30 / 60 min\", also while the app is closed.",
-     "Workout tags (alone, with a friend, a group): filter and compare in History, the dashboard and Recommendations.",
-     "A mid-way finish point with energy, automatic measuring of the cool-down walk after a run, and drawn animations for every warm-up and cool-down exercise."
-    ]
-   },
-   "source": {
-    "repo": "distance_analyzer",
-    "file": "web/version.json",
-    "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## {v}"
-   },
-   "permissions": [
-    {
-     "id": "location",
-     "why": {
-      "he": "מרחק, קצב ומסלול האימון לפי GPS, רק בזמן אימון.",
-      "en": "Workout distance, pace and route by GPS, only during a workout."
-     }
-    },
-    {
-     "id": "activity",
-     "why": {
-      "he": "ספירת צעדים לאורך היום. מבוקש רק כשמפעילים זאת בהגדרות.",
-      "en": "All-day step counting. Asked only when you turn it on in Settings."
-     }
-    },
-    {
-     "id": "notifications",
-     "why": {
-      "he": "תזכורות והמלצות, וההתראה הקבועה בזמן אימון.",
-      "en": "Reminders and recommendations, and the persistent workout notification."
-     }
-    },
-    {
-     "id": "install_packages",
-     "why": {
-      "he": "עדכון האפליקציה מתוך האפליקציה (\"בדיקת עדכונים\").",
-      "en": "Updating the app from inside it (\"Check for updates\")."
-     }
-    },
-    {
-     "id": "foreground_service",
-     "why": {
-      "he": "המשך הקלטת אימון כשהמסך כבוי.",
-      "en": "Keep recording a workout with the screen off."
-     }
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "מזג אוויר, מפה ומתכנן מסלולים (אפשר לכבות) והורדת עדכון.",
-      "en": "Weather, map and route planner (can be switched off) and the update download."
-     }
-    },
-    {
-     "id": "boot"
-    }
-   ],
-   "setup": {
-    "he": [
-     "לספירת צעדים כל היום הפעילו זאת בהגדרות; רק אז תתבקשו לאשר \"פעילות גופנית\".",
-     "לאימון עם מסך כבוי: בחרו מיקום \"בזמן השימוש באפליקציה\" והתחילו את האימון כשהאפליקציה פתוחה; השירות ימשיך ברקע עם התראה קבועה."
-    ],
-    "en": [
-     "For all-day steps, turn it on in Settings; only then are you asked for \"Physical activity\".",
-     "For a workout with the screen off: choose location \"While using the app\" and start the workout with the app open; the service keeps going in the background with a persistent notification."
-    ]
-   }
-  },
-  {
-   "id": "sonrise",
-   "name": {
-    "he": "SonRise",
-    "en": "SonRise"
-   },
-   "tagline": {
-    "he": "שגרות בוקר לילדים ולכולם, עם טיימר, סטטיסטיקות ושעון מעורר",
-    "en": "Morning routines for kids and everyone, with timers, stats and alarms"
-   },
-   "description": {
-    "he": "בונים שגרות בוקר, מודדים כל משימה ורואים איך נהיים מהירים יותר. מצב ריצה עם טבעת ספירה לאחור, סיכום והמלצות להתאמת הזמנים, שרשרת שעונים מעוררים וווידג׳ט במסך הבית.",
-    "en": "Build morning routines, time every task and watch yourself get faster. Run mode with a countdown ring, summaries and tips for tuning the times, a chain of wake-up alarms and a home-screen widget."
-   },
-   "highlights": {
-    "he": [
-     "שגרות ומשימות עם זמן בדקות ושניות וגרירה לסידור",
-     "מצב ריצה: טבעת, צפצוף לפני הסוף, דילוג ו-+1 דקה",
-     "סיכום וסטטיסטיקות עם תובנות להאצה או הארכה",
-     "שעונים מעוררים בשרשרת (אנדרואיד) וווידג׳ט",
-     "פרופילי משפחה, יומן ומדריך משתמש"
-    ],
-    "en": [
-     "Routines and tasks with minutes+seconds and drag to reorder",
-     "Run mode: ring, beep before the end, skip and +1 min",
-     "Summary and statistics with insights to speed up or extend",
-     "Chained wake-up alarms (Android) and a widget",
-     "Family profiles, journal and a user guide"
-    ]
-   },
-   "platforms": [
-    "pwa",
-    "android"
-   ],
-   "category": "family",
-   "tags": [
-    "routines",
-    "kids",
-    "alarm",
-    "widget",
-    "offline",
-    "no-account",
-    "free"
-   ],
-   "released": "2026-11-03",
-   "updated": "2026-12-05",
-   "color": "#f59e0b",
-   "icon": "art/icons/sonrise.png",
-   "links": {
-    "web": "https://ohadsam.github.io/morning_organizer/",
-    "apk": "https://github.com/ohadsam/morning_organizer/releases/latest/download/morning-organizer.apk",
-    "sha": "https://github.com/ohadsam/morning_organizer/releases/latest/download/morning-organizer.apk.sha256",
-    "releases": "https://github.com/ohadsam/morning_organizer/releases",
-    "repo": "https://github.com/ohadsam/morning_organizer",
-    "changelog": "https://github.com/ohadsam/morning_organizer/blob/main/docs/CHANGELOG.md"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.morningorganizer.app",
-    "minAndroid": 8,
-    "note": {
-     "he": "",
-     "en": ""
-    }
-   },
-   "shots": [
-    {
-     "file": "art/shots/sonrise/home.jpg",
-     "caption": {
-      "he": "מסך הבית",
-      "en": "Home"
-     }
-    },
-    {
-     "file": "art/shots/sonrise/guide.jpg",
-     "caption": {
-      "he": "מדריך",
-      "en": "Guide"
-     }
-    },
-    {
-     "file": "art/shots/sonrise/settings.jpg",
-     "caption": {
-      "he": "הגדרות",
-      "en": "Settings"
-     }
-    }
-   ],
-   "version": "1.51.0",
-   "status": "stable",
-   "whatsNew": {
-    "he": [
-     "מעבר לטלפון חדש: בהגדרות \"שליחה לטלפון החדש\" ובוחרים בלוטות, Nearby Share או וואטסאפ; בטלפון החדש כפתור הייבוא. עוברים השגרות, ההיסטוריה, התחושות, הדמויות וההגדרות; היומן הפרטי נשאר בטלפון הישן"
-    ],
-    "en": [
-     "Move to a new phone: in Settings \"Send to the new phone\" and choose Bluetooth, Nearby Share or WhatsApp; on the new phone use the import button. Routines, history, feelings, avatars and settings move; the private journal stays on the old phone"
-    ]
-   },
-   "source": {
-    "repo": "morning_organizer",
-    "file": "web/version.json",
-    "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## {v}"
-   },
-   "permissions": [
-    {
-     "id": "notifications",
-     "why": {
-      "he": "תזכורות לשגרה ולשעונים המעוררים.",
-      "en": "Reminders for routines and wake-up alarms."
-     }
-    },
-    {
-     "id": "full_screen",
-     "why": {
-      "he": "להציג שעון מעורר על מסך נעול.",
-      "en": "Show a wake-up alarm on the lock screen."
-     }
-    },
-    {
-     "id": "microphone",
-     "why": {
-      "he": "הערות קוליות ביומן והכתבה. פעיל רק בזמן הקלטה.",
-      "en": "Voice notes in the journal and dictation. On only while recording."
-     }
-    },
-    {
-     "id": "bluetooth",
-     "why": {
-      "he": "חיבור הורה-ילד בין שני טלפונים מצומדים.",
-      "en": "The parent-child link between two paired phones."
-     }
-    },
-    {
-     "id": "nfc",
-     "why": {
-      "he": "שיתוף שגרה בתג NFC.",
-      "en": "Sharing a routine with an NFC tag."
-     }
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "רק לכפתור \"בדיקת גרסה חדשה\" בהגדרות, כשלוחצים עליו.",
-      "en": "Only for the \"Check for a new version\" button in Settings, when you tap it."
-     }
-    },
-    {
-     "id": "boot"
-    },
-    {
-     "id": "vibrate"
-    }
-   ],
-   "setup": {
-    "he": [
-     "לשעונים מעוררים ברקע אשרו \"התראות במסך מלא\" אם הוא כבוי.",
-     "הוספת וידג׳ט: לחיצה ארוכה על מסך הבית ← וידג׳טים ← SonRise."
-    ],
-    "en": [
-     "For wake-up alarms, allow \"Full-screen notifications\" if it is off.",
-     "Adding the widget: long-press the home screen → Widgets → SonRise."
-    ]
-   }
-  },
-  {
-   "id": "findmycar",
-   "name": {
-    "he": "FindMyCar",
-    "en": "FindMyCar"
-   },
-   "tagline": {
-    "he": "שומרים את מקום החניה ומוצאים את הרכב בקלות",
-    "en": "Save where you parked and find your car with ease"
-   },
-   "description": {
-    "he": "שמירת מיקום החניה בלחיצה אחת עם GPS, מפה, תמונה, הקלטה קולית והערות. מציג מרחק בזמן אמת, טיימר חניה והיסטוריה, ופותח ניווט ב-Waze, Google Maps או Apple Maps.",
-    "en": "Save your parking spot in one tap with GPS, a map, a photo, a voice note and text. Shows live distance, a parking timer and history, and opens navigation in Waze, Google Maps or Apple Maps."
-   },
-   "highlights": {
-    "he": [
-     "מיקום GPS מדויק ומפה אינטראקטיבית",
-     "צילום, הקלטה והערה לכל חניה",
-     "מרחק בזמן אמת וטיימר חניה",
-     "ניווט ב-Waze / Google Maps / Apple Maps ושיתוף מיקום",
-     "כמה רכבים, היסטוריה, מצב לילה וגיבוי נתונים"
-    ],
-    "en": [
-     "Accurate GPS position and an interactive map",
-     "Photo, voice note and text for each spot",
-     "Live distance and a parking timer",
-     "Navigate with Waze / Google Maps / Apple Maps and share the spot",
-     "Several cars, history, night mode and data backup"
-    ]
-   },
-   "platforms": [
-    "pwa",
-    "android"
-   ],
-   "category": "travel",
-   "tags": [
-    "parking",
-    "gps",
-    "map",
-    "navigation",
-    "offline",
-    "no-account",
-    "free",
-    "backup"
-   ],
-   "released": "2026-06-25",
-   "updated": "2026-12-09",
-   "color": "#2563eb",
-   "icon": "art/icons/findmycar.png",
-   "links": {
-    "web": "https://ohadsam.github.io/find_my_car/",
-    "apk": "https://github.com/ohadsam/find_my_car/releases/latest/download/FindMyCar.apk",
-    "releases": "https://github.com/ohadsam/find_my_car/releases",
-    "repo": "https://github.com/ohadsam/find_my_car",
-    "changelog": "https://github.com/ohadsam/find_my_car/blob/main/CHANGELOG.md"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.ohadsam.findmycar",
-    "minAndroid": 8,
-    "note": {
-     "he": "",
-     "en": ""
-    }
-   },
-   "shots": [
-    {
-     "file": "art/shots/findmycar/home.jpg",
-     "caption": {
-      "he": "מסך הבית",
-      "en": "Home"
-     }
-    },
-    {
-     "file": "art/shots/findmycar/history.jpg",
-     "caption": {
-      "he": "היסטוריה",
-      "en": "History"
-     }
-    },
-    {
-     "file": "art/shots/findmycar/vehicles.jpg",
-     "caption": {
-      "he": "הרכבים שלי",
-      "en": "My cars"
-     }
-    }
-   ],
-   "version": "1.61.0",
-   "status": "stable",
-   "whatsNew": {
-    "he": [],
-    "en": [
-     "ראיה לנסיעה למרחק חייבת להיות רצף אחד (bestRunMs), לא סכום. מהירות נמוכה מאפסת את הרצף. הסכום עדיין משמש לטריגר המהירות (2 דקות).",
-     "מהירות מעל 70 מ'/ש' (250 קמ\"ש), מדווחת או נגזרת, נזרקת כתקלה.",
-     "הדופק מציג vehEvid= = הרצף הארוך ביותר."
-    ]
-   },
-   "source": {
-    "repo": "find_my_car",
-    "file": "android/app/build.gradle",
-    "regex": "versionName\\s+\"([^\"]+)\"",
-    "changelog": "CHANGELOG.md",
-    "heading": "## [{v}]"
-   },
-   "permissions": [
-    {
-     "id": "location",
-     "why": {
-      "he": "שמירת מיקום החניה והצגת מרחק לרכב.",
-      "en": "Saving the parking spot and showing the distance to the car."
-     }
-    },
-    {
-     "id": "background_location",
-     "why": {
-      "he": "זיהוי התרחקות מהרכב כשהאפליקציה סגורה. מבוקש ממדריך \"הגדרת זיהוי ברקע\", לא בהפעלה ראשונה.",
-      "en": "Detecting that you walked away from the car while the app is closed. Asked from the \"background detection\" setup guide, not on first launch."
-     }
-    },
-    {
-     "id": "bluetooth",
-     "why": {
-      "he": "זיהוי התחברות וניתוק מה-Bluetooth של הרכב.",
-      "en": "Detecting connection and disconnection of the car's Bluetooth."
-     }
-    },
-    {
-     "id": "camera",
-     "why": {
-      "he": "צילום מקום החניה.",
-      "en": "Photographing the parking spot."
-     }
-    },
-    {
-     "id": "microphone",
-     "why": {
-      "he": "תיאור קולי של מקום החניה.",
-      "en": "A voice description of the spot."
-     }
-    },
-    {
-     "id": "notifications",
-     "why": {
-      "he": "הצעות לשמירה וסיום חניה, וההתראה הקבועה.",
-      "en": "Suggestions to save and end a parking, and the persistent notification."
-     }
-    },
-    {
-     "id": "battery",
-     "why": {
-      "he": "כדי שזיהוי הרקע לא ייעצר.",
-      "en": "So background detection is not stopped."
-     }
-    },
-    {
-     "id": "install_packages",
-     "why": {
-      "he": "עדכון האפליקציה מתוך האפליקציה.",
-      "en": "Updating the app from inside it."
-     }
-    },
-    {
-     "id": "foreground_service"
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "אריחי מפה וחיפוש כתובת.",
-      "en": "Map tiles and address lookup."
-     }
-    },
-    {
-     "id": "boot"
-    }
-   ],
-   "setup": {
-    "he": [
-     "אחרי ההתקנה נפתח מדריך \"הגדרת זיהוי ברקע\". עוברים עליו בסדר: מיקום \"כל הזמן\", פטור מסוללה, ובמכשירי Xiaomi גם \"הפעלה אוטומטית\".",
-     "כדי שזיהוי ה-Bluetooth יעבוד כשהאפליקציה סגורה אין לסגור אותה מ\"אפליקציות אחרונות\" בהחלקה (במכשירים מסוימים)."
-    ],
-    "en": [
-     "After install a \"background detection\" guide opens. Go through it in order: location \"all the time\", battery exemption, and on Xiaomi also \"Autostart\".",
-     "For Bluetooth detection to work while the app is closed, do not swipe it away from Recents (on some devices)."
-    ]
-   }
-  },
-  {
-   "id": "kodesh",
-   "name": {
-    "he": "עיתים",
-    "en": "Itim"
-   },
-   "tagline": {
-    "he": "לימוד תורה יומי: סידור, פרשה, תהילים, דף יומי ועוד",
-    "en": "Daily Torah learning: siddur, parasha, Tehilim, Daf Yomi and more"
-   },
-   "description": {
-    "he": "אפליקציית PWA בעברית ללימוד ותפילה יומיים: לוח עברי וזמני היום, סידור בשלושה נוסחים, הלכה יומית, דף יומי, משנה, 929, תהילים, פרשת השבוע, לשון הרע ועוד. התוכן מגיע מספריא והתצוגה רגועה וגדולה.",
-    "en": "A Hebrew PWA for daily learning and prayer: the Hebrew calendar and daily times, a siddur in three nusachim, daily halacha, Daf Yomi, Mishna, 929, Tehilim, the weekly parasha, Chofetz Chaim and more. Content comes from Sefaria, in calm, large type."
-   },
-   "highlights": {
-    "he": [
-     "לוח עברי, זמני היום וחגים",
-     "סידור: שחרית, מנחה, ערבית וברכת המזון בשלושה נוסחים",
-     "דף יומי, משנה, 929, רמב״ם ותהילים לפי היום בחודש",
-     "פרשת השבוע עם עליות ורש״י",
-     "התקנה כ-PWA ושימוש גם בלי אינטרנט (לתוכן שנטען)"
-    ],
-    "en": [
-     "Hebrew calendar, daily times and holidays",
-     "Siddur: Shacharit, Mincha, Arvit and Birkat HaMazon in three nusachim",
-     "Daf Yomi, Mishna, 929, Rambam and Tehilim by day of month",
-     "Weekly parasha with aliyot and Rashi",
-     "Install as a PWA and keep using loaded content offline"
-    ]
-   },
-   "platforms": [
-    "pwa"
-   ],
-   "category": "faith",
-   "tags": [
-    "torah",
-    "tehilim",
-    "prayer",
-    "hebrew-calendar",
-    "offline",
-    "no-account",
-    "free"
-   ],
-   "released": "2026-03-17",
-   "updated": "2026-11-24",
-   "color": "#a16207",
-   "icon": "art/icons/kodesh.png",
-   "links": {
-    "web": "https://ohadsam.github.io/kodesh-app/",
-    "repo": "https://github.com/ohadsam/kodesh-app"
-   },
-   "apk": {
-    "state": "none",
-    "note": {
-     "he": "זו אפליקציית PWA בלבד: מתקינים מהדפדפן.",
-     "en": "A PWA only: install from the browser."
-    },
-    "pkg": "",
-    "minAndroid": 8
-   },
-   "shots": [
-    {
-     "file": "art/shots/kodesh/tehilim.jpg",
-     "caption": {
-      "he": "תהילים לפי יום",
-      "en": "Tehilim by day"
-     }
-    }
-   ],
-   "version": "5.146",
-   "status": "stable",
-   "whatsNew": {
-    "he": [
-     "הגרסה האחרונה של האפליקציה, כולל תיקוני הקראת התורה."
-    ],
-    "en": [
-     "The latest version, including Torah-reading fixes."
-    ]
-   },
-   "source": {
-    "repo": "kodesh-app",
-    "file": "sw.js",
-    "regex": "APP_VERSION\\s*=\\s*'([^']+)'"
-   },
-   "permissions": [
-    {
-     "id": "location",
-     "why": {
-      "he": "מצפן תפילה וזמני היום לפי מקום.",
-      "en": "The prayer compass and daily times by place."
-     },
-     "how": {
-      "he": "הדפדפן ישאל \"לאפשר לאתר לדעת את מיקומך?\". בוחרים \"בזמן השימוש באתר\". אם סירבתם: סמל המנעול ליד הכתובת ← הרשאות ← מיקום.",
-      "en": "The browser asks \"Allow this site to know your location?\". Choose \"While visiting the site\". If you declined: the lock icon by the address → Permissions → Location."
-     }
-    }
-   ],
-   "setup": {
-    "he": [],
-    "en": []
-   }
-  },
-  {
-   "id": "seating",
-   "name": {
-    "he": "מארגן ההושבה",
-    "en": "Seating Planner"
-   },
-   "tagline": {
-    "he": "תכנון הושבה לאירועים על קנבס: שולחנות, אורחים והושבה אוטומטית",
-    "en": "Plan event seating on a canvas: tables, guests and auto-assign"
-   },
-   "description": {
-    "he": "כלי עברי לתכנון הושבה באירועים: גוררים שולחנות ואלמנטים על קנבס, מנהלים רשימת אורחים, מגדירים קרבה ואילוצים ומקבלים הושבה אוטומטית. בגרסה 2.2 נוספו קטגוריות לאורחים, כללי הסקה וקשרי אורחים בפריסות גרף. כולל היסטוריה, ייצוא והדפסה. אתר בלבד, ללא שרת.",
-    "en": "A Hebrew event seating tool: drag tables and elements on a canvas, manage the guest list, set proximity and constraints and get automatic seating. Version 2.2 adds guest categories, inference rules and graph layouts of guest relations. Includes history, export and printing. A website only, no server."
-   },
-   "highlights": {
-    "he": [
-     "קנבס עם זום, גרירה ושולחנות בצורות שונות",
-     "ניהול אורחים, תגיות והושבה אוטומטית",
-     "הדפסה, ייצוא ושמירה בדפדפן",
-     "פרויקט דוגמה לטעינה בלחיצה",
-     "קטגוריות לאורחים, כללי הסקה ופריסות גרף (גרסה 2.2)"
-    ],
-    "en": [
-     "A canvas with zoom, drag and tables of several shapes",
-     "Guest management, tags and automatic seating",
-     "Printing, export and saving in the browser",
-     "A demo project you can load in one tap",
-     "Guest categories, inference rules and graph layouts (version 2.2)"
-    ]
-   },
-   "platforms": [
-    "web"
-   ],
-   "category": "events",
-   "tags": [
-    "seating",
-    "events",
-    "print",
-    "export",
-    "no-account",
-    "free"
-   ],
-   "released": "2026-06-06",
-   "updated": "2026-06-28",
-   "color": "#9333ea",
-   "icon": "art/icons/seating.svg",
-   "links": {
-    "web": "https://ohadsam.github.io/table_orginizer/",
-    "repo": "https://github.com/ohadsam/table_orginizer"
-   },
-   "apk": {
-    "state": "none",
-    "note": {
-     "he": "אתר בלבד: נפתח בדפדפן.",
-     "en": "A website: opens in the browser."
-    },
-    "pkg": "",
-    "minAndroid": 8
-   },
-   "shots": [
-    {
-     "file": "art/shots/seating/planner.jpg",
-     "caption": {
-      "he": "קנבס ההושבה",
-      "en": "Seating canvas"
-     }
-    }
-   ],
-   "version": "2.2",
-   "status": "stable",
-   "whatsNew": {
-    "he": [
-     "קטגוריות לאורחים",
-     "כללי הסקה",
-     "פריסות גרף",
-     "מערכת גרסאות ו\"מה חדש\""
-    ],
-    "en": [
-     "Guest categories",
-     "Inference rules",
-     "Graph layouts",
-     "A version system and \"What's new\""
-    ]
-   },
-   "source": {
-    "repo": "table_orginizer",
-    "file": "js/config.js",
-    "regex": "APP_VERSION:\\s*'([^']+)'"
-   },
-   "permissions": [],
-   "setup": {
-    "he": [],
-    "en": []
-   }
-  },
-  {
-   "id": "system-designer",
-   "name": {
-    "he": "System Designer",
-    "en": "System Designer"
-   },
-   "tagline": {
-    "he": "בונים דיאגרמות ארכיטקטורה מעל 600 רכיבים, ישירות בדפדפן",
-    "en": "Build architecture diagrams from 600+ components, right in the browser"
-   },
-   "description": {
-    "he": "בונה דיאגרמות מערכת בצד הלקוח: גוררים רכיבים מספרייה של 600+ פריטים (AWS, מסדי נתונים, תורים, פריימוורקים, דפוסי תכן ורכיבי AI), מחברים בחיצים שמנתבים עצמם, מעצבים ומייצאים. בלי שרת ובלי חשבון.",
-    "en": "A client-side system diagram builder: drag components from a library of 600+ items (AWS, databases, queues, frameworks, design patterns and AI blocks), connect them with auto-routing arrows, style and export. No server, no account."
-   },
-   "highlights": {
-    "he": [
-     "ספרייה של 600+ רכיבים ב-28 קטגוריות",
-     "מחברים עם ניתוב אוטומטי סביב מכשולים",
-     "דיאגרמות רצף, תצוגת תלת-ממד ופרויקטי דוגמה",
-     "פלטת פקודות וייצוא"
-    ],
-    "en": [
-     "A library of 600+ components in 28 categories",
-     "Connectors that auto-route around obstacles",
-     "Sequence diagrams, a 3D view and demo projects",
-     "A command palette and export"
-    ]
-   },
-   "platforms": [
-    "pwa"
-   ],
-   "category": "dev",
-   "tags": [
-    "diagram",
-    "architecture",
-    "ai",
-    "export",
-    "offline",
-    "no-account",
-    "free",
-    "productivity"
-   ],
-   "released": "2026-08-14",
-   "updated": "2026-09-09",
-   "color": "#4f46e5",
-   "icon": "art/icons/system-designer.svg",
-   "links": {
-    "web": "https://ohadsam.github.io/system_diagram/",
-    "repo": "https://github.com/ohadsam/system_diagram",
-    "changelog": "https://github.com/ohadsam/system_diagram/blob/main/docs/CHANGELOG.md"
-   },
-   "apk": {
-    "state": "none",
-    "note": {
-     "he": "אתר / PWA: נפתח ומותקן מהדפדפן.",
-     "en": "Website / PWA: opens and installs from the browser."
-    },
-    "pkg": "",
-    "minAndroid": 8
-   },
-   "shots": [
-    {
-     "file": "art/shots/system-designer/canvas-overview.jpg",
-     "caption": {
-      "he": "קנבס העבודה",
-      "en": "The canvas"
-     }
-    },
-    {
-     "file": "art/shots/system-designer/connectors.jpg",
-     "caption": {
-      "he": "מחברים",
-      "en": "Connectors"
-     }
-    },
-    {
-     "file": "art/shots/system-designer/command-palette.jpg",
-     "caption": {
-      "he": "פלטת פקודות",
-      "en": "Command palette"
-     }
-    },
-    {
-     "file": "art/shots/system-designer/demo-projects.jpg",
-     "caption": {
-      "he": "פרויקטי דוגמה",
-      "en": "Demo projects"
-     }
-    }
-   ],
-   "version": "1.61.0",
-   "status": "stable",
-   "whatsNew": {
-    "he": [],
-    "en": []
-   },
-   "source": {
-    "repo": "system_diagram",
-    "file": "js/version.js",
-    "regex": "APP_VERSION\\s*=\\s*'([^']+)'",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## v{v}"
-   },
-   "permissions": [],
-   "setup": {
-    "he": [],
-    "en": []
-   }
-  },
-  {
-   "id": "special-events",
-   "name": {
-    "he": "PresentSimple",
-    "en": "PresentSimple"
-   },
-   "tagline": {
-    "he": "ימי הולדת, נישואין ואזכרות עם לוח עברי, תזכורות וברכות — בנגיעה אחת",
-    "en": "Birthdays, anniversaries and memorials with a Hebrew calendar, reminders and greetings"
-   },
-   "description": {
-    "he": "אפליקציית אנדרואיד נייטיב לניהול אירועים מיוחדים: הזנת תאריך עברי או לועזי, קבוצות ותגיות, תצוגות יום/שבוע/חודש/שנה, כללי תזכורת, תבניות ברכה בוואטסאפ ובמייל, גיבוי, הדפסה וווידג׳טים.",
-    "en": "A native Android app for special events: Hebrew or Gregorian dates, groups and tags, day/week/month/year views, reminder rules, greeting templates for WhatsApp and e-mail, backup, printing and widgets."
-   },
-   "highlights": {
-    "he": [
-     "תאריך עברי או לועזי, סוגים, קבוצות ותגיות",
-     "תצוגות קרובים, יום, שבוע, חודש ושנה",
-     "תזכורות וברכות בנגיעה אחת בוואטסאפ ובמייל",
-     "גיבוי (JSON, CSV, ICS), שיתוף והדפסה",
-     "וידג׳טים, סנכרון דו-כיווני ליומן גוגל וייבוא חכם, ונעילת אפליקציה",
-     "סיכום שנתי וממשק בעברית ובאנגלית"
-    ],
-    "en": [
-     "Hebrew or Gregorian dates, types, groups and tags",
-     "Upcoming, day, week, month and year views",
-     "One-tap reminders and greetings on WhatsApp and e-mail",
-     "Backup (JSON, CSV, ICS), sharing and printing",
-     "Widgets, two-way Google Calendar sync with smart import, and an app lock",
-     "A year in review, and a Hebrew and English interface"
-    ]
-   },
-   "platforms": [
-    "android"
-   ],
-   "category": "events",
-   "tags": [
-    "events",
-    "hebrew-calendar",
-    "reminders",
-    "greetings",
-    "widget",
-    "backup",
-    "print",
-    "sharing"
-   ],
-   "released": "2026-10-17",
-   "updated": "2026-12-05",
-   "color": "#c2185b",
-   "icon": "art/icons/special-events.svg",
-   "links": {
-    "apk": "https://github.com/ohadsam/special_events/releases/download/latest/SpecialEvents.apk",
-    "releases": "https://github.com/ohadsam/special_events/releases/tag/latest",
-    "repo": "https://github.com/ohadsam/special_events",
-    "changelog": "https://github.com/ohadsam/special_events/blob/main/docs/CHANGELOG.md"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.ohadsam.specialevents",
-    "minAndroid": 8,
-    "note": {
-     "he": "",
-     "en": ""
-    }
-   },
-   "shots": [
-    {
-     "file": "art/shots/special-events/upcoming.jpg",
-     "caption": {
-      "he": "אירועים קרובים עם ספירה לאחור",
-      "en": "Upcoming events with a countdown"
-     }
-    },
-    {
-     "file": "art/shots/special-events/event.jpg",
-     "caption": {
-      "he": "פרטי אירוע: תאריך עברי ולועזי וגילאים",
-      "en": "Event details: Hebrew and Gregorian dates and ages"
-     }
-    },
-    {
-     "file": "art/shots/special-events/calendar.jpg",
-     "caption": {
-      "he": "לוח שנה עברי-לועזי עם האירועים שלך",
-      "en": "A Hebrew and Gregorian calendar with your events"
-     }
-    },
-    {
-     "file": "art/shots/special-events/review.jpg",
-     "caption": {
-      "he": "סיכום שנתי: אירועים, ברכות ומתנות",
-      "en": "Year in review: events, greetings and gifts"
-     }
-    }
-   ],
-   "version": "0.37.0",
-   "status": "stable",
-   "whatsNew": {
-    "he": [
-     "מעבר לטלפון חדש: בגיבוי ושיתוף \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים האירועים, התזכורות, הרשימות, הברכות והקבוצות"
-    ],
-    "en": [
-     "Move to a new phone: in Backup and sharing \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Events, reminders, lists, greetings and groups move"
-    ]
-   },
-   "source": {
-    "repo": "special_events",
-    "file": "app/build.gradle.kts",
-    "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## {v}"
-   },
-   "permissions": [
-    {
-     "id": "notifications",
-     "why": {
-      "he": "תזכורות לימי הולדת, נישואין ואזכרות.",
-      "en": "Reminders for birthdays, anniversaries and memorials."
-     }
-    },
-    {
-     "id": "exact_alarms",
-     "why": {
-      "he": "תזכורת בדקה המדויקת.",
-      "en": "A reminder at the exact minute."
-     }
-    },
-    {
-     "id": "contacts",
-     "why": {
-      "he": "רק כשמייבאים ימי הולדת מאנשי הקשר.",
-      "en": "Only when importing birthdays from your contacts."
-     }
-    },
-    {
-     "id": "calendar",
-     "why": {
-      "he": "במסך סנכרון היומן, ובסנכרון האוטומטי ליומן גוגל אם הפעלת אותו.",
-      "en": "On the calendar-sync screen, and for automatic Google Calendar sync if you turn it on."
-     }
-    },
-    {
-     "id": "microphone",
-     "why": {
-      "he": "רק בזמן הקלטת ברכה קולית.",
-      "en": "Only while recording a voice greeting."
-     }
-    },
-    {
-     "id": "sms",
-     "why": {
-      "he": "רק לכלל תזכורת שהגדרתם לשלוח SMS בעצמו.",
-      "en": "Only for a reminder rule you set to send an SMS by itself."
-     }
-    },
-    {
-     "id": "install_packages",
-     "why": {
-      "he": "עדכון האפליקציה מתוך האפליקציה.",
-      "en": "Updating the app from inside it."
-     }
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "רק לבדיקת עדכון והורדתו.",
-      "en": "Only to check for and download an update."
-     }
-    },
-    {
-     "id": "boot"
-    },
-    {
-     "id": "vibrate"
-    }
-   ],
-   "setup": {
-    "he": [
-     "ההרשאות נשאלות רק כשנכנסים למסך שצריך אותן (אנשי קשר, יומן, מיקרופון). אפשר לסרב לכל אחת ולהמשיך להשתמש באפליקציה.",
-     "אם התזכורות מגיעות באיחור: \"שעונים מעוררים ותזכורות\" וסוללה \"ללא הגבלה\"."
-    ],
-    "en": [
-     "Permissions are asked only when you open the screen that needs them (contacts, calendar, microphone). You may decline any and keep using the app.",
-     "If reminders arrive late: \"Alarms & reminders\" and \"Unrestricted\" battery."
-    ]
-   }
-  },
-  {
-   "id": "smartring",
-   "name": {
-    "he": "SmartRing",
-    "en": "SmartRing"
-   },
-   "tagline": {
-    "he": "שעון מעורר חכם לאנדרואיד שלא מפספס",
-    "en": "A smart alarm clock for Android that never misses"
-   },
-   "description": {
-    "he": "שעון מעורר באנדרואיד נייטיב (Kotlin + Compose): התראות שחוצות מצב חיסכון, שירות עם wake lock רציף, ווידג׳טים חיים בארבעה גדלים, התאמה לבהיר וכהה, ועדכון ישיר מתוך האפליקציה.",
-    "en": "A native Android alarm clock (Kotlin + Compose): alarms that cut through Doze, a service with a continuous wake lock, live widgets in four sizes, light and dark support and in-app updating."
-   },
-   "highlights": {
-    "he": [
-     "התראות מדויקות שפטורות ממצב Doze",
-     "ווידג׳טים חיים עם ספירה לאחור",
-     "התאמה לצליל או רטט כשהצליל לא זמין",
-     "בדיקת עדכונים, הורדה והתקנה מתוך האפליקציה"
-    ],
-    "en": [
-     "Precise alarms exempt from Doze",
-     "Live widgets with a countdown",
-     "Falls back to the default sound or vibration",
-     "Check, download and install updates inside the app"
-    ]
-   },
-   "platforms": [
-    "android"
-   ],
-   "category": "time",
-   "tags": [
-    "alarm",
-    "widget",
-    "time",
-    "reminders"
-   ],
-   "released": "2026-09-04",
-   "updated": "2026-12-05",
-   "color": "#5b8df6",
-   "icon": "art/icons/smartring.svg",
-   "links": {
-    "apk": "https://github.com/ohadsam/smart_alarm_clock/releases/latest/download/smartring.apk",
-    "sha": "https://github.com/ohadsam/smart_alarm_clock/releases/latest/download/smartring.apk.sha256",
-    "releases": "https://github.com/ohadsam/smart_alarm_clock/releases",
-    "repo": "https://github.com/ohadsam/smart_alarm_clock",
-    "changelog": "https://github.com/ohadsam/smart_alarm_clock/blob/main/docs/CHANGELOG.md"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.smartring.app",
-    "minAndroid": 8,
-    "note": {
-     "he": "",
-     "en": ""
-    }
-   },
-   "shots": [],
-   "version": "1.16.0",
-   "status": "stable",
-   "whatsNew": {
-    "he": [
-     "מעבר לטלפון חדש: בהגדרות \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים השעמורים והתבניות; צלילים אישיים, היסטוריה וצימוד מכשירים לא עוברים"
-    ],
-    "en": [
-     "Move to a new phone: in Settings \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Alarms and templates move; custom sounds, history and device pairing do not"
-    ]
-   },
-   "source": {
-    "repo": "smart_alarm_clock",
-    "file": "app/build.gradle.kts",
-    "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## v{v}"
-   },
-   "permissions": [
-    {
-     "id": "notifications",
-     "why": {
-      "he": "התראת השעון המעורר והודעות האפליקציה.",
-      "en": "The alarm notification and app messages."
-     }
-    },
-    {
-     "id": "exact_alarms",
-     "why": {
-      "he": "צלצול בדקה המדויקת.",
-      "en": "Ringing at the exact minute."
-     }
-    },
-    {
-     "id": "full_screen",
-     "why": {
-      "he": "מסך הצלצול מעל מסך נעול.",
-      "en": "The ringing screen over the lock screen."
-     }
-    },
-    {
-     "id": "battery",
-     "why": {
-      "he": "כדי שהשעון המעורר יפעל גם כשהמכשיר \"ישן\".",
-      "en": "So the alarm works even when the device is \"asleep\"."
-     }
-    },
-    {
-     "id": "audio_files",
-     "why": {
-      "he": "בחירת צליל התראה מהמוזיקה שלכם.",
-      "en": "Choosing an alarm sound from your music."
-     }
-    },
-    {
-     "id": "bluetooth",
-     "why": {
-      "he": "זיווג עם טלפון או שעון.",
-      "en": "Pairing with a phone or watch."
-     }
-    },
-    {
-     "id": "install_packages",
-     "why": {
-      "he": "עדכון האפליקציה מתוך האפליקציה.",
-      "en": "Updating the app from inside it."
-     }
-    },
-    {
-     "id": "nfc"
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "רק לבדיקת עדכון והורדתו.",
-      "en": "Only to check for and download an update."
-     }
-    },
-    {
-     "id": "boot"
-    },
-    {
-     "id": "vibrate"
-    },
-    {
-     "id": "foreground_service"
-    }
-   ],
-   "setup": {
-    "he": [
-     "בשעון מעורר זה קריטי: אשרו התראות, \"שעונים מעוררים ותזכורות\", \"התראות במסך מלא\" ו\"ללא הגבלה\" בסוללה, אחרת הצלצול עלול להתעכב.",
-     "אחרי ההתקנה בדקו שעון מעורר לעוד דקה אחת לפני שסומכים עליו בבוקר."
-    ],
-    "en": [
-     "For an alarm clock this matters: allow notifications, \"Alarms & reminders\", \"Full-screen notifications\" and \"Unrestricted\" battery, otherwise ringing may be late.",
-     "After installing, test an alarm one minute ahead before relying on it in the morning."
-    ]
-   }
-  },
-  {
-   "id": "clockwise",
-   "name": {
-    "he": "ClockWise",
-    "en": "ClockWise"
-   },
-   "tagline": {
-    "he": "ווידג׳ט שעון ומזג אוויר גדול ושקוף, עם לוח בקרה, טיימרים ושעון Wear OS",
-    "en": "A big transparent clock and weather widget, with a dashboard, timers and a Wear OS tile"
-   },
-   "description": {
-    "he": "אפליקציית אנדרואיד נייטיב שבנויה סביב ווידג׳ט ענק, שקוף ובגודל משתנה: שעון פליפ / דיגיטלי / אנלוגי, מזג אוויר עם תחזית גשם, תאריך עברי ולועזי עם חגים, השעון המעורר הבא ואירועי יומן. באפליקציה לוח בקרה עם כרטיסים (היום והבא, מזג אוויר, מקומות, אירועים, שקיעה והדלקת נרות, צעדים, שעונים בעולם, מפה), שעוני עצר וטיימרים, מצב שבת וחג, פרשת השבוע וספירת העומר, וגיבוי. כולל גם אריח תאריך לשעון Wear OS.",
-    "en": "A native Android app built around a huge, transparent, resizable widget: flip / digital / analog clock, weather with a rain outlook, Hebrew and Gregorian dates with holidays, the next alarm and calendar events. The app adds a dashboard of cards (today and next, weather, places, events, sunset and candle lighting, steps, world clocks, map), stopwatches and timers, Shabbat and Yom Tov mode, the weekly portion and Omer count, and backup. It also includes a date tile for a Wear OS watch."
-   },
-   "highlights": {
-    "he": [
-     "שעון פליפ, דיגיטלי או אנלוגי בשקיפות מלאה, ולכל ווידג׳ט הגדרות משלו",
-     "לוח בקרה עם כרטיס \"היום והבא\": חג, מזג אוויר, שעון מעורר, אירועים וטיימרים ברשימה אחת",
-     "מצב שבת וחג, פרשת השבוע, ספירת העומר והתראת הדלקת נרות",
-     "טיימר מרווחים (עבודה / מנוחה / סבבים), שעוני עצר וטיימרים מרובים",
-     "גיבוי לקובץ, קיצורי דרך ושיתוף האפליקציה בוואטסאפ ובמייל",
-     "אריח תאריך לשעון Wear OS (קובץ APK נפרד באותו עמוד)",
-     "באנר מוזיקה קטן שמופיע כשאפליקציית SoundLikeIt מנגנת"
-    ],
-    "en": [
-     "Flip, digital or analog clock with full transparency, and separate settings per widget",
-     "A dashboard with a \"Today and next\" card: holiday, weather, alarm, events and timers in one list",
-     "Shabbat and Yom Tov mode, the weekly portion, Omer count and a candle-lighting alert",
-     "An interval timer (work / rest / rounds), plus several stopwatches and timers",
-     "Backup to a file, shortcuts, and sharing the app on WhatsApp or e-mail",
-     "A date tile for a Wear OS watch (a separate APK on the same page)",
-     "A small music banner while SoundLikeIt plays"
-    ]
-   },
-   "platforms": [
-    "android"
-   ],
-   "category": "time",
-   "tags": [
-    "widget",
-    "weather",
-    "hebrew-calendar",
-    "calendar",
-    "time",
-    "timer",
-    "wearos"
-   ],
-   "status": "beta",
-   "released": "2026-11-19",
-   "updated": "2026-12-08",
-   "color": "#0b2a3c",
-   "icon": "art/icons/clockwise.svg",
-   "links": {
-    "releases": "https://github.com/ohadsam/clock_weather_widget/releases/tag/latest",
-    "repo": "https://github.com/ohadsam/clock_weather_widget",
-    "changelog": "https://github.com/ohadsam/clock_weather_widget/blob/main/docs/CHANGELOG.md",
-    "apk": "https://github.com/ohadsam/clock_weather_widget/releases/download/latest/ClockWise.apk",
-    "sha": "https://github.com/ohadsam/clock_weather_widget/releases/download/latest/ClockWise.apk.sha256"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.clockweather.app",
-    "minAndroid": 8,
-    "note": {
-     "he": "זו גרסת Pre-release שמתעדכנת בכל שינוי. באותו עמוד ההורדות יש גם ClockWiseWear.apk לשעון Wear OS.",
-     "en": "This is a pre-release that updates with every change. The same release page also has ClockWiseWear.apk for a Wear OS watch."
-    }
-   },
-   "shots": [],
-   "version": "0.6.1",
-   "whatsNew": {
-    "he": [
-     "תוקנה חסימת ההתקנה של Google Play Protect (\"האפליקציה נחסמה כדי להגן על המכשיר\"). הסיבה הייתה הרשאת \"גישה להתראות\" של באנר המוזיקה, והיא הוסרה.",
-     "באנר המוזיקה כבוי כרגע ויחזור כשאפליקציית המוזיקה תוכל לשלוח את המידע בעצמה, בלי הרשאה.",
-     "התקנה מעל גרסה קיימת ממשיכה לעבוד: אותו שם חבילה ואותו מפתח חתימה."
-    ],
-    "en": [
-     "Fixed the install being blocked by Google Play Protect (\"App blocked to protect the device\"). The cause was the music banner's \"Notification access\" permission, which is now removed.",
-     "The music banner is off for now and will return when the music app can send its state itself, with no permission.",
-     "Updating over an existing install still works: same package name and signing key."
-    ]
-   },
-   "source": {
-    "repo": "clock_weather_widget",
-    "file": "app/build.gradle.kts",
-    "regex": "appVersionName\\s*=\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## {v}"
-   },
-   "permissions": [
-    {
-     "id": "location",
-     "why": {
-      "he": "אופציונלי: מקום \"נוכחי\" (מדויק-בערך בלבד) למזג האוויר. עיר קבועה לא דורשת הרשאה.",
-      "en": "Optional: a \"current\" place (approximate only) for the weather. A fixed city needs no permission."
-     }
-    },
-    {
-     "id": "calendar",
-     "why": {
-      "he": "אופציונלי: באנר אירועי היום (קריאה בלבד).",
-      "en": "Optional: the today's-events banner (read only)."
-     }
-    },
-    {
-     "id": "activity",
-     "why": {
-      "he": "אופציונלי: צעדי היום מחיישן הצעדים.",
-      "en": "Optional: today's steps from the step sensor."
-     }
-    },
-    {
-     "id": "notifications",
-     "why": {
-      "he": "אופציונלי: התראת סיום ספירה ו\"גשם בדרך\".",
-      "en": "Optional: countdown-finished and \"rain is coming\" alerts."
-     }
-    },
-    {
-     "id": "events_link",
-     "why": {
-      "he": "אופציונלי: אירועים קרובים מאפליקציית \"PresentSimple\".",
-      "en": "Optional: upcoming events from the \"PresentSimple\" app."
-     }
-    },
-    {
-     "id": "exact_alarms",
-     "why": {
-      "he": "שעון הפליפ צריך להתחלף בדקה המדויקת.",
-      "en": "The flip clock must change on the exact minute."
-     }
-    },
-    {
-     "id": "notification_access",
-     "why": {
-      "he": "אופציונלי: באנר המוזיקה (מה מתנגן ב-SoundLikeIt, ונגן / דלג).",
-      "en": "Optional: the music banner (what SoundLikeIt plays, and play / skip)."
-     }
-    },
-    {
-     "id": "install_packages",
-     "why": {
-      "he": "עדכון האפליקציה מתוך האפליקציה.",
-      "en": "Updating the app from inside it."
-     }
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "מזג אוויר וחיפוש מקום (אפשר לכבות).",
-      "en": "Weather and place search (can be switched off)."
-     }
-    },
-    {
-     "id": "boot"
-    }
-   ],
-   "setup": {
-    "he": [
-     "זהו ווידג׳ט: אחרי ההתקנה לוחצים ארוכות על מסך הבית ← וידג׳טים ← ClockWise, וגוררים. אפשר לשנות גודל.",
-     "כל ההרשאות אופציונליות; בלעדיהן הווידג׳ט עובד עם עיר קבועה.",
-     "שעון Wear OS: מורידים את ClockWiseWear.apk מאותו עמוד release ומתקינים אותו על השעון (דרך אפליקציית השעון של היצרן או ADB)."
-    ],
-    "en": [
-     "This is a widget: after installing, long-press the home screen → Widgets → ClockWise, and drag it. You can resize it.",
-     "Every permission is optional; without them the widget works with a fixed city.",
-     "Wear OS watch: download ClockWiseWear.apk from the same release page and install it on the watch (through the watch maker's app or ADB)."
-    ]
-   }
-  },
-  {
-   "id": "file-manager",
-   "name": {
-    "he": "Extended File Manager",
-    "en": "Extended File Manager"
-   },
-   "tagline": {
-    "he": "מנהל קבצים מתקדם: סינון, קיבוץ, כפילויות ותצוגה מקדימה",
-    "en": "An advanced file manager: filters, grouping, duplicates and previews"
-   },
-   "description": {
-    "he": "מנהל קבצים נייטיב (Kotlin + Compose) עם סינון, מיון וקיבוץ, חיפוש טקסט מלא, איתור כפילויות ברקע, תצוגה מקדימה של תמונות, וידאו, שמע ו-PDF, מועדפות עם תגיות, סל מחזור, יועץ אחסון ויומן פעולות.",
-    "en": "A native file manager (Kotlin + Compose) with filtering, sorting and grouping, full-text search, background duplicate finder, previews of images, video, audio and PDF, favorites with tags, an undoable trash, a storage advisor and an audit log."
-   },
-   "highlights": {
-    "he": [
-     "סינון, מיון וקיבוץ גמישים וחיפוש מלא",
-     "איתור כפילויות ומחיקה קבוצתית",
-     "תצוגה מקדימה לתמונות, וידאו, שמע ו-PDF",
-     "מועדפות, תגיות, נעילה מפני מחיקה והערות",
-     "דחיסה וחילוץ, סל מחזור ויועץ אחסון"
-    ],
-    "en": [
-     "Flexible filter, sort and group, and full search",
-     "Duplicate finder with bulk delete",
-     "Previews for images, video, audio and PDF",
-     "Favorites, tags, delete-lock and notes",
-     "Compress and extract, a trash and a storage advisor"
-    ]
-   },
-   "platforms": [
-    "android"
-   ],
-   "category": "files",
-   "tags": [
-    "files",
-    "duplicates",
-    "backup",
-    "productivity"
-   ],
-   "status": "beta",
-   "released": "2026-09-28",
-   "updated": "2026-10-09",
-   "color": "#2e5c8a",
-   "icon": "art/icons/file-manager.svg",
-   "links": {
-    "repo": "https://github.com/ohadsam/ExtendedFileManager",
-    "changelog": "https://github.com/ohadsam/ExtendedFileManager/blob/main/docs/CHANGELOG.md"
-   },
-   "apk": {
-    "state": "none",
-    "pkg": "com.efm.filemanager",
-    "minAndroid": 8,
-    "note": {
-     "he": "אין כרגע קובץ APK ציבורי. הגרסאות נבנות ב-GitHub Actions ודורשות התחברות ל-GitHub.",
-     "en": "No public APK yet. Builds come from GitHub Actions and need a GitHub sign-in."
-    }
-   },
-   "shots": [],
-   "version": "0.23.8",
-   "whatsNew": {
-    "he": [
-     "ייצוא וייבוא של פריסות שמורות."
-    ],
-    "en": [
-     "Export and import of saved layouts."
-    ]
-   },
-   "source": {
-    "repo": "ExtendedFileManager",
-    "file": "app/build.gradle.kts",
-    "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## v{v}"
-   },
-   "permissions": [
-    {
-     "id": "notifications",
-     "why": {
-      "he": "התראות על פעולות ארוכות ברקע, כמו סריקת כפילויות.",
-      "en": "Alerts for long background jobs such as the duplicate scan."
-     }
-    }
-   ],
-   "setup": {
-    "he": [
-     "האפליקציה לא מבקשת \"גישה לכל הקבצים\": בוחרים תיקיות דרך בוחר הקבצים של המערכת ולוחצים \"השתמש בתיקייה זו\"."
-    ],
-    "en": [
-     "The app does not ask for \"all files access\": you pick folders through the system file picker and tap \"Use this folder\"."
-    ]
-   }
-  },
-  {
-   "id": "tehilim",
-   "name": {
-    "he": "תהילים יומי",
-    "en": "Tehilim Daily"
-   },
-   "tagline": {
-    "he": "קריאת תהילים לפי היום, עם תזכורות שמכבדות שבת וחג",
-    "en": "Read Tehilim by day, with reminders that respect Shabbat and Yom Tov"
-   },
-   "description": {
-    "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לקריאת תהילים לפי יום בחודש העברי או בשבוע, עם מועדפות לרפואה ולעילוי נשמה, סימניות, מעקב אמירה, תזכורות שמכבדות שבת וחג, וידג׳טים. הטקסט מספריא נשמר במכשיר.",
-    "en": "A native Android app (Kotlin + Compose) for reading Tehilim by Hebrew day of month or weekday, with favorites for healing and in memory, bookmarks, said-tracking, reminders that respect Shabbat and Yom Tov, and widgets. The Sefaria text is cached on the device."
-   },
-   "highlights": {
-    "he": [
-     "קריאה לפי יום בחודש העברי, יום בשבוע או לפי הסדר",
-     "מועדפות לרפואה ולעילוי נשמה",
-     "תזכורות שלא מופיעות בשבת ובחג",
-     "סימניות, מעקב אמירה וווידג׳טים"
-    ],
-    "en": [
-     "Read by Hebrew day of month, weekday or in order",
-     "Favorites for healing and in memory",
-     "Reminders that stay quiet on Shabbat and Yom Tov",
-     "Bookmarks, said-tracking and widgets"
-    ]
-   },
-   "platforms": [
-    "android"
-   ],
-   "category": "faith",
-   "tags": [
-    "tehilim",
-    "torah",
-    "prayer",
-    "reminders",
-    "widget",
-    "hebrew-calendar"
-   ],
-   "released": "2026-10-10",
-   "updated": "2026-12-08",
-   "color": "#f2c14e",
-   "icon": "art/icons/tehilim.svg",
-   "links": {
-    "releases": "https://github.com/ohadsam/Tehilim_Daily/releases/latest",
-    "repo": "https://github.com/ohadsam/Tehilim_Daily",
-    "changelog": "https://github.com/ohadsam/Tehilim_Daily/blob/main/docs/CHANGELOG.md",
-    "apk": "https://github.com/ohadsam/Tehilim_Daily/releases/latest/download/tehilim-daily.apk",
-    "sha": "https://github.com/ohadsam/Tehilim_Daily/releases/latest/download/tehilim-daily.apk.sha256"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.ohadsam.tehilim",
-    "minAndroid": 8,
-    "private": false,
-    "note": {
-     "he": "",
-     "en": ""
-    }
-   },
-   "shots": [],
-   "version": "0.19.0",
-   "status": "stable",
-   "whatsNew": {
-    "he": [
-     "חיפוש אחד לכל האפליקציה: פרקים, פסוקים, מועדפים, שמות, סימניות, תזכורות והגדרות",
-     "מראה חדש: פינות מעוגלות, צבעים חמים אחידים ומסך ״עוד״ מסודר",
-     "ווידג׳ט הקריאה: כפתור 📕 שמחזיר למסך הנחיתה בלחיצה אחת",
-     "עדכונים: בדיקה אוטומטית יומית, התראה על גרסה חדשה והתקנה מתוך האפליקציה",
-     "שיתוף וחלוקת תהילים בין כמה אנשים בוואטסאפ ובאימייל"
-    ],
-    "en": [
-     "One search for the whole app: chapters, verses, favorites, names, bookmarks, reminders and settings",
-     "Fresh look: rounded corners, warm consistent colours and a tidier More screen",
-     "Reading widget: a 📕 button that returns to the landing screen in one tap",
-     "Updates: daily automatic check, a notification for new versions and install from inside the app",
-     "Share and divide Tehilim between several people via WhatsApp or e-mail"
-    ]
-   },
-   "source": {
-    "repo": "Tehilim_Daily",
-    "file": "app/build.gradle.kts",
-    "regex": "versionName\\s*=\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## {v}"
-   },
-   "permissions": [
-    {
-     "id": "notifications",
-     "why": {
-      "he": "תזכורות לקריאת תהילים (שלא מופיעות בשבת ובחג).",
-      "en": "Reminders to read Tehilim (silent on Shabbat and Yom Tov)."
-     }
-    },
-    {
-     "id": "exact_alarms",
-     "why": {
-      "he": "תזכורת בשעה המדויקת.",
-      "en": "A reminder at the exact time."
-     }
-    },
-    {
-     "id": "location",
-     "why": {
-      "he": "אופציונלי: זמני שבת וחג לפי מקום (מדויק-בערך בלבד).",
-      "en": "Optional: Shabbat and Yom Tov times by place (approximate only)."
-     }
-    },
-    {
-     "id": "install_packages",
-     "why": {
-      "he": "עדכון האפליקציה מתוך האפליקציה.",
-      "en": "Updating the app from inside it."
-     }
-    },
-    {
-     "id": "internet",
-     "why": {
-      "he": "הורדת נוסח הפרקים מספריא, ובדיקת עדכון.",
-      "en": "Downloading the chapters from Sefaria, and the update check."
-     }
-    },
-    {
-     "id": "boot"
-    },
-    {
-     "id": "vibrate"
-    }
-   ],
-   "setup": {
-    "he": [
-     "אחרי ההתקנה אפשר להוסיף וידג׳ט: לחיצה ארוכה על מסך הבית ← וידג׳טים ← תהילים יומי (או מתוך האפליקציה: עוד ← הוספת וידג׳ט).",
-     "אשרו התראות ו\"שעונים מעוררים ותזכורות\" כדי שהתזכורות יגיעו בזמן."
-    ],
-    "en": [
-     "After installing you can add a widget: long-press the home screen → Widgets → Tehilim Daily (or in the app: More → Add widget).",
-     "Allow notifications and \"Alarms & reminders\" so reminders arrive on time."
-    ]
-   }
-  },
-  {
-   "id": "os-music",
-   "name": {
-    "he": "SoundLikeIt",
-    "en": "SoundLikeIt"
-   },
-   "tagline": {
-    "he": "רדיו, שירים מיוטיוב וספרייה חכמה באפליקציית נגן אחת",
-    "en": "Radio, YouTube songs and a smart library in one music player"
-   },
-   "description": {
-    "he": "אפליקציית אנדרואיד נייטיב (Kotlin + Compose) לשימוש אישי: תחנות רדיו ושירים מיוטיוב כאודיו, ספרייה חכמה עם תיוגים, וידג׳טים והשמעה מתוזמנת. הגרסה הנוכחית היא השלד הראשון: עברית ואנגלית, מדריך, עדכון מתוך האפליקציה ושיתוף. עוד יכולות מגיעות בעדכונים. (לשעבר OS Music)",
-    "en": "A native Android app (Kotlin + Compose) for personal use: radio stations and YouTube songs as audio, a smart tagged library, widgets and scheduled playback. The current version is the first skeleton: Hebrew and English, a guide, in-app updates and sharing. More arrives in updates. (formerly OS Music)"
-   },
-   "highlights": {
-    "he": [
-     "רדיו: גלגלצ, רשת ג׳, גלי צה״ל ו-99FM",
-     "שירים מיוטיוב כאודיו: חיפוש או הדבקת קישור, בלי חשבון",
-     "ספרייה חכמה: תיקיות, תיוק אוטומטי לפי אמן, מועדפים, הכי מושמעים",
-     "שירים מהטלפון: מוסיפים קבצי שמע משלכם לספרייה",
-     "תיוג אוטומטי (יום הולדת, חגים, ילדים, סגנון...) וחיפוש בעברית ובאנגלית",
-     "שינוי שם עם הצעות לשמות נקיים, וחזרה לשם המקורי",
-     "רקדן ואקולייזר במסך הנגן שזזים לפי הקצב",
-     "ווידג'טים למסך הבית: רדיו, נגן קטן וספרייה (לחיצה אחת מנגנת מיקס מעורבב)",
-     "נגן מלא שממשיך כשהמסך כבוי, עם שליטה מהנעילה",
-     "הנמכה הדרגתית לפני שינה וכפתורי השתקה מהירים",
-     "חיפוש חכם ואשף פלייליסטים",
-     "השמעות מתוזמנות עם עלייה הדרגתית של הקול",
-     "גיבוי ושחזור בקובץ אחד",
-     "מצב נהיגה ומגבלת אחסון",
-     "וידאו לשיר מיוטיוב (כבוי כברירת מחדל) ולוח התראות: ניגון/השהיה",
-     "שיתוף קישור יוטיוב או רשימת השמעה אל האפליקציה, תור השמעה, ההאזנה שלי, השיר של היום ואיתור כפילויות"
-    ],
-    "en": [
-     "Radio: Galgalatz, Reshet Gimmel, Galei Tzahal and 99FM",
-     "YouTube songs as audio: search or paste a link, no account",
-     "Smart library: folders, automatic filing by artist, favorites, most played",
-     "Songs from the phone: add your own audio files to the library",
-     "Automatic tags (birthday, holidays, kids, style...) searchable in Hebrew and English",
-     "Rename with clean suggested names, or go back to the original",
-     "A dancer and an equalizer on the player that move to the beat",
-     "Home-screen widgets: radio, mini player and library (one tap plays a shuffled mix)",
-     "A full player that keeps playing with the screen off, lock-screen controls",
-     "Bedtime fade and quick mute buttons",
-     "Smart search and a playlist wizard",
-     "Scheduled plays with fade-in and auto-stop",
-     "Backup and restore in one file",
-     "Driving mode and a storage limit",
-     "Video for YouTube songs (off by default) and a Play / pause tile",
-     "Share a YouTube link or playlist to the app, a play queue, My listening, song of the day and a duplicate finder"
-    ]
-   },
-   "platforms": [
-    "android"
-   ],
-   "category": "tools",
-   "tags": [
-    "widget",
-    "reminders",
-    "sharing",
-    "no-account"
-   ],
-   "released": "2026-12-03",
-   "updated": "2026-12-09",
-   "color": "#7c3aed",
-   "icon": "art/icons/os-music.svg",
-   "links": {
-    "releases": "https://github.com/ohadsam/os_music/releases/latest",
-    "repo": "https://github.com/ohadsam/os_music",
-    "changelog": "https://github.com/ohadsam/os_music/blob/main/docs/CHANGELOG.md",
-    "apk": "https://github.com/ohadsam/os_music/releases/latest/download/os-music.apk",
-    "sha": "https://github.com/ohadsam/os_music/releases/latest/download/os-music.apk.sha256"
-   },
-   "apk": {
-    "state": "direct",
-    "pkg": "com.ohadsam.osmusic",
-    "minAndroid": 9,
-    "private": false,
-    "note": {
-     "he": "לשימוש אישי בלבד. התוכן מיוטיוב שייך לבעליו.",
-     "en": "For personal use only. YouTube content belongs to its owners."
-    }
-   },
-   "shots": [
-    {
-     "file": "art/shots/os-music/home-he.jpg",
-     "caption": {
-      "he": "מסך הבית",
-      "en": "Home"
-     }
-    },
-    {
-     "file": "art/shots/os-music/home-holiday-he.jpg",
-     "caption": {
-      "he": "ברכת חג עם סמל מאויר",
-      "en": "A holiday greeting with an illustrated symbol"
-     }
-    },
-    {
-     "file": "art/shots/os-music/youtube-he.jpg",
-     "caption": {
-      "he": "חיפוש שירים מיוטיוב",
-      "en": "Searching YouTube songs"
-     }
-    },
-    {
-     "file": "art/shots/os-music/playlists-he.jpg",
-     "caption": {
-      "he": "רשימות השמעה",
-      "en": "Playlists"
-     }
-    },
-    {
-     "file": "art/shots/os-music/search-he.jpg",
-     "caption": {
-      "he": "חיפוש בכל האפליקציה",
-      "en": "Search the whole app"
-     }
-    },
-    {
-     "file": "art/shots/os-music/storage-he.jpg",
-     "caption": {
-      "he": "שירים שמורים והצעת ניקוי",
-      "en": "Saved songs and cleanup suggestion"
-     }
-    },
-    {
-     "file": "art/shots/os-music/now-he.jpg",
-     "caption": {
-      "he": "הנגן המלא: רקדן, אקולייזר וכפתורים גדולים",
-      "en": "The full player: dancer, equalizer and big buttons"
-     }
-    },
-    {
-     "file": "art/shots/os-music/dancers-he.jpg",
-     "caption": {
-      "he": "שישה רקדנים, כולל מוצי וקלאודי החדשים",
-      "en": "Six dancers, including the new Mochi and Cloudy"
-     }
-    },
-    {
-     "file": "art/shots/os-music/kids-he.jpg",
-     "caption": {
-      "he": "מצב ילדים: אריחים גדולים וכפתור אחד",
-      "en": "Kids mode: big tiles and one button"
-     }
-    },
-    {
-     "file": "art/shots/os-music/library-empty-he.jpg",
-     "caption": {
-      "he": "ספרייה ריקה, עם פיפ",
-      "en": "An empty library, with Pip"
-     }
-    },
-    {
-     "file": "art/shots/os-music/library-he.jpg",
-     "caption": {
-      "he": "הספרייה: תיקיות ותיוגים אוטומטיים",
-      "en": "The library: folders and automatic tags"
-     }
-    },
-    {
-     "file": "art/shots/os-music/library-tags-en.jpg",
-     "caption": {
-      "he": "סינון לפי תיוגים (באנגלית, בהיר)",
-      "en": "Filtering by tags (English, light)"
-     }
-    },
-    {
-     "file": "art/shots/os-music/settings-he.jpg",
-     "caption": {
-      "he": "הגדרות והרשאות",
-      "en": "Settings and permissions"
-     }
-    },
-    {
-     "file": "art/shots/os-music/guide-he.jpg",
-     "caption": {
-      "he": "המדריך בתוך האפליקציה",
-      "en": "The in-app guide"
-     }
-    }
-   ],
-   "version": "0.65.0",
-   "status": "beta",
-   "whatsNew": {
-    "he": [
-     "ClockWise יכול עכשיו להציג מה מתנגן באפליקציה, בלי הרשאות מיוחדות (אישור חד-פעמי)."
-    ],
-    "en": [
-     "ClockWise can now show what is playing here, without special permissions (one-time allow)."
-    ]
-   },
-   "source": {
-    "repo": "os_music",
-    "file": "version.json",
-    "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
-    "changelog": "docs/CHANGELOG.md",
-    "heading": "## {v}"
-   },
-   "permissions": [
-    {
-     "id": "internet",
-     "why": {
-      "he": "רדיו, חיפוש יוטיוב ובדיקת עדכון.",
-      "en": "Radio, YouTube search and the update check."
-     }
-    },
-    {
-     "id": "foreground_service",
-     "why": {
-      "he": "כדי שהמוזיקה תמשיך כשהמסך כבוי.",
-      "en": "So the music keeps playing with the screen off."
-     }
-    },
-    {
-     "id": "notifications",
-     "why": {
-      "he": "הנגן בהתראה ובמסך הנעילה.",
-      "en": "The player in the notification and lock screen."
-     }
-    },
-    {
-     "id": "battery",
-     "why": {
-      "he": "אופציונלי: שהטלפון לא יפסיק את המוזיקה ברקע.",
-      "en": "Optional: stops the phone pausing the music in the background."
-     }
-    },
-    {
-     "id": "install_packages",
-     "why": {
-      "he": "עדכון האפליקציה מתוך האפליקציה.",
-      "en": "Updating the app from inside it."
-     }
-    },
-    {
-     "id": "exact_alarms",
-     "why": {
-      "he": "כדי שהשמעה מתוזמנת תתחיל בדיוק בשעה שבחרת.",
-      "en": "So a scheduled play starts exactly at the time you chose."
-     }
-    },
-    {
-     "id": "boot",
-     "why": {
-      "he": "כדי שההשמעות המתוזמנות ימשיכו לעבוד אחרי הפעלה מחדש של הטלפון.",
-      "en": "So scheduled plays keep working after the phone restarts."
-     }
-    }
-   ],
-   "setup": {
-    "he": [
-     "הגרסה הראשונה היא שלד: רדיו, יוטיוב וספרייה מגיעים בעדכונים. העדכונים מתבצעים מתוך האפליקציה (הגדרות ← עדכונים); בפעם הראשונה אנדרואיד מבקש לאפשר התקנת עדכונים."
-    ],
-    "en": [
-     "The first version is a skeleton: radio, YouTube and the library arrive in updates. Updates run inside the app (Settings → Updates); the first time Android asks to allow installing updates."
-    ]
-   }
-  }
- ],
- "permissions": {
-  "notifications": {
-   "level": "ask",
-   "name": {
-    "he": "התראות",
-    "en": "Notifications"
-   },
-   "what": {
-    "he": "להציג תזכורות והודעות מהאפליקציה.",
-    "en": "To show reminders and messages from the app."
-   },
-   "how": {
-    "he": "באנדרואיד 13 ומעלה מופיע חלון \"לאפשר לאפליקציה לשלוח לך התראות?\". לוחצים \"אפשר\" (Allow).",
-    "en": "On Android 13+ a dialog asks \"Allow the app to send you notifications?\". Tap \"Allow\"."
-   }
-  },
-  "location": {
-   "level": "ask",
-   "name": {
-    "he": "מיקום",
-    "en": "Location"
-   },
-   "what": {
-    "he": "לדעת איפה אתם, לפי מה שהאפליקציה עושה.",
-    "en": "To know where you are, for what the app does."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר גישה למיקום המכשיר?\". בוחרים \"בזמן השימוש באפליקציה\" (While using the app), ואם יש בחירה גם \"מדויק\" (Precise).",
-    "en": "A dialog \"Allow access to this device's location?\" appears. Choose \"While using the app\", and \"Precise\" if offered."
-   }
-  },
-  "background_location": {
-   "level": "special",
-   "name": {
-    "he": "מיקום ברקע (\"תמיד\")",
-    "en": "Background location (\"all the time\")"
-   },
-   "what": {
-    "he": "כדי שזיהוי יעבוד כשהאפליקציה סגורה.",
-    "en": "So detection works while the app is closed."
-   },
-   "how": {
-    "he": "אי אפשר לאשר זאת בחלון קופץ רגיל: האפליקציה פותחת את דף ההרשאות שלה בהגדרות. נכנסים ל\"מיקום\" ובוחרים \"אפשר כל הזמן\" (Allow all the time).",
-    "en": "It cannot be granted from a normal pop-up: the app opens its permission page in Settings. Open \"Location\" and choose \"Allow all the time\"."
-   }
-  },
-  "activity": {
-   "level": "ask",
-   "name": {
-    "he": "פעילות גופנית",
-    "en": "Physical activity"
-   },
-   "what": {
-    "he": "לספור צעדים מחיישן הצעדים של הטלפון.",
-    "en": "To count steps from the phone's step sensor."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר גישה לפעילות הגופנית שלך?\". לוחצים \"אפשר\".",
-    "en": "A dialog \"Allow access to your physical activity?\" appears. Tap \"Allow\"."
-   }
-  },
-  "exact_alarms": {
-   "level": "special",
-   "name": {
-    "he": "התראות ושעונים מעוררים מדויקים",
-    "en": "Alarms & reminders (exact)"
-   },
-   "what": {
-    "he": "כדי שתזכורות ושעונים יצלצלו בדקה המדויקת.",
-    "en": "So reminders and alarms ring at the exact minute."
-   },
-   "how": {
-    "he": "באנדרואיד 12 ומטה, ובחלק מהמכשירים גם בגרסאות חדשות, צריך לאשר ידנית: הגדרות ← אפליקציות ← גישה מיוחדת ← \"שעונים מעוררים ותזכורות\" ← בוחרים את האפליקציה ומפעילים. באנדרואיד 13+ אפליקציות שעון מקבלות זאת אוטומטית.",
-    "en": "On Android 12 and below, and on some newer devices, allow it by hand: Settings → Apps → Special app access → \"Alarms & reminders\" → pick the app and turn it on. On Android 13+ clock apps get it automatically."
-   }
-  },
-  "full_screen": {
-   "level": "special",
-   "name": {
-    "he": "התראות במסך מלא",
-    "en": "Full-screen notifications"
-   },
-   "what": {
-    "he": "להציג שעון מעורר מעל מסך נעול.",
-    "en": "To show an alarm over the lock screen."
-   },
-   "how": {
-    "he": "באנדרואיד 14 ומעלה לפעמים כבוי כברירת מחדל: הגדרות ← אפליקציות ← גישה מיוחדת ← \"התראות במסך מלא\" ← מפעילים לאפליקציה.",
-    "en": "On Android 14+ it is sometimes off by default: Settings → Apps → Special app access → \"Full-screen notifications\" → turn it on for the app."
-   }
-  },
-  "battery": {
-   "level": "special",
-   "name": {
-    "he": "פטור מחיסכון בסוללה",
-    "en": "Battery optimisation exemption"
-   },
-   "what": {
-    "he": "כדי שהאפליקציה לא תיעצר ברקע.",
-    "en": "So the app is not stopped in the background."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר לאפליקציה לפעול תמיד ברקע?\" - לוחצים \"אפשר\". אם אין: הגדרות ← אפליקציות ← האפליקציה ← סוללה ← \"ללא הגבלה\" (Unrestricted). ב-Xiaomi גם \"הפעלה אוטומטית\" (Autostart).",
-    "en": "A dialog \"Let the app always run in the background?\" appears: tap \"Allow\". If not: Settings → Apps → the app → Battery → \"Unrestricted\". On Xiaomi also turn on \"Autostart\"."
-   }
-  },
-  "install_packages": {
-   "level": "special",
-   "name": {
-    "he": "התקנת אפליקציות לא מוכרות (לעדכון)",
-    "en": "Install unknown apps (for updating)"
-   },
-   "what": {
-    "he": "כדי לעדכן את האפליקציה מתוך עצמה.",
-    "en": "To update the app from inside itself."
-   },
-   "how": {
-    "he": "מופיע רק כשלוחצים \"התקנת העדכון\" בפעם הראשונה: אנדרואיד פותח הגדרות. מפעילים \"אפשר ממקור זה\" וחוזרים אחורה, ואז לוחצים שוב.",
-    "en": "Only appears the first time you tap \"Install update\": Android opens Settings. Turn on \"Allow from this source\", go back, and tap again."
-   }
-  },
-  "bluetooth": {
-   "level": "ask",
-   "name": {
-    "he": "מכשירים קרובים (Bluetooth)",
-    "en": "Nearby devices (Bluetooth)"
-   },
-   "what": {
-    "he": "לחבר או לזהות מכשיר Bluetooth.",
-    "en": "To connect to or detect a Bluetooth device."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר גישה למכשירים בקרבת מקום?\". לוחצים \"אפשר\".",
-    "en": "A dialog \"Allow access to nearby devices?\" appears. Tap \"Allow\"."
-   }
-  },
-  "camera": {
-   "level": "ask",
-   "name": {
-    "he": "מצלמה",
-    "en": "Camera"
-   },
-   "what": {
-    "he": "לצלם תמונה.",
-    "en": "To take a photo."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר צילום תמונות והקלטת וידאו?\". בוחרים \"בזמן השימוש באפליקציה\".",
-    "en": "A dialog \"Allow taking pictures and recording video?\" appears. Choose \"While using the app\"."
-   }
-  },
-  "microphone": {
-   "level": "ask",
-   "name": {
-    "he": "מיקרופון",
-    "en": "Microphone"
-   },
-   "what": {
-    "he": "להקליט קול.",
-    "en": "To record sound."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר הקלטת אודיו?\". בוחרים \"בזמן השימוש באפליקציה\". המיקרופון פעיל רק בזמן הקלטה.",
-    "en": "A dialog \"Allow recording audio?\" appears. Choose \"While using the app\". The microphone is only on while recording."
-   }
-  },
-  "calendar": {
-   "level": "ask",
-   "name": {
-    "he": "יומן",
-    "en": "Calendar"
-   },
-   "what": {
-    "he": "לקרוא או לעדכן אירועי יומן.",
-    "en": "To read or update calendar events."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר גישה ליומן?\". לוחצים \"אפשר\".",
-    "en": "A dialog \"Allow access to your calendar?\" appears. Tap \"Allow\"."
-   }
-  },
-  "contacts": {
-   "level": "ask",
-   "name": {
-    "he": "אנשי קשר",
-    "en": "Contacts"
-   },
-   "what": {
-    "he": "לייבא שמות ותאריכים מאנשי הקשר.",
-    "en": "To import names and dates from your contacts."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר גישה לאנשי הקשר?\". לוחצים \"אפשר\". אפשר לסרב ולהשתמש בבחירת איש קשר בודד דרך מסך המערכת.",
-    "en": "A dialog \"Allow access to your contacts?\" appears. Tap \"Allow\". You may decline and pick single contacts through the system picker."
-   }
-  },
-  "sms": {
-   "level": "ask",
-   "name": {
-    "he": "שליחת SMS",
-    "en": "Send SMS"
-   },
-   "what": {
-    "he": "לשלוח הודעות SMS בשמכם.",
-    "en": "To send SMS messages for you."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר שליחת הודעות SMS?\". אנדרואיד מזהיר שזה \"עלול לעלות כסף\" - זו אזהרה כללית. אפשר לסרב; שאר האפליקציה עובדת.",
-    "en": "A dialog \"Allow sending SMS messages?\" appears. Android warns it \"may cost money\" - a generic warning. You may decline; the rest of the app works."
-   }
-  },
-  "audio_files": {
-   "level": "ask",
-   "name": {
-    "he": "מוזיקה ואודיו",
-    "en": "Music and audio"
-   },
-   "what": {
-    "he": "לבחור צלילי התראה מהמכשיר.",
-    "en": "To pick alarm sounds from the device."
-   },
-   "how": {
-    "he": "מופיע חלון \"לאפשר גישה למוזיקה ולאודיו?\". לוחצים \"אפשר\".",
-    "en": "A dialog \"Allow access to music and audio?\" appears. Tap \"Allow\"."
-   }
-  },
-  "events_link": {
-   "level": "ask",
-   "name": {
-    "he": "אירועים מאפליקציית \"PresentSimple\"",
-    "en": "Events from the \"PresentSimple\" app"
-   },
-   "what": {
-    "he": "להציג אירועים קרובים משם.",
-    "en": "To show upcoming events from there."
-   },
-   "how": {
-    "he": "מופיע חלון הרשאה מותאם. לוחצים \"אפשר\". דורש שהאפליקציה \"PresentSimple\" מותקנת.",
-    "en": "A custom permission dialog appears. Tap \"Allow\". Needs the \"PresentSimple\" app installed."
-   }
-  },
-  "internet": {
-   "level": "auto",
-   "name": {
-    "he": "אינטרנט",
-    "en": "Internet"
-   },
-   "what": {
-    "he": "לטעון מידע (מזג אוויר, מפות, תוכן) ולבדוק עדכונים.",
-    "en": "To load data (weather, maps, content) and check for updates."
-   },
-   "how": {
-    "he": "ניתנת אוטומטית בהתקנה, בלי חלון.",
-    "en": "Granted automatically at install, no dialog."
-   }
-  },
-  "boot": {
-   "level": "auto",
-   "name": {
-    "he": "הפעלה אחרי אתחול",
-    "en": "Start after reboot"
-   },
-   "what": {
-    "he": "כדי שתזכורות ושעונים יחזרו לפעול אחרי הפעלה מחדש של הטלפון.",
-    "en": "So reminders and alarms come back after the phone restarts."
-   },
-   "how": {
-    "he": "ניתנת אוטומטית בהתקנה. ב-Xiaomi ייתכן שצריך גם \"הפעלה אוטומטית\".",
-    "en": "Granted automatically. On Xiaomi you may also need \"Autostart\"."
-   }
-  },
-  "foreground_service": {
-   "level": "auto",
-   "name": {
-    "he": "שירות ברקע עם התראה",
-    "en": "Background service with a notification"
-   },
-   "what": {
-    "he": "כדי להמשיך לפעול כשהמסך כבוי (אימון, זיהוי).",
-    "en": "To keep working with the screen off (workout, detection)."
-   },
-   "how": {
-    "he": "ניתנת אוטומטית; תראו התראה קבועה בזמן שהשירות פעיל.",
-    "en": "Granted automatically; you will see a persistent notification while it runs."
-   }
-  },
-  "nfc": {
-   "level": "auto",
-   "name": {
-    "he": "NFC",
-    "en": "NFC"
-   },
-   "what": {
-    "he": "לשתף בעזרת תג NFC.",
-    "en": "To share with an NFC tag."
-   },
-   "how": {
-    "he": "ניתנת אוטומטית.",
-    "en": "Granted automatically."
-   }
-  },
-  "vibrate": {
-   "level": "auto",
-   "name": {
-    "he": "רטט ושמירת מסך פעיל",
-    "en": "Vibration and wake lock"
-   },
-   "what": {
-    "he": "רטט בהתראות ושמירת המכשיר ער בזמן צלצול.",
-    "en": "Vibration for alerts and keeping the device awake while ringing."
-   },
-   "how": {
-    "he": "ניתנות אוטומטית.",
-    "en": "Granted automatically."
-   }
-  },
-  "notification_access": {
-   "level": "special",
-   "name": {
-    "he": "גישה להתראות (לקריאת מה שמתנגן)",
-    "en": "Notification access (to see what is playing)"
-   },
-   "what": {
-    "he": "כדי שאפליקציה אחת תוכל לראות מה מנגנת אפליקציית המוזיקה ולהציג זאת. היא לא קוראת את ההתראות שלך.",
-    "en": "So one app can see what the music app is playing and show it. It does not read your notifications."
-   },
-   "how": {
-    "he": "הגדרות ← התראות ← גישה להתראות במכשיר (או: אפליקציות ← גישה מיוחדת ← גישה להתראות) ← בוחרים את האפליקציה ומפעילים. באפליקציה עצמה יש כפתור שפותח את המסך הזה.",
-    "en": "Settings → Notifications → Device & app notifications (or Apps → Special app access → Notification access) → pick the app and turn it on. The app has a button that opens this screen."
-   }
-  }
- }
 }
