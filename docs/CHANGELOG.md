@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.61
+- Catalog: SoundLikeIt 0.67.0 (pick the next song automatically).
+
 ## 1.5.60
 - Catalog: SoundLikeIt 0.66.0 (more search results, videos, year added).
 

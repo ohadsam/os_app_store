@@ -1967,15 +1967,19 @@
           }
         }
       ],
-      "version": "0.66.0",
+      "version": "0.67.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "מתג בנגן שבוחר את השיר הבא לבד ומוסיף שירים דומים כדי שהמוזיקה לא תיפסק",
+          "חיפוש עם עוד תוצאות, סרטונים ושנת הוספה",
           "בחיפוש ביוטיוב: הצג תוצאות נוספות, סרטונים לצד שירים ושנת הוספה עם מיון",
           "ClockWise יכול להציג מה מתנגן",
           "ClockWise יכול עכשיו להציג מה מתנגן באפליקציה, בלי הרשאות מיוחדות (אישור חד-פעמי)."
         ],
         "en": [
+          "A player switch that picks the next song for you and keeps adding similar songs",
+          "Search with more results, videos and year added",
           "YouTube search: show more results, videos next to songs, and year added with sorting",
           "ClockWise can show what plays",
           "ClockWise can now show what is playing here, without special permissions (one-time allow)."
