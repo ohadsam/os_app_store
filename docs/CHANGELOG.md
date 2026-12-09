@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.63
+- Catalog: SoundLikeIt 0.69.0 (paste link, year filter).
+
 ## 1.5.62
 - Catalog: SoundLikeIt 0.68.0 (search order, always-on more results).
 
