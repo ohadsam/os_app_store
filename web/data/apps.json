@@ -1704,9 +1704,15 @@
    "version": "0.19.1",
    "status": "stable",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "בדיקת עדכונים והורדת גרסה חדשה — כפתור בראש מסך ״עוד״ ובהגדרות",
+     "חיפוש אחד לכל האפליקציה, מראה מעוגל וחם, וכפתור 📕 בווידג׳ט שמחזיר למסך הנחיתה",
+     "שיתוף וחלוקת תהילים בין כמה אנשים בוואטסאפ ובאימייל"
+    ],
     "en": [
-     "Owner could not find the update button: the full update card (installed version, \"בדיקת עדכונים\", download with progress, install) now sits at the top of \"עוד\", and \"בדיקת עדכונים והורדת גרסה חדשה\"..."
+     "Check for updates and download the new version - a button at the top of More and in Settings",
+     "One search for the whole app, a rounder warmer look, and a 📕 widget button that returns to the landing screen",
+     "Share and divide Tehilim between several people via WhatsApp or e-mail"
     ]
    },
    "source": {
