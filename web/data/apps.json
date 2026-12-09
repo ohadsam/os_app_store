@@ -1451,9 +1451,17 @@
    "shots": [],
    "version": "0.13.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "זמני הדלקת נרות וצאת השבת/החג, ובצומות תחילת הצום וסיומו – לפי המקום (או כמה מקומות שתסמן)",
+     "אריח Wear OS עשיר יותר: זמני שבת וצום, השעון המעורר הבא וחניות הרכבים",
+     "קישוטי חודשים עבריים, נרות שבת ותג רדיו",
+     "ערכות נושא, פס 6 השעות, טבעת צעדים, שעון כיס ליד השעון הדיגיטלי"
+    ],
     "en": [
-     "FIX: on Friday evening after sunset the times row showed nothing; it now shows when Shabbat ends (found in the release review; regression test added)."
+     "Candle lighting and end of Shabbat/holiday times, and fast start and end, for your place or several places you tick",
+     "Richer Wear OS tile: Shabbat and fast times, next alarm and parked vehicles",
+     "Hebrew-month ornaments, Shabbat candles and a radio badge",
+     "Themes gallery, six-hour row, steps ring, pocket watch beside the digital clock"
     ]
    },
    "source": {
