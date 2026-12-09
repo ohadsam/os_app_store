@@ -1970,9 +1970,11 @@
    "version": "0.65.0",
    "status": "beta",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "ClockWise יכול עכשיו להציג מה מתנגן באפליקציה, בלי הרשאות מיוחדות (אישור חד-פעמי)."
+    ],
     "en": [
-     "Request 107 (owner, 2026-12-09): let ClockWise show what plays, without a notification-listener permission (Google Play Protect blocks side-loaded apps that declare one). - integration/NowPlaying.k..."
+     "ClockWise can now show what is playing here, without special permissions (one-time allow)."
     ]
    },
    "source": {
