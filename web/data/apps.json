@@ -1135,10 +1135,18 @@
    "status": "stable",
    "whatsNew": {
     "he": [
-     "מעבר לטלפון חדש: בגיבוי ושיתוף \"שלח לטלפון החדש\" ובטלפון החדש \"קבל מהטלפון הישן\". עוברים האירועים, התזכורות, הרשימות, הברכות והקבוצות"
+     "חיפוש כללי: מוצא גם הגדרות, מסכים, נושאים במדריך ותבניות ברכה, לצד האירועים.",
+     "מסך האירועים: תצוגות כרטיסים, רשימה צפופה ומשבצות; קבוצות שמתכווצות; תצוגות מהירות לפי חודשים (גם עבריים), שבועות וסוג.",
+     "גיל ושנים בצ'יפ בולט, בעיצוב מיוחד לתאריכים מיוחדים (גם בווידג'טים ובסיכום היומי); לבנים אפשר להציג את פרשת הבר מצווה.",
+     "הדפסה: ספר שנה מעוצב ב-12 עמודים עם זמני הדלקת נרות וצאת שבת וחג, חגים וצומות, וייצוא לקובץ HTML.",
+     "מעבר לטלפון חדש (גרסה 0.37.0): שליחה וקבלה של כל הנתונים בלוטות, Quick Share או וואטסאפ."
     ],
     "en": [
-     "Move to a new phone: in Backup and sharing \"Send to the new phone\", and on the new phone \"Receive from the old phone\". Events, reminders, lists, greetings and groups move"
+     "General search: also finds settings, screens, guide topics and greeting templates next to the events.",
+     "Events screen: cards, compact list and tiles; collapsible groups; quick views by month (also Hebrew months), week and type.",
+     "Age and years in a clear chip, with special styling for special dates (also in widgets and the daily summary); boys can show their Bar Mitzvah portion.",
+     "Printing: a designed 12-page year book with candle-lighting and nightfall times, holidays and fasts, and export to an HTML file.",
+     "Moving to a new phone (version 0.37.0): send and receive all your data by Bluetooth, Quick Share or WhatsApp."
     ]
    },
    "source": {
