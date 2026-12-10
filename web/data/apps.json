@@ -1449,15 +1449,13 @@
     }
    },
    "shots": [],
-   "version": "0.15.2",
+   "version": "0.16.0",
    "whatsNew": {
-    "he": [
-     "הדלקת נרות מוצגת בערב כל חג, בכל יום בשבוע",
-     "ביום הראשון של חג בן יומיים: \"הדלקת נרות אחרי צאת החג\""
-    ],
+    "he": [],
     "en": [
-     "Candle lighting shows on the eve of every holiday, any weekday",
-     "On the first day of a two-day holiday: \"candles after nightfall\""
+     "FIX: the parked-vehicles widget row was off by default, so it never appeared; it is now on by default (it still shows only while FindMyCar reports an active parking and the permission is granted) a...",
+     "NEW: global search (magnifier on the home and settings screens): finds every setting, settings section, dashboard card and main screen in Hebrew or English (niqqud- and case-insensitive); a result ...",
+     "NEW: 16 more colour looks for the flip-card clock and panels (rose gold, lavender, mint, coral, royal blue, crimson, emerald, amber, aurora, neon, candy, steel, chocolate, sunrise, ice, plum; every..."
     ]
    },
    "source": {
