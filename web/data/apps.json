@@ -1451,9 +1451,13 @@
    "shots": [],
    "version": "0.15.2",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "הדלקת נרות מוצגת בערב כל חג, בכל יום בשבוע",
+     "ביום הראשון של חג בן יומיים: \"הדלקת נרות אחרי צאת החג\""
+    ],
     "en": [
-     "CHECK/FIX: candle lighting is shown on the eve of every major holiday, whatever the weekday (test over two years of holiday eves, none missing, none shown the day before). On the first day of a two..."
+     "Candle lighting shows on the eve of every holiday, any weekday",
+     "On the first day of a two-day holiday: \"candles after nightfall\""
     ]
    },
    "source": {
