@@ -1449,11 +1449,15 @@
    "shots": [],
    "version": "0.16.4",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "בחירת צבע לכרטיסי השעון עצמם (18 צבעים ומעברי צבע)",
+     "בחירת מראה כבר לא נדרסת על ידי \"מראה חג\" או \"לילה אוטומטי\"",
+     "תיקון שורת החניות בווידג'ט"
+    ],
     "en": [
-     "FIX: picking a colour look did nothing while \"holiday look\" (e.g. the blue Hanukkah cards) or \"automatic night look\" was on: they silently overrode the choice. Picking a look now switches both off,...",
-     "NEW: a colour for the flip cards themselves (cardColor, 18 colours and gradients, independent of the look; the digit colour follows automatically and is tested for contrast). It wins over the palet...",
-     "FIX: the parked-vehicles widget row could stay hidden because an earlier build had saved the switch as off; the setting is now stored under a new name (showParkingRow, on by default), so old saved ..."
+     "Pick the colour of the clock cards themselves (18 colours and gradients)",
+     "Choosing a look is no longer overridden by the holiday or auto-night look",
+     "Fix for the parking row in the widget"
     ]
    },
    "source": {
