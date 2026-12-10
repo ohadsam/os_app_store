@@ -1451,11 +1451,15 @@
    "shots": [],
    "version": "0.16.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "שורת החניות בווידג'ט פעילה כברירת מחדל",
+     "חיפוש כללי: מוצא כל הגדרה, כרטיס ומסך באפליקציה (סמל זכוכית מגדלת)",
+     "16 מראות צבע חדשים ו-12 מעברי צבע לרקע הווידג'ט"
+    ],
     "en": [
-     "FIX: the parked-vehicles widget row was off by default, so it never appeared; it is now on by default (it still shows only while FindMyCar reports an active parking and the permission is granted) a...",
-     "NEW: global search (magnifier on the home and settings screens): finds every setting, settings section, dashboard card and main screen in Hebrew or English (niqqud- and case-insensitive); a result ...",
-     "NEW: 16 more colour looks for the flip-card clock and panels (rose gold, lavender, mint, coral, royal blue, crimson, emerald, amber, aurora, neon, candy, steel, chocolate, sunrise, ice, plum; every..."
+     "The parked-vehicles widget row is now on by default",
+     "Global search: find any setting, card or screen (magnifier icon)",
+     "16 new colour looks and 12 widget background gradients"
     ]
    },
    "source": {
