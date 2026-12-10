@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.65
+- SoundLikeIt 0.72.0: playlist import, scrolling search, add to queue
+
 ## 1.5.64
 - Catalog: SoundLikeIt 0.70.0 (search by popularity).
 
