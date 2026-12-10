@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1429,7 +1429,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1449,19 +1449,15 @@
     }
    },
    "shots": [],
-   "version": "0.13.1",
+   "version": "0.14.0",
    "whatsNew": {
-    "he": [
-     "זמני הדלקת נרות וצאת השבת/החג, ובצומות תחילת הצום וסיומו – לפי המקום (או כמה מקומות שתסמן)",
-     "אריח Wear OS עשיר יותר: זמני שבת וצום, השעון המעורר הבא וחניות הרכבים",
-     "קישוטי חודשים עבריים, נרות שבת ותג רדיו",
-     "ערכות נושא, פס 6 השעות, טבעת צעדים, שעון כיס ליד השעון הדיגיטלי"
-    ],
+    "he": [],
     "en": [
-     "Candle lighting and end of Shabbat/holiday times, and fast start and end, for your place or several places you tick",
-     "Richer Wear OS tile: Shabbat and fast times, next alarm and parked vehicles",
-     "Hebrew-month ornaments, Shabbat candles and a radio badge",
-     "Themes gallery, six-hour row, steps ring, pocket watch beside the digital clock"
+     "FIX: the steps and sun-time row (footer) disappeared when the new Shabbat-times row was active; the footer now has priority (regression test).",
+     "FIX: Rosh Chodesh was hidden when another holiday (Hanukkah) fell on the same day; the date line and card list both (Holidays.headline).",
+     "FIX: Jerusalem candle lighting is 40 minutes before sunset (automatic within about 15 km of Jerusalem), elsewhere 18.",
+     "FIX: the weather screen opens on today (a cache from last night started on yesterday).",
+     "FIX: the pocket watch beside the digital clock appears in less wide clock areas too."
     ]
    },
    "source": {
