@@ -1449,21 +1449,11 @@
     }
    },
    "shots": [],
-   "version": "0.14.0",
+   "version": "0.14.1",
    "whatsNew": {
-    "he": [
-     "תיקון: שורת הצעדים והזריחה/שקיעה חזרה, ושורת זמני שבת לא דוחקת אותה",
-     "תיקון: ראש חודש מופיע בשורת התאריך גם כשיש חג באותו יום (למשל חנוכה)",
-     "הדלקת נרות בירושלים 40 דקות לפני השקיעה",
-     "מזג האוויר נפתח על היום, שעון כיס קטן ליד הדיגיטלי, והסבר ברור להרשאת FindMyCar",
-     "גודל וצבע לטקסט שעל הרקע, כולל זמני שבת וצום"
-    ],
+    "he": [],
     "en": [
-     "Fix: the steps and sunrise/sunset row is back; the Shabbat-times row no longer pushes it out",
-     "Fix: Rosh Chodesh shows on the date line even when a holiday falls on the same day (such as Hanukkah)",
-     "Candle lighting in Jerusalem is 40 minutes before sunset",
-     "Weather opens on today, small pocket watch beside the digital clock, clear help for the FindMyCar permission",
-     "Size and colour for the text on the wallpaper, including Shabbat and fast times"
+     "FIX: the widget (and the weather card, Today card and watch tile) reported rain from hours that had already passed (\"rain chance 12 hours ago\"); the rain chance and the sky now come only from the h..."
     ]
    },
    "source": {
