@@ -1449,19 +1449,12 @@
     }
    },
    "shots": [],
-   "version": "0.15.0",
+   "version": "0.15.1",
    "whatsNew": {
-    "he": [
-     "תיקון זמני שבת וזריחה/שקיעה ל\"המיקום שלי\"",
-     "שורות צפופות יותר מתחת ללוח מזג האוויר, ושורת השעות קטנה בחצי",
-     "גופן וצבע לכל שורת טקסט בנפרד",
-     "שעון כיס קטן ומונפש ליד השעון הדיגיטלי"
-    ],
+    "he": [],
     "en": [
-     "Fixed Shabbat and sun times for \"My location\"",
-     "Tighter rows under the weather panel; hourly row is half size",
-     "A font and a colour for each text line",
-     "Small animated pocket watch beside the digital clock"
+     "CHANGE: the Shabbat row shows the candle-lighting time (now preceded by the weekly portion, \"פרשת ...\") only on Friday / the eve of a holiday, not all week; the end of Shabbat still shows during Sh...",
+     "NEW: an optional widget row with the vehicles parked right now (showParking, from FindMyCar, name + age over the address, several vehicles take turns, tap opens FindMyCar); layout section PARKING a..."
     ]
    },
    "source": {
