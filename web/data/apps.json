@@ -1057,7 +1057,8 @@
      "תזכורות וברכות בנגיעה אחת בוואטסאפ ובמייל",
      "גיבוי (JSON, CSV, ICS), שיתוף והדפסה",
      "וידג׳טים, סנכרון דו-כיווני ליומן גוגל וייבוא חכם, ונעילת אפליקציה",
-     "סיכום שנתי וממשק בעברית ובאנגלית"
+     "סיכום שנתי וממשק בעברית ובאנגלית",
+     "עץ משפחה מעוצב עם הדפסה וייצוא SVG ו-GEDCOM"
     ],
     "en": [
      "Hebrew or Gregorian dates, types, groups and tags",
@@ -1065,7 +1066,8 @@
      "One-tap reminders and greetings on WhatsApp and e-mail",
      "Backup (JSON, CSV, ICS), sharing and printing",
      "Widgets, two-way Google Calendar sync with smart import, and an app lock",
-     "A year in review, and a Hebrew and English interface"
+     "A year in review, and a Hebrew and English interface",
+     "A designed family tree with printing and SVG and GEDCOM export"
     ]
    },
    "platforms": [
@@ -1129,22 +1131,29 @@
       "he": "סיכום שנתי: אירועים, ברכות ומתנות",
       "en": "Year in review: events, greetings and gifts"
      }
+    },
+    {
+     "file": "art/shots/special-events/family.jpg",
+     "caption": {
+      "he": "עץ משפחה עם קשרים, תאריכים וגילאים",
+      "en": "A family tree with relations, dates and ages"
+     }
     }
    ],
-   "version": "0.39.0",
+   "version": "0.40.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "עיצוב חדש: צבעים, צורות וסט אייקונים חדש בכל האפליקציה.",
-     "איורים חדשים למצבי ריק, הרשאות, עדכון, סיכום שנתי והדרכת פתיחה בחמישה שלבים.",
-     "תגי סוגי אירוע חדשים בגרסאות בהיר וכהה.",
-     "אנימציות עדינות: קיפול קבוצות, פעימה לאירוע של היום, ברק על תאריך מיוחד וכניסת רשימה (נעצרות כשמכבים אנימציות במערכת)."
+     "עץ משפחה חדש: קשרי הורה, בן/בת זוג ואותו אדם, עם תאריכי לידה, פטירה, חתונה וגילאים.",
+     "ניווט בעץ: הגדלה וגלילה, פתיחת כרטיס בלחיצה, מיקוד על אדם, תצוגת אבות או צאצאים וחיפוש בתוך העץ.",
+     "הדפסה בעיצוב העץ (לרוחב) וייצוא ל-SVG ול-GEDCOM, הקובץ הסטנדרטי של תוכנות שורשים.",
+     "הקשרים נכללים בגיבוי ובשחזור."
     ],
     "en": [
-     "New look: colours, shapes and a new icon set throughout the app.",
-     "New illustrations for empty states, permissions, updates, the year in review and a five-step welcome.",
-     "New event-type badges in light and dark.",
-     "Gentle animations: folding groups, a pulse for today's event, a sheen on special dates and list entrance (all stop when system animations are off)."
+     "New family tree: parent, spouse and same-person links, with birth, death and wedding dates and ages.",
+     "Navigate the tree: zoom and pan, tap to open a card, focus on a person, show ancestors or descendants, and search inside the tree.",
+     "Print the tree as designed (landscape) and export it as SVG or GEDCOM, the standard genealogy file.",
+     "Links are included in backup and restore."
     ]
    },
    "source": {
