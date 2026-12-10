@@ -1451,9 +1451,17 @@
    "shots": [],
    "version": "0.14.2",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון: \"בדוק עדכונים\" תמיד אמר שאין חיבור לשרת – עכשיו הבדיקה וההורדה של האפליקציות שלנו עובדות",
+     "הווידג'ט מדווח על גשם רק מהשעות שנשארו להיום",
+     "שורת צעדים וזריחה/שקיעה חזרה, וראש חודש מופיע גם כשיש חג באותו יום",
+     "הדלקת נרות בירושלים 40 דקות לפני השקיעה"
+    ],
     "en": [
-     "FIX: \"Check for updates\" (and the daily check, and downloading our other apps) always said \"no connection\": GitHub answers a release download with a redirect to a signed address of about 500 charac..."
+     "Fix: \"Check for updates\" always said there was no connection – the check and the download of our other apps now work",
+     "The widget reports rain only from the hours left today",
+     "Steps and sunrise/sunset row is back, and Rosh Chodesh shows even when a holiday falls on the same day",
+     "Candle lighting in Jerusalem is 40 minutes before sunset"
     ]
    },
    "source": {
