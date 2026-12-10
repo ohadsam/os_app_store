@@ -1451,9 +1451,17 @@
    "shots": [],
    "version": "0.14.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון: הווידג'ט כבר לא מדווח על גשם משעות שעברו – התחזית מתייחסת רק לשעות שנשארו להיום",
+     "שורת צעדים וזריחה/שקיעה חזרה, וראש חודש מופיע גם כשיש חג באותו יום",
+     "הדלקת נרות בירושלים 40 דקות לפני השקיעה",
+     "גודל וצבע לטקסט שעל הרקע, שעון כיס ליד הדיגיטלי והסבר להרשאת FindMyCar"
+    ],
     "en": [
-     "FIX: the widget (and the weather card, Today card and watch tile) reported rain from hours that had already passed (\"rain chance 12 hours ago\"); the rain chance and the sky now come only from the h..."
+     "Fix: the widget no longer reports rain from hours that already passed – the outlook uses only the hours left today",
+     "Steps and sunrise/sunset row is back, and Rosh Chodesh shows even when a holiday falls on the same day",
+     "Candle lighting in Jerusalem is 40 minutes before sunset",
+     "Size and colour for text on the wallpaper, pocket watch beside the digital clock, help for the FindMyCar permission"
     ]
    },
    "source": {
