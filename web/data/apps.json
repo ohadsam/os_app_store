@@ -1451,8 +1451,18 @@
    "shots": [],
    "version": "0.15.0",
    "whatsNew": {
-    "he": "תיקון זמני שבת וזריחה/שקיעה ל\"המיקום שלי\". שורות צפופות יותר מתחת ללוח מזג האוויר, שורת שעות קטנה בחצי, גופן וצבע לכל שורת טקסט, ושעון כיס קטן ומונפש ליד השעון הדיגיטלי.",
-    "en": "Fixed Shabbat and sun times for \"My location\". Tighter rows under the weather panel, half-size hourly row, a font and a colour per text line, and a small animated pocket watch beside the digital clock."
+    "he": [
+     "תיקון זמני שבת וזריחה/שקיעה ל\"המיקום שלי\"",
+     "שורות צפופות יותר מתחת ללוח מזג האוויר, ושורת השעות קטנה בחצי",
+     "גופן וצבע לכל שורת טקסט בנפרד",
+     "שעון כיס קטן ומונפש ליד השעון הדיגיטלי"
+    ],
+    "en": [
+     "Fixed Shabbat and sun times for \"My location\"",
+     "Tighter rows under the weather panel; hourly row is half size",
+     "A font and a colour for each text line",
+     "Small animated pocket watch beside the digital clock"
+    ]
    },
    "source": {
     "repo": "clock_weather_widget",
