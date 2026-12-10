@@ -1449,9 +1449,15 @@
    "shots": [],
    "version": "0.16.3",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "הצבעים משפיעים עכשיו על הספרות והפאנלים בווידג'ט ובתצוגה המקדימה",
+     "שורת החניות בעדיפות גבוהה, ושורת סטטוס בהגדרות שמסבירה למה היא מופיעה או לא",
+     "דפים דקים מאחורי כרטיסי השעון, כמו בשעון HTC המקורי"
+    ],
     "en": [
-     "CHANGE: the stacked sheets behind the flip cards now match the original HTC clock: hairline-thin, pale sheets peeking out above and a thin one below each card (instead of darker, thicker layers)."
+     "Colour looks now tint the digits and panels in the widget and preview",
+     "Parking row has higher priority, with a status line in Settings explaining why it shows or not",
+     "Thin stacked sheets behind the flip cards, like the original HTC clock"
     ]
    },
    "source": {
