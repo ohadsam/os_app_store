@@ -1449,15 +1449,11 @@
     }
    },
    "shots": [],
-   "version": "0.15.1",
+   "version": "0.15.2",
    "whatsNew": {
-    "he": [
-     "הדלקת נרות מוצגת רק מיום שישי, עם שם פרשת השבוע לפניה",
-     "שורה אופציונלית בווידג'ט עם החניות הפעילות (מ-FindMyCar), לחיצה פותחת את FindMyCar"
-    ],
+    "he": [],
     "en": [
-     "Candle-lighting shows only from Friday, preceded by the weekly portion",
-     "Optional widget row with the active parkings (from FindMyCar); tap opens FindMyCar"
+     "CHECK/FIX: candle lighting is shown on the eve of every major holiday, whatever the weekday (test over two years of holiday eves, none missing, none shown the day before). On the first day of a two..."
     ]
    },
    "source": {
