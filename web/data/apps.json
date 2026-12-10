@@ -1451,10 +1451,13 @@
    "shots": [],
    "version": "0.15.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "הדלקת נרות מוצגת רק מיום שישי, עם שם פרשת השבוע לפניה",
+     "שורה אופציונלית בווידג'ט עם החניות הפעילות (מ-FindMyCar), לחיצה פותחת את FindMyCar"
+    ],
     "en": [
-     "CHANGE: the Shabbat row shows the candle-lighting time (now preceded by the weekly portion, \"פרשת ...\") only on Friday / the eve of a holiday, not all week; the end of Shabbat still shows during Sh...",
-     "NEW: an optional widget row with the vehicles parked right now (showParking, from FindMyCar, name + age over the address, several vehicles take turns, tap opens FindMyCar); layout section PARKING a..."
+     "Candle-lighting shows only from Friday, preceded by the weekly portion",
+     "Optional widget row with the active parkings (from FindMyCar); tap opens FindMyCar"
     ]
    },
    "source": {
