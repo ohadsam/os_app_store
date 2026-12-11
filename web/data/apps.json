@@ -1149,18 +1149,16 @@
      }
     }
    ],
-   "version": "0.42.0",
+   "version": "0.43.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "ייצוא PDF ישיר: שמירה או שיתוף של דף מודפס ושל העץ המשפחתי כקובץ PDF, בלי חלון הדפסה.",
-     "ייבוא עץ משפחה מקובץ GEDCOM מתוכנות אילן יוחסין: אנשים, ימי הולדת, אזכרות, ימי נישואין וקשרים.",
-     "נוספים רק תאריכים מלאים בלוח האזרחי; אנשים בלי תאריך כזה מדולגים."
+     "ספר משפחה: הדפסה או שמירה כ-PDF של ספר אחד עם העץ המשפחתי בעמוד הראשון ואחריו כל אדם עם תמונה, פרטים ותאריכים.",
+     "זמני צום: שעת תחילת הצום ושעת סיומו מופיעות ביומן ובספר השנה המודפס."
     ],
     "en": [
-     "Direct PDF export: save or share a printed page or the family tree as a PDF file, with no print dialog.",
-     "Import a family tree from a GEDCOM file (from genealogy programs): people, birthdays, memorials, anniversaries and ties.",
-     "Only complete civil-calendar dates are added; people without such a date are skipped."
+     "Family book: print or save as a PDF one book with the family tree on the first page, then every person with photo, facts and dates.",
+     "Fast times: the start and end of a fast now show in the calendar day view and in the printed year book."
     ]
    },
    "source": {
