@@ -1471,17 +1471,13 @@
     }
    },
    "shots": [],
-   "version": "0.17.0",
+   "version": "0.17.1",
    "whatsNew": {
-    "he": [
-     "גרף שבועי מונפש במסך מזג האוויר: כמה מקומות על גרף אחד, עם סימון ימי גשם, שרב וקור",
-     "לחיצה על יום מציגה את המספרים המדויקים, והמלצות כמו היום הטוב ליציאה",
-     "ימים רחוקים וחיזוי ישן מסומנים כפחות מדויקים"
-    ],
+    "he": [],
     "en": [
-     "Animated week chart in the weather screen: several places on one graph, with rain, heat and cold days marked",
-     "Tap a day for the exact numbers, plus advice such as the best day out",
-     "Far-off days and old forecasts are flagged as less certain"
+     "FIX (build): an unescaped apostrophe in an English string broke the release build; a hygiene test now catches it locally, and the :core test task declares docs/app/workflows as inputs so edits ther...",
+     "FIX: the week chart showed only two days because the app fetched a 3-day forecast (the cache could even start yesterday). The forecast is now fetched for 7 days (OpenMeteo.DEFAULT_DAYS, tested), an...",
+     "NEW: above every point of the chart the sky icon and the day's low/high (\"16°/24°\"; with more than three places only the numbers, staggered), and under the chart a table per place: day, sky, low - ..."
     ]
    },
    "source": {
