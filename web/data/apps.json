@@ -1149,16 +1149,20 @@
      }
     }
    ],
-   "version": "0.43.0",
+   "version": "0.44.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "ספר משפחה: הדפסה או שמירה כ-PDF של ספר אחד עם העץ המשפחתי בעמוד הראשון ואחריו כל אדם עם תמונה, פרטים ותאריכים.",
-     "זמני צום: שעת תחילת הצום ושעת סיומו מופיעות ביומן ובספר השנה המודפס."
+     "עץ משפחה בהדפסה ובספר המשפחה: תמונות בתיבות, צבע לכל ענף משפחה ונר זיכרון ליד הנפטרים.",
+     "כרטיס אדם: בחירת תמונה מהגלריה.",
+     "העברה מלאה למכשיר חדש כוללת גם את היסטוריית הברכות.",
+     "הזנת תאריך בטקסט חופשי וחיפוש בשפה טבעית עובדים גם באנגלית."
     ],
     "en": [
-     "Family book: print or save as a PDF one book with the family tree on the first page, then every person with photo, facts and dates.",
-     "Fast times: the start and end of a fast now show in the calendar day view and in the printed year book."
+     "Family tree in print and the family book: photos in the boxes, a colour for each family branch and a memorial candle next to the deceased.",
+     "Person cards: choose a photo from the gallery.",
+     "The complete transfer to a new phone now includes the greeting history.",
+     "Free-text date entry and natural-language search also work in English."
     ]
    },
    "source": {
