@@ -1149,18 +1149,16 @@
      }
     }
    ],
-   "version": "0.46.0",
+   "version": "0.47.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "העץ המשפחתי על המסך: תמונות, צבע לכל ענף משפחה ונר זיכרון ליד הנפטרים, כמו בהדפסה.",
-     "הזנת תאריך בטקסט חופשי: גם תאריכים יחסיים, למשל אתמול או לפני שבועיים.",
-     "קבוצות: אפשר להזיז קבוצה למעלה או למטה ברשימה."
+     "דף שבוע להדפסה: סוג הדפסה חדש עם ימי השבוע בקוביות גדולות וזמני השבוע.",
+     "הדלקת נרות: 20 דקות לפני השקיעה בערים בישראל (במקום 18); בירושלים נשאר 40, ובחו״ל 18."
     ],
     "en": [
-     "The on-screen family tree: photos, a colour for each family branch and a memorial candle next to the deceased, like in print.",
-     "Free-text date entry also understands relative dates such as yesterday or 2 weeks ago.",
-     "Groups can be moved up or down in the list."
+     "Printable week sheet: a new print type with the days of the week in big boxes and the week's times.",
+     "Candle lighting: 20 minutes before sunset in Israeli cities (was 18); Jerusalem stays 40, abroad 18."
     ]
    },
    "source": {
