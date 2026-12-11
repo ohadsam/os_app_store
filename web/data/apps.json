@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1444,7 +1444,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1464,17 +1464,12 @@
     }
    },
    "shots": [],
-   "version": "0.16.4",
+   "version": "0.17.0",
    "whatsNew": {
-    "he": [
-     "בחירת צבע לכרטיסי השעון עצמם (18 צבעים ומעברי צבע)",
-     "בחירת מראה כבר לא נדרסת על ידי \"מראה חג\" או \"לילה אוטומטי\"",
-     "תיקון שורת החניות בווידג'ט"
-    ],
+    "he": [],
     "en": [
-     "Pick the colour of the clock cards themselves (18 colours and gradients)",
-     "Choosing a look is no longer overridden by the holiday or auto-night look",
-     "Fix for the parking row in the widget"
+     "NEW: a week chart inside the weather screen (first tab, \"📈 Week chart\"): the next seven days of one to five saved places on a shared axis, animated (the temperature band and its dashed low line ar...",
+     "ACCURACY: every number is straight from the saved Open-Meteo forecast (nothing is invented; a day the forecast does not reach stays empty), days 6-7 are drawn with hollow dots and flagged \"less cer..."
     ]
    },
    "source": {
