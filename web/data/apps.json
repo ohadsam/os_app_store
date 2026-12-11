@@ -1058,7 +1058,8 @@
      "גיבוי (JSON, CSV, ICS), שיתוף והדפסה",
      "וידג׳טים, סנכרון דו-כיווני ליומן גוגל וייבוא חכם, ונעילת אפליקציה",
      "סיכום שנתי וממשק בעברית ובאנגלית",
-     "עץ משפחה מעוצב עם הדפסה וייצוא SVG ו-GEDCOM"
+     "עץ משפחה מעוצב עם הדפסה וייצוא SVG ו-GEDCOM",
+     "כרטיסי אנשים עם זיהוי אוטומטי, וואטסאפ וייצוא כאיש קשר"
     ],
     "en": [
      "Hebrew or Gregorian dates, types, groups and tags",
@@ -1067,7 +1068,8 @@
      "Backup (JSON, CSV, ICS), sharing and printing",
      "Widgets, two-way Google Calendar sync with smart import, and an app lock",
      "A year in review, and a Hebrew and English interface",
-     "A designed family tree with printing and SVG and GEDCOM export"
+     "A designed family tree with printing and SVG and GEDCOM export",
+     "People cards with automatic recognition, WhatsApp and contact export"
     ]
    },
    "platforms": [
@@ -1138,22 +1140,29 @@
       "he": "עץ משפחה עם קשרים, תאריכים וגילאים",
       "en": "A family tree with relations, dates and ages"
      }
+    },
+    {
+     "file": "art/shots/special-events/people.jpg",
+     "caption": {
+      "he": "כרטיסי אנשים: כל התאריכים של כל אדם במקום אחד",
+      "en": "People cards: every date of every person in one place"
+     }
     }
    ],
-   "version": "0.40.0",
+   "version": "0.41.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "עץ משפחה חדש: קשרי הורה, בן/בת זוג ואותו אדם, עם תאריכי לידה, פטירה, חתונה וגילאים.",
-     "ניווט בעץ: הגדלה וגלילה, פתיחת כרטיס בלחיצה, מיקוד על אדם, תצוגת אבות או צאצאים וחיפוש בתוך העץ.",
-     "הדפסה בעיצוב העץ (לרוחב) וייצוא ל-SVG ול-GEDCOM, הקובץ הסטנדרטי של תוכנות שורשים.",
-     "הקשרים נכללים בגיבוי ובשחזור."
+     "כרטיסי אנשים: כל התאריכים של אדם בכרטיס אחד, עם טלפון, מייל, וואטסאפ וקישור לאיש הקשר.",
+     "זיהוי אוטומטי של תאריכים של אותו אדם, עם תצוגה של כרטיסים משולבים או של כל תאריך בנפרד.",
+     "הוספת כמה תאריכים לאותו אדם, ייצוא כאיש קשר (vCard) וייבוא מקובץ אנשי קשר.",
+     "בחירת אדם שלם בייצוא ובייבוא, והעברה מלאה לטלפון חדש כולל תמונות והגדרות."
     ],
     "en": [
-     "New family tree: parent, spouse and same-person links, with birth, death and wedding dates and ages.",
-     "Navigate the tree: zoom and pan, tap to open a card, focus on a person, show ancestors or descendants, and search inside the tree.",
-     "Print the tree as designed (landscape) and export it as SVG or GEDCOM, the standard genealogy file.",
-     "Links are included in backup and restore."
+     "People cards: all of a person's dates on one card, with phone, e-mail, WhatsApp and a link to the contact.",
+     "Automatic recognition of dates that belong to the same person, shown as combined cards or each date on its own.",
+     "Add several dates to the same person, export as a contact (vCard) and import from a contacts file.",
+     "Pick a whole person when exporting or importing, and a complete move to a new phone with photos and settings."
     ]
    },
    "source": {
