@@ -1473,11 +1473,15 @@
    "shots": [],
    "version": "0.17.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "הגרף השבועי מראה עכשיו 7 ימים (התחזית נשלפת לשבוע שלם)",
+     "מעל כל נקודה: אייקון מזג האוויר והמינימום/מקסימום של היום",
+     "טבלת תחזית מפורטת לכל מקום: מזג, טמפרטורות, גשם, רוח ו-UV"
+    ],
     "en": [
-     "FIX (build): an unescaped apostrophe in an English string broke the release build; a hygiene test now catches it locally, and the :core test task declares docs/app/workflows as inputs so edits ther...",
-     "FIX: the week chart showed only two days because the app fetched a 3-day forecast (the cache could even start yesterday). The forecast is now fetched for 7 days (OpenMeteo.DEFAULT_DAYS, tested), an...",
-     "NEW: above every point of the chart the sky icon and the day's low/high (\"16°/24°\"; with more than three places only the numbers, staggered), and under the chart a table per place: day, sky, low - ..."
+     "The week chart now shows 7 days (the forecast is fetched for a whole week)",
+     "Above every point: the sky icon and the day's low/high",
+     "A detailed forecast table for each place: sky, temperatures, rain, wind and UV"
     ]
    },
    "source": {
