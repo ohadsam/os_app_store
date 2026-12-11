@@ -1087,7 +1087,7 @@
     "sharing"
    ],
    "released": "2026-10-17",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "color": "#c2185b",
    "icon": "art/icons/special-events.svg",
    "links": {
@@ -1149,20 +1149,18 @@
      }
     }
    ],
-   "version": "0.41.0",
+   "version": "0.42.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "כרטיסי אנשים: כל התאריכים של אדם בכרטיס אחד, עם טלפון, מייל, וואטסאפ וקישור לאיש הקשר.",
-     "זיהוי אוטומטי של תאריכים של אותו אדם, עם תצוגה של כרטיסים משולבים או של כל תאריך בנפרד.",
-     "הוספת כמה תאריכים לאותו אדם, ייצוא כאיש קשר (vCard) וייבוא מקובץ אנשי קשר.",
-     "בחירת אדם שלם בייצוא ובייבוא, והעברה מלאה לטלפון חדש כולל תמונות והגדרות."
+     "ייצוא PDF ישיר: שמירה או שיתוף של דף מודפס ושל העץ המשפחתי כקובץ PDF, בלי חלון הדפסה.",
+     "ייבוא עץ משפחה מקובץ GEDCOM מתוכנות אילן יוחסין: אנשים, ימי הולדת, אזכרות, ימי נישואין וקשרים.",
+     "נוספים רק תאריכים מלאים בלוח האזרחי; אנשים בלי תאריך כזה מדולגים."
     ],
     "en": [
-     "People cards: all of a person's dates on one card, with phone, e-mail, WhatsApp and a link to the contact.",
-     "Automatic recognition of dates that belong to the same person, shown as combined cards or each date on its own.",
-     "Add several dates to the same person, export as a contact (vCard) and import from a contacts file.",
-     "Pick a whole person when exporting or importing, and a complete move to a new phone with photos and settings."
+     "Direct PDF export: save or share a printed page or the family tree as a PDF file, with no print dialog.",
+     "Import a family tree from a GEDCOM file (from genealogy programs): people, birthdays, memorials, anniversaries and ties.",
+     "Only complete civil-calendar dates are added; people without such a date are skipped."
     ]
    },
    "source": {
