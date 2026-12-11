@@ -1145,16 +1145,14 @@
      }
     }
    ],
-   "version": "0.47.0",
+   "version": "0.48.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "דף שבוע להדפסה: סוג הדפסה חדש עם ימי השבוע בקוביות גדולות וזמני השבוע.",
-     "הדלקת נרות: 20 דקות לפני השקיעה בערים בישראל (במקום 18); בירושלים נשאר 40, ובחו״ל 18."
+     "הסיכום היומי בבוקר מוסיף עכשיו זמני צום, הדלקת נרות בערב שבת וחג, וזמן יציאת השבת או החג."
     ],
     "en": [
-     "Printable week sheet: a new print type with the days of the week in big boxes and the week's times.",
-     "Candle lighting: 20 minutes before sunset in Israeli cities (was 18); Jerusalem stays 40, abroad 18."
+     "The morning daily summary now also lists fast times, candle lighting on the eve of Shabbat and holidays, and the time Shabbat or the holiday ends."
     ]
    },
    "source": {
