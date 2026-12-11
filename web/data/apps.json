@@ -774,7 +774,7 @@
     "free"
    ],
    "released": "2026-03-17",
-   "updated": "2026-11-24",
+   "updated": "2026-12-11",
    "color": "#a16207",
    "icon": "art/icons/kodesh.png",
    "links": {
@@ -799,15 +799,11 @@
      }
     }
    ],
-   "version": "5.146",
+   "version": "5.147",
    "status": "stable",
    "whatsNew": {
-    "he": [
-     "הגרסה האחרונה של האפליקציה, כולל תיקוני הקראת התורה."
-    ],
-    "en": [
-     "The latest version, including Torah-reading fixes."
-    ]
+    "he": [],
+    "en": []
    },
    "source": {
     "repo": "kodesh-app",
@@ -1469,17 +1465,15 @@
     }
    },
    "shots": [],
-   "version": "0.17.1",
+   "version": "0.18.0",
    "whatsNew": {
-    "he": [
-     "הגרף השבועי מראה עכשיו 7 ימים (התחזית נשלפת לשבוע שלם)",
-     "מעל כל נקודה: אייקון מזג האוויר והמינימום/מקסימום של היום",
-     "טבלת תחזית מפורטת לכל מקום: מזג, טמפרטורות, גשם, רוח ו-UV"
-    ],
+    "he": [],
     "en": [
-     "The week chart now shows 7 days (the forecast is fetched for a whole week)",
-     "Above every point: the sky icon and the day's low/high",
-     "A detailed forecast table for each place: sky, temperatures, rain, wind and UV"
+     "NEW: six small widget types in the launcher picker: small clock (2x2), small weather, Hebrew + Gregorian date, next alarm and event, sun and Shabbat times (all 2x1/2x2), and a medium clock + weathe...",
+     "NEW: \"too small\" help. Settings -> Widgets on my home screen tells, per placed widget, what its size hides (e.g. \"Agenda, Sun and steps\") and suggests either a taller size (in launcher cells) or th...",
+     "NEW: seven analog dials (classic, minimal, numbers, roman, dots, modern, bold bars), four hand styles (round, sword, slim, bold) and five digital designs (thin, bold, mono, hours over minutes, in a...",
+     "DOCS: ChatGPT round 10 prompt (6 painted dials + 6 picker previews) registered as waiting.",
+     "Not verifiable here: how each tile and dial looks on a phone (CI proves it compiles and the pure logic)."
     ]
    },
    "source": {
@@ -1704,7 +1698,7 @@
     "hebrew-calendar"
    ],
    "released": "2026-10-10",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "color": "#f2c14e",
    "icon": "art/icons/tehilim.svg",
    "links": {
@@ -1725,18 +1719,12 @@
     }
    },
    "shots": [],
-   "version": "0.19.1",
+   "version": "0.19.2",
    "status": "stable",
    "whatsNew": {
-    "he": [
-     "בדיקת עדכונים והורדת גרסה חדשה — כפתור בראש מסך ״עוד״ ובהגדרות",
-     "חיפוש אחד לכל האפליקציה, מראה מעוגל וחם, וכפתור 📕 בווידג׳ט שמחזיר למסך הנחיתה",
-     "שיתוף וחלוקת תהילים בין כמה אנשים בוואטסאפ ובאימייל"
-    ],
+    "he": [],
     "en": [
-     "Check for updates and download the new version - a button at the top of More and in Settings",
-     "One search for the whole app, a rounder warmer look, and a 📕 widget button that returns to the landing screen",
-     "Share and divide Tehilim between several people via WhatsApp or e-mail"
+     "Candle lighting default is now 20 minutes before sunset in Israeli places (Jerusalem stays 40, abroad 18): Places.ISRAEL_CANDLES/DIASPORA_CANDLES; auto and custom locations pick by inIsrael. A manu..."
     ]
    },
    "source": {
