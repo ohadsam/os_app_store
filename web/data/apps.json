@@ -1466,10 +1466,15 @@
    "shots": [],
    "version": "0.17.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "גרף שבועי מונפש במסך מזג האוויר: כמה מקומות על גרף אחד, עם סימון ימי גשם, שרב וקור",
+     "לחיצה על יום מציגה את המספרים המדויקים, והמלצות כמו היום הטוב ליציאה",
+     "ימים רחוקים וחיזוי ישן מסומנים כפחות מדויקים"
+    ],
     "en": [
-     "NEW: a week chart inside the weather screen (first tab, \"📈 Week chart\"): the next seven days of one to five saved places on a shared axis, animated (the temperature band and its dashed low line ar...",
-     "ACCURACY: every number is straight from the saved Open-Meteo forecast (nothing is invented; a day the forecast does not reach stays empty), days 6-7 are drawn with hollow dots and flagged \"less cer..."
+     "Animated week chart in the weather screen: several places on one graph, with rain, heat and cold days marked",
+     "Tap a day for the exact numbers, plus advice such as the best day out",
+     "Far-off days and old forecasts are flagged as less certain"
     ]
    },
    "source": {
