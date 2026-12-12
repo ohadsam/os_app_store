@@ -1145,14 +1145,16 @@
      }
     }
    ],
-   "version": "0.52.0",
+   "version": "0.53.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "כתיבת תאריך בחופשיות מבינה גם קשר משפחתי: ״אמא של דנה נולדה ב-17.10.1960״ ממלא את השדה ״קשר״ ואת המין, וגם באנגלית."
+     "קשרים משפחתיים בקלות: כתבו ״אמא של דנה״ או חפשו עם השלמה אוטומטית; בכרטיס אדם יש אזור קשרים.",
+     "אחרי קשר חדש האפליקציה מציעה להשלים קשרי הורה וילד, עם בחירה מרובה, ובעץ המשפחה יש כפתור ״הצע קשרים״."
     ],
     "en": [
-     "Free-text date entry also understands a family relation: \"Dana's mother born 17.10.1960\" fills in the Relation field and the gender; Hebrew works too."
+     "Family ties made easy: type \"mother of Dana\" or search with autocomplete; person cards show their ties.",
+     "After a new tie the app suggests completing parent/child ties with multi-select, and the family tree has a Suggest ties button."
     ]
    },
    "source": {
