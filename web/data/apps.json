@@ -1463,17 +1463,15 @@
     }
    },
    "shots": [],
-   "version": "0.20.0",
+   "version": "0.21.0",
    "whatsNew": {
-    "he": [
-     "אשף הוספת ווידג'ט: הגדרה מונחית של מראה, תוכן, הרשאות ואפליקציות, וגודל מתאים",
-     "המלצה על גודל וסוג ווידג'ט לפי התוכן שבחרת",
-     "הבחירות נשמרות רק לווידג'ט שהוספת"
-    ],
+    "he": [],
     "en": [
-     "Add-widget wizard: guided setup of look, content, permissions and apps, and the right size",
-     "Size and widget-type advice based on what you chose",
-     "The choices are saved only for the widget you added"
+     "NEW: desk mode and night clock with ten looks (Settings -> Desk mode and night clock, \"Try it now\"): five night looks (dim white, warm amber, deep red, calm blue, analog dial; lowest brightness, no...",
+     "NEW: choose what the screen shows: current temperature with the sky symbol, today's high and low, Gregorian date, Hebrew date, next alarm, sunrise and sunset (bedsideItems). The weather comes from ...",
+     "NEW: on the Home screen the widget settings under the live preview (clock style, ready-made looks, add widget) fold away with one tap and the choice is remembered, so the data cards come up first.",
+     "NEW: a small round moon button inside the widget, beside the gear (150 x 90 dp and up), opens the desk / night screen with one tap (showBedsideButton, on by default; drawn by the renderer, tap zone...",
+     "Not verifiable here: how each look and layout appears on a phone and a tablet, and the exact fit of the moon beside the gear on each launcher."
     ]
    },
    "source": {
