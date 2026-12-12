@@ -1465,17 +1465,14 @@
     }
    },
    "shots": [],
-   "version": "0.21.0",
+   "version": "0.22.0",
    "whatsNew": {
-    "he": [
-     "מצב שולחן ושעון לילה: עשרה מראות ובחירה מה להציג (טמפרטורה, תאריך, שעון מעורר, שקיעה)",
-     "כפתור ירח קטן בתוך הווידג'ט פותח מצב שולחן / לילה",
-     "במסך הבית אפשר לכווץ ולהרחיב את הגדרות הווידג'ט"
-    ],
+    "he": [],
     "en": [
-     "Desk mode and night clock: ten looks and a choice of what shows (temperature, date, alarm, sunset)",
-     "A small moon button inside the widget opens desk / night mode",
-     "On the Home screen the widget settings can be folded and unfolded"
+     "NEW: banners with more than one item (today's calendar events, parked vehicles) now take turns by themselves every 30 seconds: the text fades out, the next item fades in, and after the last one it ...",
+     "HOW: the widget's tick wakes at :00 and :30 only while such a banner has several items (TickState.rotating, TickMath.nextTickMs); with the screen off, calm animations or \"remove animations\" there i...",
+     "CHANGE: the \"change event every N seconds\" slider is gone (a half-minute wake-up cannot honour 8 s); agendaRotateSeconds stays in the settings file only so old backups load. The \"+N\" suffix became ...",
+     "Not verifiable here: how smooth the fade looks on a phone and how the launcher paces repeated widget updates."
     ]
    },
    "source": {
