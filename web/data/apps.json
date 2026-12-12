@@ -1465,12 +1465,15 @@
    "shots": [],
    "version": "0.19.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "שישה רקעים מצוירים ללוח השעון האנלוגי: עץ, שיש, אמייל, פחמן, מתכת וגילושה",
+     "תצוגה מקדימה נכונה לכל ווידג'ט קטן חדש בבורר",
+     "המלצה גם להקטין ווידג'ט עם הרבה מקום פנוי, לא רק להגדיל"
+    ],
     "en": [
-     "NEW: the round-10 art is in. Six painted analog dial backgrounds (walnut wood, marble, ivory enamel, carbon fibre, sunburst metal, gold guilloche; dialArt, dial_<id>.webp keyed to a clean circle). ...",
-     "NEW: the widget picker now shows the right preview for each new type (small clock, small weather, date, alarm + event, sun + Shabbat, clock + weather 4x2), replacing the reused pictures.",
-     "NEW: size advice goes both ways. Too small -> \"make it N cells tall or use the bigger type\" (as before); a widget with lots of spare room -> \"N cells are enough for what you chose: make it smaller ...",
-     "Art check: 12 images, dials 512 px on exact #FF00FF, previews 640x360; originals in design/dials/originals and design/previews/originals. Not verifiable here: how the painted dials look under the h..."
+     "Six painted analog dial backgrounds: wood, marble, enamel, carbon, sunburst metal and guilloche",
+     "A correct picker preview for every new small widget",
+     "Size advice now also says when a widget can be smaller"
     ]
    },
    "source": {
