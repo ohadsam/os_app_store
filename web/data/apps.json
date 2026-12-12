@@ -1465,9 +1465,13 @@
    "shots": [],
    "version": "0.19.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון: בדיקת העדכונים האוטומטית רצה עכשיו גם בכל פתיחת האפליקציה, לא רק פעם ביום",
+     "הבאנר במסך הבית מופיע מיד כשנמצאה גרסה חדשה"
+    ],
     "en": [
-     "FIX: the automatic update check did not seem to work. It relied only on a daily background job, which battery saver can delay for many hours, and the Home banner was computed once and never refresh..."
+     "Fix: the automatic update check now also runs every time the app opens, not only once a day",
+     "The Home banner appears as soon as a newer version is found"
     ]
    },
    "source": {
