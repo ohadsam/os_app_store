@@ -1145,16 +1145,14 @@
      }
     }
    ],
-   "version": "0.51.0",
+   "version": "0.52.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "תצוגות שמורות: ברשימת הקרובים אפשר לשמור את הסידור והסינון הנוכחיים בשם ולחזור אליהם בלחיצה.",
-     "שיתוף אירועים: אפשר לצרף גם את כרטיס האדם (טלפון, אימייל והערות רק אם בחרת אותם)."
+     "כתיבת תאריך בחופשיות מבינה גם קשר משפחתי: ״אמא של דנה נולדה ב-17.10.1960״ ממלא את השדה ״קשר״ ואת המין, וגם באנגלית."
     ],
     "en": [
-     "Saved views: in the upcoming list you can save the current arrangement and filters under a name and return to them in one tap.",
-     "Sharing events: you can also include the person's card (phone, email and notes only if you chose them)."
+     "Free-text date entry also understands a family relation: \"Dana's mother born 17.10.1960\" fills in the Relation field and the gender; Hebrew works too."
     ]
    },
    "source": {
