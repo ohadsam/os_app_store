@@ -1465,13 +1465,15 @@
    "shots": [],
    "version": "0.21.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "מצב שולחן ושעון לילה: עשרה מראות ובחירה מה להציג (טמפרטורה, תאריך, שעון מעורר, שקיעה)",
+     "כפתור ירח קטן בתוך הווידג'ט פותח מצב שולחן / לילה",
+     "במסך הבית אפשר לכווץ ולהרחיב את הגדרות הווידג'ט"
+    ],
     "en": [
-     "NEW: desk mode and night clock with ten looks (Settings -> Desk mode and night clock, \"Try it now\"): five night looks (dim white, warm amber, deep red, calm blue, analog dial; lowest brightness, no...",
-     "NEW: choose what the screen shows: current temperature with the sky symbol, today's high and low, Gregorian date, Hebrew date, next alarm, sunrise and sunset (bedsideItems). The weather comes from ...",
-     "NEW: on the Home screen the widget settings under the live preview (clock style, ready-made looks, add widget) fold away with one tap and the choice is remembered, so the data cards come up first.",
-     "NEW: a small round moon button inside the widget, beside the gear (150 x 90 dp and up), opens the desk / night screen with one tap (showBedsideButton, on by default; drawn by the renderer, tap zone...",
-     "Not verifiable here: how each look and layout appears on a phone and a tablet, and the exact fit of the moon beside the gear on each launcher."
+     "Desk mode and night clock: ten looks and a choice of what shows (temperature, date, alarm, sunset)",
+     "A small moon button inside the widget opens desk / night mode",
+     "On the Home screen the widget settings can be folded and unfolded"
     ]
    },
    "source": {
