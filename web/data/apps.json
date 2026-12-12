@@ -1465,11 +1465,15 @@
    "shots": [],
    "version": "0.20.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "אשף הוספת ווידג'ט: הגדרה מונחית של מראה, תוכן, הרשאות ואפליקציות, וגודל מתאים",
+     "המלצה על גודל וסוג ווידג'ט לפי התוכן שבחרת",
+     "הבחירות נשמרות רק לווידג'ט שהוספת"
+    ],
     "en": [
-     "NEW: an add-widget wizard. When a widget is placed, a short guided setup opens (5 steps, progress shown, skip any time; the widget is already placed and stays): 1 what this widget type is (with its...",
-     "The choices are saved as this widget's own override (only what differs from the global settings), so other widgets keep following the global settings. WidgetOverride gained showShabbatTimes, showSt...",
-     "All decisions are pure and tested (WidgetWizard: options per type, needs, size advice, best type, override); the screens are WidgetWizard.kt in :app. Not verifiable here: the wizard on a phone and ..."
+     "Add-widget wizard: guided setup of look, content, permissions and apps, and the right size",
+     "Size and widget-type advice based on what you chose",
+     "The choices are saved only for the widget you added"
     ]
    },
    "source": {
