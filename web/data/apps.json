@@ -1467,12 +1467,15 @@
    "shots": [],
    "version": "0.22.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "באנרים עם כמה פריטים (אירועי יומן, חניות) מתחלפים לבד כל חצי דקה עם דהייה חלקה",
+     "מספור קטן \"2/3\" מראה כמה מתוך כמה",
+     "הוסר הסליידר \"החלפת אירוע כל\": ההחלפה קבועה, כל 30 שניות"
+    ],
     "en": [
-     "NEW: banners with more than one item (today's calendar events, parked vehicles) now take turns by themselves every 30 seconds: the text fades out, the next item fades in, and after the last one it ...",
-     "HOW: the widget's tick wakes at :00 and :30 only while such a banner has several items (TickState.rotating, TickMath.nextTickMs); with the screen off, calm animations or \"remove animations\" there i...",
-     "CHANGE: the \"change event every N seconds\" slider is gone (a half-minute wake-up cannot honour 8 s); agendaRotateSeconds stays in the settings file only so old backups load. The \"+N\" suffix became ...",
-     "Not verifiable here: how smooth the fade looks on a phone and how the launcher paces repeated widget updates."
+     "Banners with several items (calendar events, parked vehicles) take turns every half minute with a smooth fade",
+     "A small \"2/3\" counter shows which item of how many",
+     "The \"change event every\" slider is gone: the turn is fixed at 30 seconds"
     ]
    },
    "source": {
