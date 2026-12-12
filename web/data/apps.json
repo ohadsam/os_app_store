@@ -1465,9 +1465,13 @@
    "shots": [],
    "version": "0.18.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "\"מה חדש\" באפליקציה מציג עכשיו את הגרסה הנוכחית, וחלון חד-פעמי מופיע אחרי עדכון",
+     "ווידג'טים קטנים חדשים, הצעה להגדלה כשהווידג'ט קטן מדי, ועיצובי שעון אנלוגי ודיגיטלי נוספים (0.18.0)"
+    ],
     "en": [
-     "FIX: the in-app \"What's new\" was stale (an old text). It now shows the current version's list (Settings -> What's new) and a one-time dialog appears on the Home screen after an update (a first inst..."
+     "The in-app \"What's new\" now shows the current version, and a one-time dialog appears after an update",
+     "New small widgets, a bigger-size suggestion when a widget is too small, and more analog and digital clock designs (0.18.0)"
     ]
    },
    "source": {
