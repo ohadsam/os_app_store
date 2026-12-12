@@ -1145,14 +1145,14 @@
      }
     }
    ],
-   "version": "0.49.0",
+   "version": "0.50.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "אפשר לכתוב בהגדרות את השם שלך כשולח: הוא מצורף לקבצי שיתוף ומופיע אצל המקבל כ״נשלח על ידי …״."
+     "לוח השנה: בחירת חודש ושנה עובדת עכשיו גם לפי השנה והחודשים העבריים, ואפשר להחליף בלחיצה בין עברי ללועזי."
     ],
     "en": [
-     "You can set your name as the sender in settings: it is added to share files and the receiver sees \"Sent by …\"."
+     "Calendar: the month and year picker now also works by Hebrew year and months, with a one-tap switch between Hebrew and Gregorian."
     ]
    },
    "source": {
