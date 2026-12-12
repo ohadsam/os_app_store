@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1443,7 +1443,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1463,17 +1463,11 @@
     }
    },
    "shots": [],
-   "version": "0.18.0",
+   "version": "0.18.1",
    "whatsNew": {
-    "he": [
-     "שישה ווידג'טים קטנים חדשים: שעון קטן, מזג אוויר קטן, תאריך עברי, מעורר ואירוע, שקיעה וזמני שבת, ושעון+מזג אוויר 4x2",
-     "הצעה אוטומטית להגדיל את הווידג'ט או לעבור לסוג גדול יותר כשהוא קטן מדי למה שביקשת",
-     "7 עיצובי לוח אנלוגי, 4 סגנונות מחוגים ו-5 עיצובי שעון דיגיטלי"
-    ],
+    "he": [],
     "en": [
-     "Six new small widgets: small clock, small weather, Hebrew date, alarm and event, sun and Shabbat times, and a 4x2 clock + weather",
-     "The app suggests a taller size or a bigger widget type when a widget is too small for what you asked it to show",
-     "7 analog dials, 4 hand styles and 5 digital clock designs"
+     "FIX: the in-app \"What's new\" was stale (an old text). It now shows the current version's list (Settings -> What's new) and a one-time dialog appears on the Home screen after an update (a first inst..."
     ]
    },
    "source": {
