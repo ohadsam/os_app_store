@@ -1463,17 +1463,11 @@
     }
    },
    "shots": [],
-   "version": "0.19.0",
+   "version": "0.19.1",
    "whatsNew": {
-    "he": [
-     "שישה רקעים מצוירים ללוח השעון האנלוגי: עץ, שיש, אמייל, פחמן, מתכת וגילושה",
-     "תצוגה מקדימה נכונה לכל ווידג'ט קטן חדש בבורר",
-     "המלצה גם להקטין ווידג'ט עם הרבה מקום פנוי, לא רק להגדיל"
-    ],
+    "he": [],
     "en": [
-     "Six painted analog dial backgrounds: wood, marble, enamel, carbon, sunburst metal and guilloche",
-     "A correct picker preview for every new small widget",
-     "Size advice now also says when a widget can be smaller"
+     "FIX: the automatic update check did not seem to work. It relied only on a daily background job, which battery saver can delay for many hours, and the Home banner was computed once and never refresh..."
     ]
    },
    "source": {
