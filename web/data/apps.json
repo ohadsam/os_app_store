@@ -1083,7 +1083,7 @@
     "sharing"
    ],
    "released": "2026-10-17",
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "color": "#c2185b",
    "icon": "art/icons/special-events.svg",
    "links": {
@@ -1145,14 +1145,14 @@
      }
     }
    ],
-   "version": "0.48.0",
+   "version": "0.49.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "הסיכום היומי בבוקר מוסיף עכשיו זמני צום, הדלקת נרות בערב שבת וחג, וזמן יציאת השבת או החג."
+     "אפשר לכתוב בהגדרות את השם שלך כשולח: הוא מצורף לקבצי שיתוף ומופיע אצל המקבל כ״נשלח על ידי …״."
     ],
     "en": [
-     "The morning daily summary now also lists fast times, candle lighting on the eve of Shabbat and holidays, and the time Shabbat or the holiday ends."
+     "You can set your name as the sender in settings: it is added to share files and the receiver sees \"Sent by …\"."
     ]
    },
    "source": {
