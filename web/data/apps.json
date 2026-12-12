@@ -1145,14 +1145,16 @@
      }
     }
    ],
-   "version": "0.50.0",
+   "version": "0.51.0",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "לוח השנה: בחירת חודש ושנה עובדת עכשיו גם לפי השנה והחודשים העבריים, ואפשר להחליף בלחיצה בין עברי ללועזי."
+     "תצוגות שמורות: ברשימת הקרובים אפשר לשמור את הסידור והסינון הנוכחיים בשם ולחזור אליהם בלחיצה.",
+     "שיתוף אירועים: אפשר לצרף גם את כרטיס האדם (טלפון, אימייל והערות רק אם בחרת אותם)."
     ],
     "en": [
-     "Calendar: the month and year picker now also works by Hebrew year and months, with a one-tap switch between Hebrew and Gregorian."
+     "Saved views: in the upcoming list you can save the current arrangement and filters under a name and return to them in one tap.",
+     "Sharing events: you can also include the person's card (phone, email and notes only if you chose them)."
     ]
    },
    "source": {
