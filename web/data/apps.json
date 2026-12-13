@@ -1467,9 +1467,13 @@
    "shots": [],
    "version": "0.24.2",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תוקן מצב שולחן \"כרטיסים\": הספרות נחתכו ונערמו זו על זו",
+     "כל מצבי שולחן ולילה מתאימים עכשיו לרוחב המסך"
+    ],
     "en": [
-     "FIX: the desk \"flip cards\" look overflowed an upright phone: the hour card was wider than the screen and its two digits wrapped on top of each other. The cards, the time of every desk / night look ..."
+     "Fixed the desk \"flip cards\" look: digits were cut off and piled up",
+     "All desk and night looks now fit the screen width"
     ]
    },
    "source": {
