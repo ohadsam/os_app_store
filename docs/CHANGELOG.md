@@ -1,7 +1,246 @@
 # Changelog
 
+## 1.5.70
+- New app in the store: **pdfOS** (view, edit, sign and convert PDFs; PWA + Android APK with in-app updates). Screenshots come from pdfOS's own journey test.
+
+## 1.5.69
+- SoundLikeIt 0.75.0: radio song info switch
+
+## 1.5.68
+- SoundLikeIt 0.74.0: radio song/programme fallback
+
+## 1.5.67
+- Fix: long unbroken words in an app's "what's new" list no longer cause sideways scrolling at 320 px (`.bullets` wraps anywhere); CI had failed on the Tehilim page.
+
+## 1.5.66
+- SoundLikeIt 0.73.0: radio now playing
+
+## 1.5.65
+- SoundLikeIt 0.72.0: playlist import, scrolling search, add to queue
+
+## 1.5.64
+- Catalog: SoundLikeIt 0.70.0 (search by popularity).
+
+## 1.5.63
+- Catalog: SoundLikeIt 0.69.0 (paste link, year filter).
+
+## 1.5.62
+- Catalog: SoundLikeIt 0.68.0 (search order, always-on more results).
+
+## 1.5.61
+- Catalog: SoundLikeIt 0.67.0 (pick the next song automatically).
+
+## 1.5.60
+- Catalog: SoundLikeIt 0.66.0 (more search results, videos, year added).
+
+## 1.5.59
+- Catalog: SoundLikeIt 0.64.0 (close buttons, clear history, suggestion thumbnails).
+
+## 1.5.58
+- Catalog: SoundLikeIt 0.63.0 (smart song repository, save whole playlist, delete playlist with songs).
+
+## 1.5.57
+- Catalog: SoundLikeIt 0.62.0 (widget fixes, fold-away buttons).
+
+## 1.5.56
+- Catalog: SoundLikeIt 0.61.0 (auto update offer, review suggested songs, shuffle everywhere).
+
+## 1.5.55
+- Catalog: SoundLikeIt 0.59.0 (queue drag, continue playlist).
+
+## 1.5.54
+- Catalog: SoundLikeIt 0.58.0 (driving v2, accessibility, undo, easy mode, sing along).
+
+## 1.5.53
+- Catalog: SoundLikeIt 0.55.0 (suggestions menu, wizard options, send to nearby phone).
+
+## 1.5.52
+- Catalog: SoundLikeIt 0.52.0 (similar-things suggestions).
+
+## 1.5.51
+- New "New phone kit" page (`#/phone`, from Settings): old-phone / new-phone steps, a per-app installed tick list, and an honest note that apps cannot share settings.
+
+## 1.5.50
+- New "What's new in all apps" page (`#/news`, link next to "Recently updated"): every app's latest notes, newest first, with a one-tap WhatsApp message to the family.
+
+## 1.5.49
+- Catalog: SoundLikeIt 0.51.0 (replace gone songs).
+
+## 1.5.48
+- Catalog: SoundLikeIt 0.50.0 (weekly auto-backup).
+
+## 1.5.47
+- Catalog: SoundLikeIt 0.49.0 (forgotten songs cleanup).
+
+## 1.5.46
+- Catalog: SoundLikeIt 0.48.0 (big widget).
+
+## 1.5.45
+- Catalog: SoundLikeIt 0.47.0 (more like this, say a song).
+
+## 1.5.44
+- Catalog: SoundLikeIt 0.46.0 (context queue).
+
+## 1.5.43
+- Catalog: SoundLikeIt 0.45.0 (your year).
+
+## 1.5.42
+- Catalog: SoundLikeIt 0.44.0 (share card).
+
+## 1.5.41
+- Catalog: SoundLikeIt 0.43.0 (live lyrics, opt-in).
+
+## 1.5.40
+- Catalog: SoundLikeIt 0.42.0 (song alarm and Shabbat song).
+
+## 1.5.39
+- Catalog: SoundLikeIt 0.41.1 (Hebrew texts fix, search X and voice, History screen, foldable search, dancers react to the song).
+
+## 1.5.38
+- Catalog: SoundLikeIt 0.40.0 (designed wordmark; round-5 art complete).
+
+## 1.5.37
+- Catalog: SoundLikeIt 0.39.2 (16 playlist covers redrawn).
+
+## 1.5.36
+- Catalog: SoundLikeIt 0.39.1 (five holiday symbols redrawn).
+
+## 1.5.35
+- Catalog: SoundLikeIt 0.39.0 (Cloudy redrawn).
+
+## 1.5.34
+- Catalog: SoundLikeIt 0.38.1 (Mochi sway and hype redrawn).
+
+## 1.5.33
+- Catalog: SonRise 1.51.0 (move to a new phone).
+
+## 1.5.32
+- Catalog: "Move to a new phone" shipped in SoundLikeIt 0.38.0, StepUp 0.36.0, ClockWise 0.6.0, Find my car 1.58.0, Special events 0.37.0 and Smart alarm clock 1.16.0.
+- Fixed my own earlier catalog mistake: the SoundLikeIt rename and version lines had been written into the StepUp entry. StepUp is back to its own notes, and SoundLikeIt carries its real version.
+
+## 1.5.31
+- Catalog: SoundLikeIt 0.37.0 (wordmark on Home, holiday covers) and a refreshed Home screenshot.
+
+## 1.5.30
+- Catalog: OS Music is now called SoundLikeIt (0.36.0); the store id, APK link and updates are unchanged; the old name stays searchable in the description.
+
+## 1.5.29
+- Catalog: OS Music 0.35.0 (illustrated holiday symbols and playlist covers, animated logo opening) and a holiday-banner screenshot.
+
+## 1.5.28
+- Catalog: OS Music 0.34.0 (new dancers Mochi and Cloudy) and a six-dancers screenshot.
+
+## 1.5.27
+- Catalog: OS Music 0.33.0 (live player glow, card slide, list animations, background colours, lyrics, listen later, screen-off look).
+- Screenshots: OS Music shots refreshed from the app's own Paparazzi run (0.33.0), plus a Kids mode shot.
+
+## 1.5.26
+- Catalog: OS Music 0.32.0 (0.30-0.32: smooth playback, mixes, kids mode, voice and shortcuts, library health check).
+
+## 1.5.25
+- Catalog: OS Music 0.29.0 (holiday banner, shared player card, equalizer source choice).
+
+## 1.5.24
+- Catalog: OS Music 0.28.0 (up to three dancers, switch to hide the blurred song picture).
+
+## 1.5.23
+- Catalog: OS Music 0.27.0 (share-in, listening, queue, song of the day, duplicates, real navigation).
+
+## 1.5.22
+- Catalog: OS Music 0.24.0 (directional screen transitions).
+
+## 1.5.21
+- Catalog: ClockWise 0.5.1 (OS Music is optional).
+
+## 1.5.20
+- Catalog: OS Music 0.23.2 (review fixes).
+
+## 1.5.19
+- Catalog: OS Music 0.23.1 (screen-reader names for selection boxes).
+
+## 1.5.18
+- Catalog: OS Music highlights no longer promise MP3 conversion.
+
+## 1.5.17
+- Catalog: OS Music 0.23.0 (song-coloured player, player grows out of the mini player, sound bars).
+
+## 1.5.16
+- Catalog: OS Music 0.22.1 (livelier look: home tiles, gradient chips).
+
+## 1.5.15
+- Catalog: OS Music 0.22.0 (video view, Quick Settings tile).
+
+## 1.5.14
+- Catalog: OS Music 0.21.0 (driving mode, tag lessons, storage limit).
+
+## 1.5.13
+- Catalog: OS Music 0.20.0 (backup and restore).
+
+## 1.5.12
+- Catalog: OS Music 0.19.0 (scheduled plays). OS Music now declares exact-alarm and boot permissions.
+
+## 1.5.11
+- Catalog: OS Music 0.18.2 (smooth screen entrance).
+
+## 1.5.10
+- Catalog: OS Music 0.18.1 (softer rows and buttons).
+
+## 1.5.9
+- Catalog: OS Music 0.18.0 (new look step 3).
+
+## 1.5.8
+- Catalog: OS Music 0.17.2 (new look, step 1-2).
+
+## 1.5.7
+- Catalog: OS Music 0.16.0 (library widget).
+
+## 1.5.6
+- Catalog: OS Music 0.15.2 (small-screen layout fixes, guide chapters).
+
+## 1.5.5
+- Catalog: OS Music 0.15.1 (layout fixes for small screens and large fonts).
+
+## 1.5.4
+- Catalog: OS Music 0.15.0 (bedtime fade, quick mute, calls pause and resume).
+
+## 1.5.3
+- Catalog: OS Music 0.14.0 (smart search, playlist wizard, drag reorder).
+
+## 1.5.2
+- Catalog: OS Music 0.13.0 (sleep timer with fade-out).
+
+## 1.5.1
+- Catalog: ClockWise 0.5.0 (music banner for OS Music: current + next song, play/pause/skip, radio, hide switch), new permission entry "Notification access".
+
 ## 1.5.0
-- New app in the store: **pdfOS** (view, edit, sign and convert PDFs; PWA + Android APK with in-app updates). 12 apps now. Screenshots come from pdfOS's own journey test.
+- Catalog: OS Music 0.12.1 (save songs on the phone, share the file, storage screen, cleanup suggestion and archive), new storage screenshot.
+
+## 1.4.9
+- Catalog: OS Music 0.11.1 (the widget dancer dances while music plays).
+
+## 1.4.8
+- Catalog: OS Music 0.11.0 (notification with volume, Close and next song).
+
+## 1.4.7
+- Catalog: OS Music 0.10.1 (playlists, select several, global search, search history, other versions), new playlists and search screenshots from its own tests.
+
+## 1.4.6
+- Catalog: OS Music 0.9.0 (YouTube search with pictures, dates, sorting and narrowing; a menu on every song; per-song speed and volume; catches up 0.8.1 and 0.8.2), refreshed search screenshot from its own tests.
+
+## 1.4.5
+- Catalog: OS Music 0.8.0 (home-screen widgets: radio and mini player).
+
+## 1.4.4
+- Catalog: OS Music 0.7.0 (a dancer and an equalizer on the player), new player and empty-library screenshots from its own tests.
+
+## 1.4.3
+- Catalog: OS Music 0.6.1 (songs from the phone), refreshed library screenshots.
+
+## 1.4.2
+- Catalog: OS Music 0.5.0 (library, folders, automatic tags), new screenshots from its own tests.
+
+## 1.4.1
+- Catalog: OS Music 0.3.1 (radio, YouTube songs, full player), new screenshots from its own tests, permissions list updated.
 
 ## 1.4.0
 - The real logo: the horizontal lockup with the name "OS APPs & Downs" in the header (light/dark pair), the stacked lockup on the About page, and a link-preview share card (`og:image`, WhatsApp etc.). Third ChatGPT round (the ampersand fix).
