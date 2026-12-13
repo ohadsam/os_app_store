@@ -1465,15 +1465,12 @@
     }
    },
    "shots": [],
-   "version": "0.23.0",
+   "version": "0.24.0",
    "whatsNew": {
-    "he": [
-     "בהגדרות בוחרים אילו כפתורים יופיעו בווידג'ט: לילה ☾, שולחן ☼, שניהם או בלי",
-     "כל כפתור פותח את המצב שלו עם מראה משלו: המסך נשאר דולק, שורת המצב מוסתרת והבהירות מתאימה"
-    ],
+    "he": [],
     "en": [
-     "Settings now choose which widget buttons appear: night ☾, desk ☼, both or none",
-     "Each button opens its own mode with its own look: screen stays on, status bar hidden, brightness matched"
+     "FIX: tapping the \"new version\" banner on Home only opened Settings at the top, so nothing visibly happened. It now opens Settings at the Updates section, which checks, downloads, verifies and, when...",
+     "NEW: calendar reminders show their urgency. A timed event turns yellow in the last 15 minutes before it starts, red for 15 minutes from its start, and is hidden 2 hours after its start (Agenda.urge..."
     ]
    },
    "source": {
