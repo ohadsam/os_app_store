@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.66
+- SoundLikeIt 0.73.0: radio now playing
+
 ## 1.5.65
 - SoundLikeIt 0.72.0: playlist import, scrolling search, add to queue
 
