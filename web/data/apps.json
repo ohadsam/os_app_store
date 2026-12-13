@@ -1465,15 +1465,12 @@
     }
    },
    "shots": [],
-   "version": "0.22.1",
+   "version": "0.23.0",
    "whatsNew": {
-    "he": [
-     "חזרה ההגדרה \"החלפת פריט בבאנר כל\": 10, 15, 20, 30 או 60 שניות (ברירת מחדל 30)",
-     "לזמנים הקצרים (10 ו‑15 שניות) יש הערה אדומה: הם מעירים את הטלפון הרבה ומרוקנים סוללה"
-    ],
+    "he": [],
     "en": [
-     "The \"switch banner item every\" setting is back: 10, 15, 20, 30 or 60 seconds (default 30)",
-     "The short times (10 and 15 seconds) carry a red note: they wake the phone a lot and drain the battery"
+     "NEW: Settings -> Desk / night clock chooses which small buttons the widget shows: none, night (moon), desk (sun) or both. Each opens its own mode: night mode shows the chosen night look (dim, lowes...",
+     "CHANGE: the look is now stored per mode (bedsideLook = night, new deskLook = desk); an older desk look stored in bedsideLook moves to deskLook. showBedsideButton became bedsideButtons (default nigh..."
     ]
    },
    "source": {
