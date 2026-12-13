@@ -1467,9 +1467,11 @@
    "shots": [],
    "version": "0.24.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תוקנה קריסה בלחיצה על הגדרות או חיפוש (\"sec_bedside is missing\")"
+    ],
     "en": [
-     "FIX (crash): opening Settings or Search showed \"Key sec_bedside is missing in the map\" and closed. The desk / night section had search labels but was missing from the section list (SearchIndex.SECT..."
+     "Fixed a crash when opening Settings or Search (\"sec_bedside is missing\")"
     ]
    },
    "source": {
