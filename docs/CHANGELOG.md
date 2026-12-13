@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.71
+- pdfOS 0.2.0: Hebrew-aware text boxes, styling, markdown writer, HTML/PowerPoint conversions, printing, global search. App-development skill: global search + maintained user guide are now mandatory defaults.
+
 ## 1.5.70
 - New app in the store: **pdfOS** (view, edit, sign and convert PDFs; PWA + Android APK with in-app updates). Screenshots come from pdfOS's own journey test.
 

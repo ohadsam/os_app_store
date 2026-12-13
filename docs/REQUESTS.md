@@ -22,3 +22,4 @@ Owner's brief, 2026-11-24 (Hebrew, voice dictated). Status: done / partial / ope
 19. What's new in all apps feed + send update to family. **done (1.5.50)**: page `#/news`.
 20. One-tap migration across all apps + shared family preferences. **partial (1.5.51)**: not technically possible between separate apps (no shared storage); delivered an honest step-by-step new-phone kit page instead.
 21. (2026-12-13) A record + designed entry in the store for the new app pdfOS (ohadsam/os_pdf). **done (1.5.70)**: catalog entry `pdfos`, placeholder icon until the ChatGPT design round, 4 screenshots from the app's own journey test, source for the daily sync. Every new app must be registered here (app-development skill §2b).
+22. (2026-12-14) Global search and a maintained user guide are mandatory in every app (skill). **done (1.5.71)**: SKILL.md §2b items 6-8, capability table; pdfos entry updated to 0.2.0.

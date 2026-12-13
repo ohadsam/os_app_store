@@ -2103,16 +2103,16 @@
    },
    "highlights": {
     "he": [
-     "צפייה מהירה ומוגנת מקבצים זדוניים",
-     "הוספת טקסט וחתימה ושמירה כקובץ חדש",
-     "המרה בין PDF, Word, Excel, CSV ותמונות",
-     "תבניות ומילוי אוטומטי, עדכון מתוך האפליקציה"
+     "יישור נכון לעברית, עיצוב טקסט, שינוי גודל ושכפול",
+     "מסמך חדש וכתיבה ב-Markdown ושמירה כ-PDF",
+     "המרות HTML, PowerPoint ו-Markdown לשני הכיוונים",
+     "הדפסה עם פריסות ואיכות, וחיפוש כללי"
     ],
     "en": [
-     "Fast viewing, hardened against malicious files",
-     "Add text and a signature, save as a new file",
-     "Convert between PDF, Word, Excel, CSV and images",
-     "Templates, auto-fill and in-app updates"
+     "Correct Hebrew alignment, text styling, resize and duplicate",
+     "New document and Markdown writer, save as PDF",
+     "HTML, PowerPoint and Markdown conversions both ways",
+     "Printing with layouts and quality, plus global search"
     ]
    },
    "platforms": [
@@ -2132,7 +2132,7 @@
     "free"
    ],
    "released": "2026-12-13",
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "color": "#d64545",
    "icon": "art/icons/pdfos.svg",
    "links": {
@@ -2183,14 +2183,20 @@
      }
     }
    ],
-   "version": "0.1.0",
+   "version": "0.2.0",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "גרסה ראשונה: צפייה, עריכה, חתימה, המרות, תבניות ושיתוף."
+     "תיבות טקסט בעברית מיושרות ימינה, עיצוב, שינוי גודל ושכפול, שמירה כתבנית.",
+     "מילוי אוטומטי חכם והצעות גם בלי תבניות.",
+     "מסמך חדש, כתיבה ב-Markdown, המרות HTML / PowerPoint / md.",
+     "הדפסה בפריסות ואיכויות שונות וחיפוש כללי."
     ],
     "en": [
-     "First version: viewing, editing, signing, conversions, templates and sharing."
+     "Hebrew text boxes align right; styling, resize, duplicate, save as template.",
+     "Smarter auto-fill with suggestions even without templates.",
+     "New document, Markdown writer, HTML / PowerPoint / md conversions.",
+     "Printing with layouts and quality, and global search."
     ]
    },
    "source": {
