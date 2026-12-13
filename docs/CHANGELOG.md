@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.69
+- SoundLikeIt 0.75.0: radio song info switch
+
 ## 1.5.68
 - SoundLikeIt 0.74.0: radio song/programme fallback
 

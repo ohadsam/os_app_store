@@ -1969,10 +1969,12 @@
           }
         }
       ],
-      "version": "0.74.0",
+      "version": "0.75.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "הגדרות: מתג להצגת השיר שמתנגן ברדיו (כבוי = בלי שאילתות לאתר התחנה ובלי הצגת שיר/אמן)",
+          "",
           "רדיו: ברשת ג׳ מוצגים השיר והאמן מהאתר של כאן, ובגלגלצ התוכנית ששודרת עכשיו",
           "",
           "רדיו: שם השיר והאמן שמושמע כרגע (כשהתחנה שולחת)",
@@ -1981,11 +1983,10 @@
           "חיפוש לפי פופולריות: הכי פופולרי קודם, מינימום צפיות ו-🔥 על להיטים",
           "הדבקת קישור מיוטיוב וסינון לפי שנת הוספה",
           "הדבקת קישור מיוטיוב להשמעה, לתור או לתפריט, וסינון תוצאות לפי שנת הוספה",
-          "בחירה אם לחפש קודם בשירים או בסרטונים",
-          "בחיפוש בוחרים אם לחפש קודם בשירים או בסרטונים, וכפתור עוד תוצאות נשאר תמיד וממשיך להביא",
-          "מתג בחירת השיר הבא האוטומטי"
+          "בחירה אם לחפש קודם בשירים או בסרטונים"
         ],
         "en": [
+          "Settings: a switch for the radio song info (off = no site queries and no song/artist shown)",
           "Radio: Kan Gimel shows the song and artist from Kan's site, Galgalatz shows the programme on air",
           "Radio: shows the artist and song playing now (when the station sends it)",
           "Import a playlist from Spotify, a file or text (each song is looked up on YouTube)",
@@ -1994,8 +1995,7 @@
           "Paste a YouTube link and filter by year added",
           "Paste a YouTube link to play, queue or open its menu, and filter results by year added",
           "Choose songs or videos first",
-          "Search: choose songs or videos first, and the more-results button always stays and keeps bringing results",
-          "Pick-the-next-song switch"
+          "Search: choose songs or videos first, and the more-results button always stays and keeps bringing results"
         ]
       },
       "source": {
