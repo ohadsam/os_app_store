@@ -1465,15 +1465,11 @@
     }
    },
    "shots": [],
-   "version": "0.24.2",
+   "version": "0.24.3",
    "whatsNew": {
-    "he": [
-     "תוקן מצב שולחן \"כרטיסים\": הספרות נחתכו ונערמו זו על זו",
-     "כל מצבי שולחן ולילה מתאימים עכשיו לרוחב המסך"
-    ],
+    "he": [],
     "en": [
-     "Fixed the desk \"flip cards\" look: digits were cut off and piled up",
-     "All desk and night looks now fit the screen width"
+     "CHANGE: an event that is happening now stays red for 30 minutes from its start (was 15) and shows \"Now\" / \"עכשיו\" before its title. The setting is now agendaNowRedMin (default 30; 0 turns the red o..."
     ]
    },
    "source": {
