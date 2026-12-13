@@ -1467,10 +1467,13 @@
    "shots": [],
    "version": "0.23.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "בהגדרות בוחרים אילו כפתורים יופיעו בווידג'ט: לילה ☾, שולחן ☼, שניהם או בלי",
+     "כל כפתור פותח את המצב שלו עם מראה משלו: המסך נשאר דולק, שורת המצב מוסתרת והבהירות מתאימה"
+    ],
     "en": [
-     "NEW: Settings -> Desk / night clock chooses which small buttons the widget shows: none, night (moon), desk (sun) or both. Each opens its own mode: night mode shows the chosen night look (dim, lowes...",
-     "CHANGE: the look is now stored per mode (bedsideLook = night, new deskLook = desk); an older desk look stored in bedsideLook moves to deskLook. showBedsideButton became bedsideButtons (default nigh..."
+     "Settings now choose which widget buttons appear: night ☾, desk ☼, both or none",
+     "Each button opens its own mode with its own look: screen stays on, status bar hidden, brightness matched"
     ]
    },
    "source": {
