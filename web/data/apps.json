@@ -1467,9 +1467,11 @@
    "shots": [],
    "version": "0.24.3",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "אירוע שמתרחש עכשיו מוצג באדום עם המילה \"עכשיו\" למשך 30 דקות (אפשר לשנות בהגדרות היומן)"
+    ],
     "en": [
-     "CHANGE: an event that is happening now stays red for 30 minutes from its start (was 15) and shows \"Now\" / \"עכשיו\" before its title. The setting is now agendaNowRedMin (default 30; 0 turns the red o..."
+     "An event happening now shows in red with the word \"Now\" for 30 minutes (changeable in Calendar settings)"
     ]
    },
    "source": {
