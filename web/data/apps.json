@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1445,7 +1445,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1465,17 +1465,12 @@
     }
    },
    "shots": [],
-   "version": "0.22.0",
+   "version": "0.22.1",
    "whatsNew": {
-    "he": [
-     "באנרים עם כמה פריטים (אירועי יומן, חניות) מתחלפים לבד כל חצי דקה עם דהייה חלקה",
-     "מספור קטן \"2/3\" מראה כמה מתוך כמה",
-     "הוסר הסליידר \"החלפת אירוע כל\": ההחלפה קבועה, כל 30 שניות"
-    ],
+    "he": [],
     "en": [
-     "Banners with several items (calendar events, parked vehicles) take turns every half minute with a smooth fade",
-     "A small \"2/3\" counter shows which item of how many",
-     "The \"change event every\" slider is gone: the turn is fixed at 30 seconds"
+     "CHANGE: the \"switch banner item every\" choice is back in Settings -> Calendar, now for every banner with several items (events, parked vehicles). Only periods the widget can really keep are offered...",
+     "The widget tick now wakes at the chosen period only while a banner has several items (TickMath.nextTickMs, isRotationTick); an old stored value (such as 8) becomes 30."
     ]
    },
    "source": {
