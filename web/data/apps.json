@@ -1465,13 +1465,11 @@
     }
    },
    "shots": [],
-   "version": "0.24.1",
+   "version": "0.24.2",
    "whatsNew": {
-    "he": [
-     "תוקנה קריסה בלחיצה על הגדרות או חיפוש (\"sec_bedside is missing\")"
-    ],
+    "he": [],
     "en": [
-     "Fixed a crash when opening Settings or Search (\"sec_bedside is missing\")"
+     "FIX: the desk \"flip cards\" look overflowed an upright phone: the hour card was wider than the screen and its two digits wrapped on top of each other. The cards, the time of every desk / night look ..."
     ]
    },
    "source": {
