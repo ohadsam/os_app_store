@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.67
+- Fix: long unbroken words in an app's "what's new" list no longer cause sideways scrolling at 320 px (`.bullets` wraps anywhere); CI had failed on the Tehilim page.
+
 ## 1.5.66
 - SoundLikeIt 0.73.0: radio now playing
 
