@@ -1145,16 +1145,16 @@
      }
     }
    ],
-   "version": "0.54.0",
+   "version": "0.54.1",
    "status": "stable",
    "whatsNew": {
     "he": [
-     "144 מדבקות מאוירות מקוריות: בחרו מדבקה כאייקון לאירוע במקום אימוג׳י.",
-     "אפשר לצרף מדבקה לברכה ולשלוח אותה כתמונה שקופה בווטסאפ."
+     "תוקנה בדיקת העדכונים: היא נכשלה בהודעה ״אין גישה לשרת״ למרות שהרשת תקינה.",
+     "החיפוש הכללי מוצא עכשיו את כל ההגדרות וחלקי מסך ההגדרות."
     ],
     "en": [
-     "144 original illustrated stickers: pick one as an event's icon instead of an emoji.",
-     "Add a sticker to a greeting and send it as a transparent picture on WhatsApp."
+     "Fixed the update check, which wrongly reported no connection to the server.",
+     "The general search now finds every setting and settings section."
     ]
    },
    "source": {
