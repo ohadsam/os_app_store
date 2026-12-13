@@ -1467,10 +1467,13 @@
    "shots": [],
    "version": "0.22.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "חזרה ההגדרה \"החלפת פריט בבאנר כל\": 10, 15, 20, 30 או 60 שניות (ברירת מחדל 30)",
+     "לזמנים הקצרים (10 ו‑15 שניות) יש הערה אדומה: הם מעירים את הטלפון הרבה ומרוקנים סוללה"
+    ],
     "en": [
-     "CHANGE: the \"switch banner item every\" choice is back in Settings -> Calendar, now for every banner with several items (events, parked vehicles). Only periods the widget can really keep are offered...",
-     "The widget tick now wakes at the chosen period only while a banner has several items (TickMath.nextTickMs, isRotationTick); an old stored value (such as 8) becomes 30."
+     "The \"switch banner item every\" setting is back: 10, 15, 20, 30 or 60 seconds (default 30)",
+     "The short times (10 and 15 seconds) carry a red note: they wake the phone a lot and drain the battery"
     ]
    },
    "source": {
