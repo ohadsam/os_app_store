@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.0
+- New app in the store: **pdfOS** (view, edit, sign and convert PDFs; PWA + Android APK with in-app updates). 12 apps now. Screenshots come from pdfOS's own journey test.
+
 ## 1.4.0
 - The real logo: the horizontal lockup with the name "OS APPs & Downs" in the header (light/dark pair), the stacked lockup on the About page, and a link-preview share card (`og:image`, WhatsApp etc.). Third ChatGPT round (the ampersand fix).
 

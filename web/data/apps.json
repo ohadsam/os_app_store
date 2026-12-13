@@ -141,6 +141,26 @@
   "timer": {
    "he": "טיימר",
    "en": "Timer"
+  },
+  "pdf": {
+   "he": "PDF",
+   "en": "PDF"
+  },
+  "signature": {
+   "he": "חתימה",
+   "en": "Signature"
+  },
+  "convert": {
+   "he": "המרה",
+   "en": "Convert"
+  },
+  "templates": {
+   "he": "תבניות",
+   "en": "Templates"
+  },
+  "security": {
+   "he": "אבטחה",
+   "en": "Security"
   }
  },
  "categories": {
@@ -1737,6 +1757,146 @@
     "en": [
      "After installing you can add a widget: long-press the home screen → Widgets → Tehilim Daily (or in the app: More → Add widget).",
      "Allow notifications and \"Alarms & reminders\" so reminders arrive on time."
+    ]
+   }
+  },
+  {
+   "id": "pdfos",
+   "name": {
+    "he": "pdfOS",
+    "en": "pdfOS"
+   },
+   "tagline": {
+    "he": "צפייה, חתימה והמרה של PDF - פשוט, מהיר ובטוח",
+    "en": "View, sign and convert PDFs - simple, fast and safe"
+   },
+   "description": {
+    "he": "קורא ועורך PDF פשוט ובטוח: פותחים קובץ, מוסיפים טקסט, תמונה וחתימה ושומרים כקובץ חדש. ממירים Word, Excel, CSV ותמונות ל-PDF ובחזרה, ושולחים בוואטסאפ, במייל או ב-SMS. תבניות שמורות (חתימה, תאריך, מייל, טלפון) ומילוי אוטומטי של השדות. הכול נשאר במכשיר, בלי חשבון ובלי שרת.",
+    "en": "A simple, safe PDF reader and editor: open a file, add text, a picture and a signature, and save it as a new file. Convert Word, Excel, CSV and images to PDF and back, and send by WhatsApp, e-mail or SMS. Saved templates (signature, date, e-mail, phone) with automatic field filling. Everything stays on the device: no account, no server."
+   },
+   "highlights": {
+    "he": [
+     "צפייה מהירה ומוגנת מקבצים זדוניים",
+     "הוספת טקסט וחתימה ושמירה כקובץ חדש",
+     "המרה בין PDF, Word, Excel, CSV ותמונות",
+     "תבניות ומילוי אוטומטי, עדכון מתוך האפליקציה"
+    ],
+    "en": [
+     "Fast viewing, hardened against malicious files",
+     "Add text and a signature, save as a new file",
+     "Convert between PDF, Word, Excel, CSV and images",
+     "Templates, auto-fill and in-app updates"
+    ]
+   },
+   "platforms": [
+    "pwa",
+    "android"
+   ],
+   "category": "files",
+   "tags": [
+    "pdf",
+    "signature",
+    "convert",
+    "templates",
+    "sharing",
+    "security",
+    "offline",
+    "no-account",
+    "free"
+   ],
+   "released": "2026-12-13",
+   "updated": "2026-12-13",
+   "color": "#d64545",
+   "icon": "art/icons/pdfos.svg",
+   "links": {
+    "web": "https://ohadsam.github.io/os_pdf/",
+    "releases": "https://github.com/ohadsam/os_pdf/releases/latest",
+    "repo": "https://github.com/ohadsam/os_pdf",
+    "changelog": "https://github.com/ohadsam/os_pdf/blob/main/docs/CHANGELOG.md",
+    "apk": "https://github.com/ohadsam/os_pdf/releases/latest/download/pdfos.apk",
+    "sha": "https://github.com/ohadsam/os_pdf/releases/latest/download/pdfos.apk.sha256"
+   },
+   "apk": {
+    "state": "direct",
+    "pkg": "com.ohadsam.pdfos",
+    "minAndroid": 10,
+    "private": false,
+    "note": {
+     "he": "",
+     "en": ""
+    }
+   },
+   "shots": [
+    {
+     "file": "art/shots/pdfos/viewer.jpg",
+     "caption": {
+      "he": "צפייה ב-PDF",
+      "en": "Viewing a PDF"
+     }
+    },
+    {
+     "file": "art/shots/pdfos/editor.jpg",
+     "caption": {
+      "he": "הוספת טקסט וחתימה",
+      "en": "Adding text and a signature"
+     }
+    },
+    {
+     "file": "art/shots/pdfos/convert.jpg",
+     "caption": {
+      "he": "המרת קבצים",
+      "en": "Converting files"
+     }
+    },
+    {
+     "file": "art/shots/pdfos/autofill.jpg",
+     "caption": {
+      "he": "מילוי אוטומטי מתבניות",
+      "en": "Auto-fill from templates"
+     }
+    }
+   ],
+   "version": "0.1.0",
+   "status": "beta",
+   "whatsNew": {
+    "he": [
+     "גרסה ראשונה: צפייה, עריכה, חתימה, המרות, תבניות ושיתוף."
+    ],
+    "en": [
+     "First version: viewing, editing, signing, conversions, templates and sharing."
+    ]
+   },
+   "source": {
+    "repo": "os_pdf",
+    "file": "web/version.json",
+    "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
+    "changelog": "docs/CHANGELOG.md",
+    "heading": "## {v}"
+   },
+   "permissions": [
+    {
+     "id": "internet",
+     "why": {
+      "he": "בדיקת עדכון בלבד. הקבצים לא יוצאים מהמכשיר.",
+      "en": "Update check only. Your files never leave the device."
+     }
+    },
+    {
+     "id": "install_packages",
+     "why": {
+      "he": "עדכון האפליקציה מתוך האפליקציה.",
+      "en": "Updating the app from inside it."
+     }
+    }
+   ],
+   "setup": {
+    "he": [
+     "בפעם הראשונה שלוחצים \"התקנת העדכון\" אנדרואיד יבקש לאשר התקנה ממקור זה: מאשרים וחוזרים אחורה.",
+     "לפתוח PDF ישירות מוואטסאפ או מהקבצים: \"פתיחה באמצעות\" ← pdfOS."
+    ],
+    "en": [
+     "The first time you tap \"Install update\", Android asks you to allow installs from this source: allow it and go back.",
+     "Open a PDF straight from WhatsApp or Files: \"Open with\" -> pdfOS."
     ]
    }
   }
