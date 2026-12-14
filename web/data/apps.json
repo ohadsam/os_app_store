@@ -770,7 +770,7 @@
      "סידור: שחרית, מנחה, ערבית וברכת המזון בשלושה נוסחים",
      "דף יומי, משנה, 929, רמב״ם ותהילים לפי היום בחודש",
      "פרשת השבוע עם עליות ורש״י",
-     "טאב תנ״ך: כל 39 הספרים עם פירושים תחת הפסוק, תרגום הארמית וחיפוש מלא",
+     "טאב תנ״ך: כל 39 הספרים עם פירושים, תרגום הארמית, חיפוש מלא ומסלול לימוד אישי פרק אחר פרק",
    "התקנה כ-PWA ושימוש גם בלי אינטרנט (לתוכן שנטען)"
     ],
     "en": [
@@ -778,7 +778,7 @@
      "Siddur: Shacharit, Mincha, Arvit and Birkat HaMazon in three nusachim",
      "Daf Yomi, Mishna, 929, Rambam and Tehilim by day of month",
      "Weekly parasha with aliyot and Rashi",
-     "Tanakh tab: all 39 books with commentaries under each verse, Aramaic translated to Hebrew, and full-text search",
+     "Tanakh tab: all 39 books with commentaries, Aramaic translated to Hebrew, full-text search and a personal chapter-by-chapter track",
    "Install as a PWA and keep using loaded content offline"
     ]
    },
@@ -821,11 +821,11 @@
      }
     }
    ],
-   "version": "5.148",
+   "version": "5.149",
    "status": "stable",
    "whatsNew": {
-    "he": ["טאב תנ״ך חדש: הפרק היומי וכל 929 הפרקים של 39 הספרים, עם רש״י, אבן עזרא, רמב״ן, רד״ק, מצודות, מלבי״ם, שטיינזלץ ועוד.", "קריאת ספר שלם בגלילה אחת, תרגום לעברית של הקטעים הארמיים בדניאל ובעזרא, הקדמות הפרשנים וחיפוש טקסט מלא בכל התנ״ך."],
-    "en": ["New Tanakh tab: the daily chapter and all 929 chapters of the 39 books, with Rashi, Ibn Ezra, Ramban, Radak, the Metzudot, Malbim, Steinsaltz and more.", "Read a whole book in one scroll, Hebrew translation of the Aramaic parts of Daniel and Ezra, the commentators' introductions and full-text search of Tanakh."]
+    "he": ["מסלול לימוד אישי בטאב תנ״ך: פרק אחרי פרק לפי הסדר, עם סימון \"נלמד\" נפרד – ממשיכים לפרק הבא רק אחרי הסימון.", "התנ״ך היומי מסומן \"(929)\"."],
+    "en": ["A personal Tanakh track: chapter after chapter in order, with its own \"learned\" marks - you move on only after marking.", "The daily Tanakh is now labelled \"(929)\"."]
    },
    "source": {
     "repo": "kodesh-app",
