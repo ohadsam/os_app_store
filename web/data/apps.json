@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -794,7 +794,7 @@
     "free"
    ],
    "released": "2026-03-17",
-   "updated": "2026-12-11",
+   "updated": "2026-12-14",
    "color": "#a16207",
    "icon": "art/icons/kodesh.png",
    "links": {
@@ -819,7 +819,7 @@
      }
     }
    ],
-   "version": "5.147",
+   "version": "5.148",
    "status": "stable",
    "whatsNew": {
     "he": [],
