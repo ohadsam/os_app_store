@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.74
+- pdfOS 0.5.0: polish documents, pictures/screenshots to PDF, retake a scanned page, scan-quality advice, page size and print from results.
+
 ## 1.5.73
 - pdfOS 0.4.0: camera document scanner (page detection, straightening, shadow removal, PDF/PNG, widget and shortcut), AcroForm filling, read aloud, haptics, OCR, compare, seal, phone lock, voice typing, sign-and-send. New screenshots from the app's own journey test.
 

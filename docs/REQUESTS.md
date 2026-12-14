@@ -25,3 +25,4 @@ Owner's brief, 2026-11-24 (Hebrew, voice dictated). Status: done / partial / ope
 22. (2026-12-14) Global search and a maintained user guide are mandatory in every app (skill). **done (1.5.71)**: SKILL.md §2b items 6-8, capability table; pdfos entry updated to 0.2.0.
 23. (2026-12-14) Keep the pdfOS entry current with each release. **done (1.5.72)**: version 0.3.0, five new journey screenshots, highlights and What's New in both languages.
 24. (2026-12-14) pdfOS camera scanning, AcroForm, read aloud, haptics and the follow-up suggestions. **done (1.5.73)**: catalog entry updated to pdfOS 0.4.0 with new screenshots; skill lesson added.
+25. (2026-12-14) pdfOS 0.5.0 polish + pictures to PDF in the catalog. **done (1.5.74)**.

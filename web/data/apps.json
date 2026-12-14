@@ -2111,13 +2111,13 @@
    },
    "highlights": {
     "he": [
-     "סריקה מהמצלמה: זיהוי דף, יישור, הסרת צללים, כמה עמודים, PDF או PNG",
+     "סריקה מהמצלמה, שיפור מסמך קיים (חידוד, צבעים, חיתוך, גודל עמוד) ותמונות ל-PDF",
      "טפסי PDF אמיתיים (AcroForm), הקראה בקול, זיהוי טקסט מתמונה (OCR)",
      "חתימה ושליחה, השוואת גרסאות, חותמת אימות, נעילה בטביעת אצבע",
      "בטוח: הכול נשאר במכשיר, מדיניות אבטחה מחמירה"
     ],
     "en": [
-     "Camera scanning: page detection, straightening, shadow removal, many pages, PDF or PNG",
+     "Camera scanning, polish any document (sharpen, colours, crop, page size) and pictures to PDF",
      "Real PDF forms (AcroForm), read aloud, text recognition (OCR)",
      "Sign and send, compare versions, verification seal, fingerprint lock",
      "Safe: everything stays on the device, strict security policy"
@@ -2219,20 +2219,20 @@
      }
     }
    ],
-   "version": "0.4.0",
+   "version": "0.5.0",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "סריקה מהמצלמה עם זיהוי גבולות, יישור והסרת צללים; כפתור, קיצור וידג׳ט.",
-     "טפסי AcroForm, הקראה בקול, רטט, זיהוי טקסט (OCR) בעברית ובאנגלית.",
-     "חתימה ושליחה, השוואת גרסאות, חותמת אימות, נעילה, הקלדה בקול.",
-     "שמות קבצים חכמים ומדיניות אבטחה מחמירה יותר."
+     "שיפור כל מסמך: חידוד, צבעים, הסרת צללים, חיתוך והתאמה לגודל עמוד.",
+     "תמונות וצילומי מסך מהגלריה ל-PDF בכמה לחיצות.",
+     "סורק: צילום מחדש של עמוד, המלצות איכות ושיפור אוטומטי.",
+     "הדפסה ישירות מתוצאת סריקה או המרה."
     ],
     "en": [
-     "Camera scanning with page detection, straightening and shadow removal; button, shortcut and widget.",
-     "AcroForm forms, read aloud, vibration, text recognition (OCR) in Hebrew and English.",
-     "Sign and send, compare versions, verification seal, phone lock, voice typing.",
-     "Smart file names and a stricter security policy."
+     "Polish any document: sharpen, colours, shadow removal, crop and fit to a page size.",
+     "Gallery pictures and screenshots to PDF in a few taps.",
+     "Scanner: retake a page, quality advice and automatic improvement.",
+     "Print straight from a scan or conversion result."
     ]
    },
    "source": {
