@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.73
+- pdfOS 0.4.0: camera document scanner (page detection, straightening, shadow removal, PDF/PNG, widget and shortcut), AcroForm filling, read aloud, haptics, OCR, compare, seal, phone lock, voice typing, sign-and-send. New screenshots from the app's own journey test.
+
 ## 1.5.72
 - pdfOS 0.3.0: navigation panel with contents, marks and real black-out, organise/merge pages, scan to PDF, protected mode, comfort settings. New screenshots from the app's own journey test.
 

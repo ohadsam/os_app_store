@@ -771,7 +771,7 @@
      "דף יומי, משנה, 929, רמב״ם ותהילים לפי היום בחודש",
      "פרשת השבוע עם עליות ורש״י",
      "טאב תנ״ך: כל 39 הספרים עם פירושים, תרגום הארמית, חיפוש מלא ומסלול לימוד אישי פרק אחר פרק",
-   "התקנה כ-PWA ושימוש גם בלי אינטרנט (לתוכן שנטען)"
+     "התקנה כ-PWA ושימוש גם בלי אינטרנט (לתוכן שנטען)"
     ],
     "en": [
      "Hebrew calendar, daily times and holidays",
@@ -779,7 +779,7 @@
      "Daf Yomi, Mishna, 929, Rambam and Tehilim by day of month",
      "Weekly parasha with aliyot and Rashi",
      "Tanakh tab: all 39 books with commentaries, Aramaic translated to Hebrew, full-text search and a personal chapter-by-chapter track",
-   "Install as a PWA and keep using loaded content offline"
+     "Install as a PWA and keep using loaded content offline"
     ]
    },
    "platforms": [
@@ -824,8 +824,14 @@
    "version": "5.149",
    "status": "stable",
    "whatsNew": {
-    "he": ["מסלול לימוד אישי בטאב תנ״ך: פרק אחרי פרק לפי הסדר, עם סימון \"נלמד\" נפרד – ממשיכים לפרק הבא רק אחרי הסימון.", "התנ״ך היומי מסומן \"(929)\"."],
-    "en": ["A personal Tanakh track: chapter after chapter in order, with its own \"learned\" marks - you move on only after marking.", "The daily Tanakh is now labelled \"(929)\"."]
+    "he": [
+     "מסלול לימוד אישי בטאב תנ״ך: פרק אחרי פרק לפי הסדר, עם סימון \"נלמד\" נפרד – ממשיכים לפרק הבא רק אחרי הסימון.",
+     "התנ״ך היומי מסומן \"(929)\"."
+    ],
+    "en": [
+     "A personal Tanakh track: chapter after chapter in order, with its own \"learned\" marks - you move on only after marking.",
+     "The daily Tanakh is now labelled \"(929)\"."
+    ]
    },
    "source": {
     "repo": "kodesh-app",
@@ -2105,16 +2111,16 @@
    },
    "highlights": {
     "he": [
-     "תפריט ניווט ותוכן עניינים בצד הקריאה, ניתן להזזה והרחבה",
-     "סימון, השחרה אמיתית, סידור ומיזוג עמודים, סריקה ל-PDF",
-     "כתיבה ב-Markdown, המרות HTML / PowerPoint / md, הדפסה",
-     "בטוח: אזהרה על תוכן פעיל, מצב מוגן, הכול נשאר במכשיר"
+     "סריקה מהמצלמה: זיהוי דף, יישור, הסרת צללים, כמה עמודים, PDF או PNG",
+     "טפסי PDF אמיתיים (AcroForm), הקראה בקול, זיהוי טקסט מתמונה (OCR)",
+     "חתימה ושליחה, השוואת גרסאות, חותמת אימות, נעילה בטביעת אצבע",
+     "בטוח: הכול נשאר במכשיר, מדיניות אבטחה מחמירה"
     ],
     "en": [
-     "Navigation panel with contents on the reading side - movable and resizable",
-     "Mark up, real black-out, organise and merge pages, scan to PDF",
-     "Markdown writing, HTML / PowerPoint / md conversions, printing",
-     "Safe: active-content warning, protected mode, everything stays on the device"
+     "Camera scanning: page detection, straightening, shadow removal, many pages, PDF or PNG",
+     "Real PDF forms (AcroForm), read aloud, text recognition (OCR)",
+     "Sign and send, compare versions, verification seal, fingerprint lock",
+     "Safe: everything stays on the device, strict security policy"
     ]
    },
    "platforms": [
@@ -2157,6 +2163,27 @@
    },
    "shots": [
     {
+     "file": "art/shots/pdfos/scan.jpg",
+     "caption": {
+      "he": "סריקה מהמצלמה",
+      "en": "Camera scanning"
+     }
+    },
+    {
+     "file": "art/shots/pdfos/scanresult.jpg",
+     "caption": {
+      "he": "תוצאה כמו מסורק",
+      "en": "Scanner-like result"
+     }
+    },
+    {
+     "file": "art/shots/pdfos/forms.jpg",
+     "caption": {
+      "he": "מילוי טפסי PDF",
+      "en": "Filling PDF forms"
+     }
+    },
+    {
      "file": "art/shots/pdfos/viewer.jpg",
      "caption": {
       "he": "צפייה עם תפריט ניווט ותוכן עניינים",
@@ -2192,20 +2219,20 @@
      }
     }
    ],
-   "version": "0.3.0",
+   "version": "0.4.0",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "תפריט ניווט ותוכן עניינים: ימין בעברית, שמאל באנגלית; אפשר להעביר, להרחיב ולהסתיר.",
-     "סימון (מרקר, קו, עט), השחרה אמיתית, סידור ומיזוג עמודים, מספרי עמודים וסימן מים.",
-     "סריקה ל-PDF, קובץ קטן יותר, טקסט נטוי, תבניות כתיבה, קריאה בלילה.",
-     "אזהרה על תוכן פעיל, מצב מוגן, טקסט גדול וניגודיות גבוהה."
+     "סריקה מהמצלמה עם זיהוי גבולות, יישור והסרת צללים; כפתור, קיצור וידג׳ט.",
+     "טפסי AcroForm, הקראה בקול, רטט, זיהוי טקסט (OCR) בעברית ובאנגלית.",
+     "חתימה ושליחה, השוואת גרסאות, חותמת אימות, נעילה, הקלדה בקול.",
+     "שמות קבצים חכמים ומדיניות אבטחה מחמירה יותר."
     ],
     "en": [
-     "Navigation panel with contents: right in Hebrew, left in English; move, resize or hide it.",
-     "Mark up (highlight, lines, pen), real black-out, organise and merge pages, page numbers and watermark.",
-     "Scan to PDF, smaller file, italic text, writing templates, night reading.",
-     "Active-content warning, protected mode, larger text and high contrast."
+     "Camera scanning with page detection, straightening and shadow removal; button, shortcut and widget.",
+     "AcroForm forms, read aloud, vibration, text recognition (OCR) in Hebrew and English.",
+     "Sign and send, compare versions, verification seal, phone lock, voice typing.",
+     "Smart file names and a stricter security policy."
     ]
    },
    "source": {
