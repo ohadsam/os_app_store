@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.72
+- pdfOS 0.3.0: navigation panel with contents, marks and real black-out, organise/merge pages, scan to PDF, protected mode, comfort settings. New screenshots from the app's own journey test.
+
 ## 1.5.71
 - pdfOS 0.2.0: Hebrew-aware text boxes, styling, markdown writer, HTML/PowerPoint conversions, printing, global search. App-development skill: global search + maintained user guide are now mandatory defaults.
 

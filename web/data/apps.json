@@ -2103,16 +2103,16 @@
    },
    "highlights": {
     "he": [
-     "יישור נכון לעברית, עיצוב טקסט, שינוי גודל ושכפול",
-     "מסמך חדש וכתיבה ב-Markdown ושמירה כ-PDF",
-     "המרות HTML, PowerPoint ו-Markdown לשני הכיוונים",
-     "הדפסה עם פריסות ואיכות, וחיפוש כללי"
+     "תפריט ניווט ותוכן עניינים בצד הקריאה, ניתן להזזה והרחבה",
+     "סימון, השחרה אמיתית, סידור ומיזוג עמודים, סריקה ל-PDF",
+     "כתיבה ב-Markdown, המרות HTML / PowerPoint / md, הדפסה",
+     "בטוח: אזהרה על תוכן פעיל, מצב מוגן, הכול נשאר במכשיר"
     ],
     "en": [
-     "Correct Hebrew alignment, text styling, resize and duplicate",
-     "New document and Markdown writer, save as PDF",
-     "HTML, PowerPoint and Markdown conversions both ways",
-     "Printing with layouts and quality, plus global search"
+     "Navigation panel with contents on the reading side - movable and resizable",
+     "Mark up, real black-out, organise and merge pages, scan to PDF",
+     "Markdown writing, HTML / PowerPoint / md conversions, printing",
+     "Safe: active-content warning, protected mode, everything stays on the device"
     ]
    },
    "platforms": [
@@ -2157,8 +2157,8 @@
     {
      "file": "art/shots/pdfos/viewer.jpg",
      "caption": {
-      "he": "צפייה ב-PDF",
-      "en": "Viewing a PDF"
+      "he": "צפייה עם תפריט ניווט ותוכן עניינים",
+      "en": "Viewing with the navigation panel and contents"
      }
     },
     {
@@ -2169,34 +2169,41 @@
      }
     },
     {
-     "file": "art/shots/pdfos/convert.jpg",
-     "caption": {
-      "he": "המרת קבצים",
-      "en": "Converting files"
-     }
-    },
-    {
      "file": "art/shots/pdfos/autofill.jpg",
      "caption": {
       "he": "מילוי אוטומטי מתבניות",
       "en": "Auto-fill from templates"
      }
+    },
+    {
+     "file": "art/shots/pdfos/organize.jpg",
+     "caption": {
+      "he": "סידור עמודים ומיזוג",
+      "en": "Organising and merging pages"
+     }
+    },
+    {
+     "file": "art/shots/pdfos/convert.jpg",
+     "caption": {
+      "he": "המרת קבצים",
+      "en": "Converting files"
+     }
     }
    ],
-   "version": "0.2.0",
+   "version": "0.3.0",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "תיבות טקסט בעברית מיושרות ימינה, עיצוב, שינוי גודל ושכפול, שמירה כתבנית.",
-     "מילוי אוטומטי חכם והצעות גם בלי תבניות.",
-     "מסמך חדש, כתיבה ב-Markdown, המרות HTML / PowerPoint / md.",
-     "הדפסה בפריסות ואיכויות שונות וחיפוש כללי."
+     "תפריט ניווט ותוכן עניינים: ימין בעברית, שמאל באנגלית; אפשר להעביר, להרחיב ולהסתיר.",
+     "סימון (מרקר, קו, עט), השחרה אמיתית, סידור ומיזוג עמודים, מספרי עמודים וסימן מים.",
+     "סריקה ל-PDF, קובץ קטן יותר, טקסט נטוי, תבניות כתיבה, קריאה בלילה.",
+     "אזהרה על תוכן פעיל, מצב מוגן, טקסט גדול וניגודיות גבוהה."
     ],
     "en": [
-     "Hebrew text boxes align right; styling, resize, duplicate, save as template.",
-     "Smarter auto-fill with suggestions even without templates.",
-     "New document, Markdown writer, HTML / PowerPoint / md conversions.",
-     "Printing with layouts and quality, and global search."
+     "Navigation panel with contents: right in Hebrew, left in English; move, resize or hide it.",
+     "Mark up (highlight, lines, pen), real black-out, organise and merge pages, page numbers and watermark.",
+     "Scan to PDF, smaller file, italic text, writing templates, night reading.",
+     "Active-content warning, protected mode, larger text and high contrast."
     ]
    },
    "source": {
