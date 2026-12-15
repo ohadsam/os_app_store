@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.77
+- pdfOS 0.6.0 in the catalog (recent files, searchable PDF, privacy tools, ID card page, shortcuts).
+
 ## 1.5.76
 - pdfOS 0.5.3 in the catalog; release checklist run (see REQUESTS).
 

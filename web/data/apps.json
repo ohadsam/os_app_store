@@ -2110,13 +2110,13 @@
    "highlights": {
     "he": [
      "סריקה מהמצלמה, שיפור מסמך קיים (חידוד, צבעים, חיתוך, גודל עמוד) ותמונות ל-PDF",
-     "טפסי PDF אמיתיים (AcroForm), הקראה בקול, זיהוי טקסט מתמונה (OCR)",
+     "PDF שאפשר לחפש בו, טפסים, הקראה, זיהוי טקסט והסרת פרטים אישיים",
      "חתימה ושליחה, השוואת גרסאות, חותמת אימות, נעילה בטביעת אצבע",
      "בטוח: הכול נשאר במכשיר, מדיניות אבטחה מחמירה"
     ],
     "en": [
      "Camera scanning, polish any document (sharpen, colours, crop, page size) and pictures to PDF",
-     "Real PDF forms (AcroForm), read aloud, text recognition (OCR)",
+     "Searchable PDF, forms, read aloud, text recognition and removing personal details",
      "Sign and send, compare versions, verification seal, fingerprint lock",
      "Safe: everything stays on the device, strict security policy"
     ]
@@ -2217,22 +2217,20 @@
      }
     }
    ],
-   "version": "0.5.3",
+   "version": "0.6.0",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "איורים ואייקונים חדשים בכל המסכים (בהיר וכהה).",
-     "סורק מסמכים, שיפור מסמך קיים ותמונות ל-PDF.",
-     "עברית כברירת מחדל ועבודה תקינה גם במחשב.",
-     "אייקון מותאם באנדרואיד.",
-     "תמונות מדריך חדשות וכפתור שפה קצר בטלפון."
+     "קבצים אחרונים בבית שזוכרים את העמוד שבו עצרתם (אפשר לכבות או למחוק).",
+     "PDF שאפשר לחפש בו, הסרת פרטים אישיים וחיתוך שוליים.",
+     "שני צדדי תעודה על דף אחד, מראות מהירים לסריקה, ותבניות כתיבה מוכנות.",
+     "קיצורי מקלדת במחשב, וגרירת כמה תמונות ל-PDF אחד."
     ],
     "en": [
-     "New illustrations and icons across all screens (light and dark).",
-     "Document scanner, polish any document and pictures to PDF.",
-     "Hebrew by default and works well on a computer too.",
-     "Adaptive launcher icon on Android.",
-     "Fresh guide pictures and a short language button on phones."
+     "Recent files on Home that remember the page you stopped on (can be turned off or deleted).",
+     "Searchable PDF, remove personal details and trim margins.",
+     "Both sides of an ID card on one page, quick scan looks and ready writing templates.",
+     "Keyboard shortcuts on a computer, and dropping several pictures into one PDF."
     ]
    },
    "source": {
