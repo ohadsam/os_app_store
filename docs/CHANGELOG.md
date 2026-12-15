@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.75
+- pdfOS 0.5.1: new icon and brand art, adaptive Android icon, desktop layout, Hebrew default everywhere.
+
 ## 1.5.74
 - pdfOS 0.5.0: polish documents, pictures/screenshots to PDF, retake a scanned page, scan-quality advice, page size and print from results.
 

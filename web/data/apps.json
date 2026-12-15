@@ -2141,7 +2141,7 @@
    ],
    "released": "2026-12-13",
    "updated": "2026-12-14",
-   "color": "#d64545",
+   "color": "#c42f21",
    "icon": "art/icons/pdfos.svg",
    "links": {
     "web": "https://ohadsam.github.io/os_pdf/",
@@ -2219,20 +2219,20 @@
      }
     }
    ],
-   "version": "0.5.0",
+   "version": "0.5.1",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "שיפור כל מסמך: חידוד, צבעים, הסרת צללים, חיתוך והתאמה לגודל עמוד.",
-     "תמונות וצילומי מסך מהגלריה ל-PDF בכמה לחיצות.",
-     "סורק: צילום מחדש של עמוד, המלצות איכות ושיפור אוטומטי.",
-     "הדפסה ישירות מתוצאת סריקה או המרה."
+     "מראה חדש: אייקון, לוגו, איורים ואנימציות (בהיר וכהה).",
+     "אייקון מותאם באנדרואיד, כולל אייקון נושאי.",
+     "נוח יותר במחשב: מסך בית בשתי עמודות.",
+     "עברית כברירת מחדל בכל מקום."
     ],
     "en": [
-     "Polish any document: sharpen, colours, shadow removal, crop and fit to a page size.",
-     "Gallery pictures and screenshots to PDF in a few taps.",
-     "Scanner: retake a page, quality advice and automatic improvement.",
-     "Print straight from a scan or conversion result."
+     "New look: icon, logo, illustrations and animations (light and dark).",
+     "Adaptive launcher icon on Android, including the themed icon.",
+     "Better on a computer: two-column home.",
+     "Hebrew is the default everywhere."
     ]
    },
    "source": {

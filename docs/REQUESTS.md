@@ -26,3 +26,4 @@ Owner's brief, 2026-11-24 (Hebrew, voice dictated). Status: done / partial / ope
 23. (2026-12-14) Keep the pdfOS entry current with each release. **done (1.5.72)**: version 0.3.0, five new journey screenshots, highlights and What's New in both languages.
 24. (2026-12-14) pdfOS camera scanning, AcroForm, read aloud, haptics and the follow-up suggestions. **done (1.5.73)**: catalog entry updated to pdfOS 0.4.0 with new screenshots; skill lesson added.
 25. (2026-12-14) pdfOS 0.5.0 polish + pictures to PDF in the catalog. **done (1.5.74)**.
+26. (2026-12-15) pdfOS brand assets in the store entry. **done (1.5.75)**: new `art/icons/pdfos.svg`, version 0.5.1.
