@@ -27,3 +27,4 @@ Owner's brief, 2026-11-24 (Hebrew, voice dictated). Status: done / partial / ope
 24. (2026-12-14) pdfOS camera scanning, AcroForm, read aloud, haptics and the follow-up suggestions. **done (1.5.73)**: catalog entry updated to pdfOS 0.4.0 with new screenshots; skill lesson added.
 25. (2026-12-14) pdfOS 0.5.0 polish + pictures to PDF in the catalog. **done (1.5.74)**.
 26. (2026-12-15) pdfOS brand assets in the store entry. **done (1.5.75)**: new `art/icons/pdfos.svg`, version 0.5.1.
+27. (2026-12-15) Run the release checklist and update the store to pdfOS 0.5.2 (then 0.5.3, the latest). **done (1.5.76)**. Note: the other 12 apps are private/unreachable from the sandbox, so their versions could not be checked this run (owner or each app's own checklist must trigger the sync).

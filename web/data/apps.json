@@ -824,8 +824,12 @@
    "version": "5.150",
    "status": "stable",
    "whatsNew": {
-    "he": ["מראה חדש: לוגו מאויר, מסך טעינה מונפש ואייקון מאויר לכל לשונית."],
-    "en": ["A new look: an illustrated logo, an animated loading screen and an illustrated icon for every tab."]
+    "he": [
+     "מראה חדש: לוגו מאויר, מסך טעינה מונפש ואייקון מאויר לכל לשונית."
+    ],
+    "en": [
+     "A new look: an illustrated logo, an animated loading screen and an illustrated icon for every tab."
+    ]
    },
    "source": {
     "repo": "kodesh-app",
@@ -2134,7 +2138,7 @@
     "free"
    ],
    "released": "2026-12-13",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "color": "#c42f21",
    "icon": "art/icons/pdfos.svg",
    "links": {
@@ -2213,20 +2217,22 @@
      }
     }
    ],
-   "version": "0.5.1",
+   "version": "0.5.3",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "מראה חדש: אייקון, לוגו, איורים ואנימציות (בהיר וכהה).",
-     "אייקון מותאם באנדרואיד, כולל אייקון נושאי.",
-     "נוח יותר במחשב: מסך בית בשתי עמודות.",
-     "עברית כברירת מחדל בכל מקום."
+     "איורים ואייקונים חדשים בכל המסכים (בהיר וכהה).",
+     "סורק מסמכים, שיפור מסמך קיים ותמונות ל-PDF.",
+     "עברית כברירת מחדל ועבודה תקינה גם במחשב.",
+     "אייקון מותאם באנדרואיד.",
+     "תמונות מדריך חדשות וכפתור שפה קצר בטלפון."
     ],
     "en": [
-     "New look: icon, logo, illustrations and animations (light and dark).",
-     "Adaptive launcher icon on Android, including the themed icon.",
-     "Better on a computer: two-column home.",
-     "Hebrew is the default everywhere."
+     "New illustrations and icons across all screens (light and dark).",
+     "Document scanner, polish any document and pictures to PDF.",
+     "Hebrew by default and works well on a computer too.",
+     "Adaptive launcher icon on Android.",
+     "Fresh guide pictures and a short language button on phones."
     ]
    },
    "source": {

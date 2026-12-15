@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.76
+- pdfOS 0.5.3 in the catalog; release checklist run (see REQUESTS).
+
 ## 1.5.75
 - pdfOS 0.5.1: new icon and brand art, adaptive Android icon, desktop layout, Hebrew default everywhere.
 
