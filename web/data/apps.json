@@ -2217,20 +2217,22 @@
      }
     }
    ],
-   "version": "0.6.0",
+   "version": "0.6.1",
    "status": "beta",
    "whatsNew": {
     "he": [
      "קבצים אחרונים בבית שזוכרים את העמוד שבו עצרתם (אפשר לכבות או למחוק).",
      "PDF שאפשר לחפש בו, הסרת פרטים אישיים וחיתוך שוליים.",
      "שני צדדי תעודה על דף אחד, מראות מהירים לסריקה, ותבניות כתיבה מוכנות.",
-     "קיצורי מקלדת במחשב, וגרירת כמה תמונות ל-PDF אחד."
+     "קיצורי מקלדת במחשב, וגרירת כמה תמונות ל-PDF אחד.",
+     "בדיקת בטיחות עמוקה יותר, רמות דחיסה חדשות, והחלקה בין עמודים בסורק."
     ],
     "en": [
      "Recent files on Home that remember the page you stopped on (can be turned off or deleted).",
      "Searchable PDF, remove personal details and trim margins.",
      "Both sides of an ID card on one page, quick scan looks and ready writing templates.",
-     "Keyboard shortcuts on a computer, and dropping several pictures into one PDF."
+     "Keyboard shortcuts on a computer, and dropping several pictures into one PDF.",
+     "Deeper safety check, new shrink levels, and swiping between pages in the scanner."
     ]
    },
    "source": {

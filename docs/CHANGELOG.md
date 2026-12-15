@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.78
+- pdfOS 0.6.1 in the catalog (deep safety scan, shrink levels, scanner swipe).
+
 ## 1.5.77
 - pdfOS 0.6.0 in the catalog (recent files, searchable PDF, privacy tools, ID card page, shortcuts).
 
