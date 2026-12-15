@@ -796,7 +796,7 @@
     "free"
    ],
    "released": "2026-03-17",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "color": "#a16207",
    "icon": "art/icons/kodesh.png",
    "links": {
@@ -821,17 +821,11 @@
      }
     }
    ],
-   "version": "5.149",
+   "version": "5.150",
    "status": "stable",
    "whatsNew": {
-    "he": [
-     "מסלול לימוד אישי בטאב תנ״ך: פרק אחרי פרק לפי הסדר, עם סימון \"נלמד\" נפרד – ממשיכים לפרק הבא רק אחרי הסימון.",
-     "התנ״ך היומי מסומן \"(929)\"."
-    ],
-    "en": [
-     "A personal Tanakh track: chapter after chapter in order, with its own \"learned\" marks - you move on only after marking.",
-     "The daily Tanakh is now labelled \"(929)\"."
-    ]
+    "he": ["מראה חדש: לוגו מאויר, מסך טעינה מונפש ואייקון מאויר לכל לשונית."],
+    "en": ["A new look: an illustrated logo, an animated loading screen and an illustrated icon for every tab."]
    },
    "source": {
     "repo": "kodesh-app",
