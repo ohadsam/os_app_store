@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.79
+- pdfOS 0.6.2 in the catalog (multi-file share on Android, animations).
+
 ## 1.5.78
 - pdfOS 0.6.1 in the catalog (deep safety scan, shrink levels, scanner swipe).
 

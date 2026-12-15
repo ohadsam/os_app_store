@@ -2217,7 +2217,7 @@
      }
     }
    ],
-   "version": "0.6.1",
+   "version": "0.6.2",
    "status": "beta",
    "whatsNew": {
     "he": [
@@ -2225,14 +2225,16 @@
      "PDF שאפשר לחפש בו, הסרת פרטים אישיים וחיתוך שוליים.",
      "שני צדדי תעודה על דף אחד, מראות מהירים לסריקה, ותבניות כתיבה מוכנות.",
      "קיצורי מקלדת במחשב, וגרירת כמה תמונות ל-PDF אחד.",
-     "בדיקת בטיחות עמוקה יותר, רמות דחיסה חדשות, והחלקה בין עמודים בסורק."
+     "בדיקת בטיחות עמוקה יותר, רמות דחיסה חדשות, והחלקה בין עמודים בסורק.",
+     "שיתוף כמה תמונות או קבצי PDF ל-pdfOS בבת אחת, והנפשות קטנות."
     ],
     "en": [
      "Recent files on Home that remember the page you stopped on (can be turned off or deleted).",
      "Searchable PDF, remove personal details and trim margins.",
      "Both sides of an ID card on one page, quick scan looks and ready writing templates.",
      "Keyboard shortcuts on a computer, and dropping several pictures into one PDF.",
-     "Deeper safety check, new shrink levels, and swiping between pages in the scanner."
+     "Deeper safety check, new shrink levels, and swiping between pages in the scanner.",
+     "Share several pictures or PDFs to pdfOS at once, plus small animations."
     ]
    },
    "source": {
