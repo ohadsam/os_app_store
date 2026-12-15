@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.80
+- pdfOS 0.6.3 in the catalog (long file name fix, Open with / Scan with pdfOS).
+
 ## 1.5.79
 - pdfOS 0.6.2 in the catalog (multi-file share on Android, animations).
 

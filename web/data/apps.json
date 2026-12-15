@@ -2217,7 +2217,7 @@
      }
     }
    ],
-   "version": "0.6.2",
+   "version": "0.6.3",
    "status": "beta",
    "whatsNew": {
     "he": [
@@ -2226,7 +2226,8 @@
      "שני צדדי תעודה על דף אחד, מראות מהירים לסריקה, ותבניות כתיבה מוכנות.",
      "קיצורי מקלדת במחשב, וגרירת כמה תמונות ל-PDF אחד.",
      "בדיקת בטיחות עמוקה יותר, רמות דחיסה חדשות, והחלקה בין עמודים בסורק.",
-     "שיתוף כמה תמונות או קבצי PDF ל-pdfOS בבת אחת, והנפשות קטנות."
+     "שיתוף כמה תמונות או קבצי PDF ל-pdfOS בבת אחת, והנפשות קטנות.",
+     "שם קובץ ארוך נכנס למסך; האפליקציה מופיעה בפתיחה של קבצים מאפליקציות אחרות, ויש אפשרות \"סריקה עם pdfOS\" לתמונות."
     ],
     "en": [
      "Recent files on Home that remember the page you stopped on (can be turned off or deleted).",
@@ -2234,7 +2235,8 @@
      "Both sides of an ID card on one page, quick scan looks and ready writing templates.",
      "Keyboard shortcuts on a computer, and dropping several pictures into one PDF.",
      "Deeper safety check, new shrink levels, and swiping between pages in the scanner.",
-     "Share several pictures or PDFs to pdfOS at once, plus small animations."
+     "Share several pictures or PDFs to pdfOS at once, plus small animations.",
+     "Long file names fit; the app appears when opening files from other apps, and pictures get a \"Scan with pdfOS\" option."
     ]
    },
    "source": {
