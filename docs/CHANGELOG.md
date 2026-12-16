@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.82
+- pdfOS 0.7.1 in the catalog (collapsible toolbars, writer Tools menu).
+
 ## 1.5.81
 - pdfOS 0.7.0 in the catalog (rich writer, edit original text, toolbar menus, new update window, widgets). New informational catalog link report (`scripts/check-links.mjs`).
 

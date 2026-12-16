@@ -2217,7 +2217,7 @@
      }
     }
    ],
-   "version": "0.7.0",
+   "version": "0.7.1",
    "status": "beta",
    "whatsNew": {
     "he": [
@@ -2226,7 +2226,8 @@
      "תפריטים נפתחים בסרגלי הכלים, עם בחירה בהגדרות של סגנון ומיקום (למעלה, למטה, צף, בצד).",
      "תצוגת הדפסה, הוספת עמוד ושוליים; פיצול PDF, עמודים כתמונות וכיווץ לגודל מבוקש.",
      "תוקנו מצגות PowerPoint בעברית; חלון עדכון חדש עם פס התקדמות.",
-     "ווידג'טים חדשים למסך הבית באנדרואיד: סרגל מהיר, מסמך חדש והמרה."
+     "ווידג'טים חדשים למסך הבית באנדרואיד: סרגל מהיר, מסמך חדש והמרה.",
+     "סרגלי כלים שאפשר לכווץ, ותפריט כלים בכתיבה (חיפוש והחלפה, אותיות, סימנים מיוחדים)."
     ],
     "en": [
      "A rich writer toolbar: headings, underline, highlight, colours, sizes, alignment, links and page breaks.",
@@ -2234,7 +2235,8 @@
      "Drop-down toolbar menus, with style and position (top, bottom, floating, side) in Settings.",
      "Print view, add a page and margins; split a PDF, pages as pictures, shrink to a target size.",
      "Fixed Hebrew PowerPoint files; new update window with a progress bar.",
-     "New Android home-screen widgets: quick bar, New document and Convert."
+     "New Android home-screen widgets: quick bar, New document and Convert.",
+     "Collapsible toolbars and a writer Tools menu (find and replace, case, special characters)."
     ]
    },
    "source": {
