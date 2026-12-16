@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.77
+- SoundLikeIt 0.84.1: shelves, artist page, tour
+
 ## 1.5.94
 - pdfOS 0.9.5 in the catalog.
 
