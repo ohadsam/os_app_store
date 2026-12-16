@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.89
+- pdfOS 0.9.0 in the catalog.
+
 ## 1.5.71
 - SoundLikeIt 0.77.0: bottom bar
 
