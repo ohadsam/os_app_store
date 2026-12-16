@@ -33,3 +33,6 @@ jobs:
         run: npm run e2e
       - name: Dependency audit (dev tooling only - the shipped app has no dependencies)
         run: npm audit --audit-level=high
+      - name: Catalog link report (informational, never fails the build)
+        continue-on-error: true
+        run: node scripts/check-links.mjs

@@ -2217,26 +2217,24 @@
      }
     }
    ],
-   "version": "0.6.3",
+   "version": "0.7.0",
    "status": "beta",
    "whatsNew": {
     "he": [
-     "קבצים אחרונים בבית שזוכרים את העמוד שבו עצרתם (אפשר לכבות או למחוק).",
-     "PDF שאפשר לחפש בו, הסרת פרטים אישיים וחיתוך שוליים.",
-     "שני צדדי תעודה על דף אחד, מראות מהירים לסריקה, ותבניות כתיבה מוכנות.",
-     "קיצורי מקלדת במחשב, וגרירת כמה תמונות ל-PDF אחד.",
-     "בדיקת בטיחות עמוקה יותר, רמות דחיסה חדשות, והחלקה בין עמודים בסורק.",
-     "שיתוף כמה תמונות או קבצי PDF ל-pdfOS בבת אחת, והנפשות קטנות.",
-     "שם קובץ ארוך נכנס למסך; האפליקציה מופיעה בפתיחה של קבצים מאפליקציות אחרות, ויש אפשרות \"סריקה עם pdfOS\" לתמונות."
+     "סרגל כלים עשיר בכתיבה: כותרות, קו תחתון, הדגשה, צבעים, גדלים, יישור, קישורים ומעבר עמוד.",
+     "עריכת טקסט מקורי בתוך PDF, ופתיחת Word או PDF לעריכה בכתיבה.",
+     "תפריטים נפתחים בסרגלי הכלים, עם בחירה בהגדרות של סגנון ומיקום (למעלה, למטה, צף, בצד).",
+     "תצוגת הדפסה, הוספת עמוד ושוליים; פיצול PDF, עמודים כתמונות וכיווץ לגודל מבוקש.",
+     "תוקנו מצגות PowerPoint בעברית; חלון עדכון חדש עם פס התקדמות.",
+     "ווידג'טים חדשים למסך הבית באנדרואיד: סרגל מהיר, מסמך חדש והמרה."
     ],
     "en": [
-     "Recent files on Home that remember the page you stopped on (can be turned off or deleted).",
-     "Searchable PDF, remove personal details and trim margins.",
-     "Both sides of an ID card on one page, quick scan looks and ready writing templates.",
-     "Keyboard shortcuts on a computer, and dropping several pictures into one PDF.",
-     "Deeper safety check, new shrink levels, and swiping between pages in the scanner.",
-     "Share several pictures or PDFs to pdfOS at once, plus small animations.",
-     "Long file names fit; the app appears when opening files from other apps, and pictures get a \"Scan with pdfOS\" option."
+     "A rich writer toolbar: headings, underline, highlight, colours, sizes, alignment, links and page breaks.",
+     "Edit the original text inside a PDF, and open Word or PDF text in the writer.",
+     "Drop-down toolbar menus, with style and position (top, bottom, floating, side) in Settings.",
+     "Print view, add a page and margins; split a PDF, pages as pictures, shrink to a target size.",
+     "Fixed Hebrew PowerPoint files; new update window with a progress bar.",
+     "New Android home-screen widgets: quick bar, New document and Convert."
     ]
    },
    "source": {

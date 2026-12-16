@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.81
+- pdfOS 0.7.0 in the catalog (rich writer, edit original text, toolbar menus, new update window, widgets). New informational catalog link report (`scripts/check-links.mjs`).
+
 ## 1.5.80
 - pdfOS 0.6.3 in the catalog (long file name fix, Open with / Scan with pdfOS).
 
