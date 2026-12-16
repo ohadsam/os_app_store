@@ -1997,10 +1997,12 @@
           }
         }
       ],
-      "version": "0.80.0",
+      "version": "0.81.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "שירים שמורים: כפתורי הניקוי בשורה אחת",
+          "הרשימה קצרה יותר",
           "נגן ורדיו קצרים יותר: כפתורים קטנים בשורה",
           "הספרייה: רווח תקין בכותרת",
           "נגן רגוע יותר: כפתורים קטנים ואפשרויות נוספות מקופלות",
@@ -2009,11 +2011,11 @@
           "התפריטים החדשים קרובים יותר",
           "חיפוש: תוקן הרווח הגדול, קישורי יוטיוב קידס/מיוזיק נפתחים באפליקציה",
           "בסוף הנגן: הצעות רשימות להמשך ניגון בנגיעה",
-          "מסך רשימות ההשמעה: כפתורים בזוגות",
-          "הגדרות: מתג להצגת השיר שמתנגן ברדיו (כבוי = בלי שאילתות לאתר התחנה ובלי הצגת שיר/אמן)",
-          ""
+          "מסך רשימות ההשמעה: כפתורים בזוגות"
         ],
         "en": [
+          "Storage: cleanup buttons in one row",
+          "Shorter list",
           "Shorter player and radio: small chips in a row",
           "Library: tidy header spacing",
           "Calmer player: small chips and a More options fold",
@@ -2022,9 +2024,7 @@
           "Main screens are one tap away",
           "Search: the big gap is fixed; YouTube Kids/Music links open in the app",
           "Keep the music going: playlist suggestions at the end of the player",
-          "Playlists screen: tidy button pairs",
-          "Settings: a switch for the radio song info (off = no site queries and no song/artist shown)",
-          "Radio: Kan Gimel shows the song and artist from Kan's site, Galgalatz shows the programme on air"
+          "Playlists screen: tidy button pairs"
         ]
       },
       "source": {

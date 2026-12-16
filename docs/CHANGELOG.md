@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.74
+- SoundLikeIt 0.81.0: storage buttons
+
 ## 1.5.73
 - SoundLikeIt 0.80.0: player chips, library header
 
