@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.86
+- pdfOS 0.8.1 in the catalog.
+
 ## 1.5.85
 - pdfOS 0.8.0 in the catalog.
 
