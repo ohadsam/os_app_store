@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.85
+- pdfOS 0.8.0 in the catalog.
+
 ## 1.5.84
 - pdfOS 0.7.3 in the catalog (fix for scrambled Hebrew in the viewer).
 

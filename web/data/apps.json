@@ -2217,28 +2217,24 @@
      }
     }
    ],
-   "version": "0.7.3",
+   "version": "0.8.0",
    "status": "beta",
    "whatsNew": {
-    "he": [
-     "סרגל כלים עשיר בכתיבה: כותרות, קו תחתון, הדגשה, צבעים, גדלים, יישור, קישורים ומעבר עמוד.",
-     "עריכת טקסט מקורי בתוך PDF, ופתיחת Word או PDF לעריכה בכתיבה.",
-     "תפריטים נפתחים בסרגלי הכלים, עם בחירה בהגדרות של סגנון ומיקום (למעלה, למטה, צף, בצד).",
-     "תצוגת הדפסה, הוספת עמוד ושוליים; פיצול PDF, עמודים כתמונות וכיווץ לגודל מבוקש.",
-     "תוקנו מצגות PowerPoint בעברית; חלון עדכון חדש עם פס התקדמות.",
-     "ווידג'טים חדשים למסך הבית באנדרואיד: סרגל מהיר, מסמך חדש והמרה.",
-     "סרגלי כלים שאפשר לכווץ, ותפריט כלים בכתיבה (חיפוש והחלפה, אותיות, סימנים מיוחדים).",
-     "תוקן טקסט עברי מבולבל בצפיין ה-PDF."
-    ],
     "en": [
+     "Find and replace a word on every page of a PDF (More menu).",
+     "Bates numbers and ready-made stamps: DRAFT, CONFIDENTIAL, COPY, PAID, APPROVED.",
+     "Profiles for auto-fill: Me, Partner, Business.",
      "A rich writer toolbar: headings, underline, highlight, colours, sizes, alignment, links and page breaks.",
      "Edit the original text inside a PDF, and open Word or PDF text in the writer.",
-     "Drop-down toolbar menus, with style and position (top, bottom, floating, side) in Settings.",
-     "Print view, add a page and margins; split a PDF, pages as pictures, shrink to a target size.",
-     "Fixed Hebrew PowerPoint files; new update window with a progress bar.",
-     "New Android home-screen widgets: quick bar, New document and Convert.",
-     "Collapsible toolbars and a writer Tools menu (find and replace, case, special characters).",
-     "Fixed scrambled Hebrew text in the PDF viewer."
+     "Drop-down toolbar menus, with style and position (top, bottom, floating, side) in Settings."
+    ],
+    "he": [
+     "חיפוש והחלפה של מילה בכל עמודי ה-PDF (בתפריט עוד).",
+     "מספור Bates וחותמות מוכנות: טיוטה, סודי, העתק, שולם, מאושר.",
+     "פרופילים למילוי אוטומטי: אני, בן/בת זוג, עסק.",
+     "סרגל כלים עשיר בכתיבה: כותרות, קו תחתון, הדגשה, צבעים, גדלים, יישור, קישורים ומעבר עמוד.",
+     "עריכת טקסט מקורי בתוך PDF, ופתיחת Word או PDF לעריכה בכתיבה.",
+     "תפריטים נפתחים בסרגלי הכלים, עם בחירה בהגדרות של סגנון ומיקום (למעלה, למטה, צף, בצד)."
     ]
    },
    "source": {
