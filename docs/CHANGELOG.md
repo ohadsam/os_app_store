@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.93
+- pdfOS 0.9.4 in the catalog.
+
 ## 1.5.76
 - SoundLikeIt 0.83.0: mini swipe, Up next, Song radio
 
