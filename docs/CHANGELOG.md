@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.87
+- pdfOS 0.8.2 in the catalog.
+
 ## 1.5.70
 - SoundLikeIt 0.76.0: search gap, links, keep the music going
 
