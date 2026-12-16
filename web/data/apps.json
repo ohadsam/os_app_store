@@ -2217,7 +2217,7 @@
      }
     }
    ],
-   "version": "0.7.2",
+   "version": "0.7.3",
    "status": "beta",
    "whatsNew": {
     "he": [
@@ -2227,7 +2227,8 @@
      "תצוגת הדפסה, הוספת עמוד ושוליים; פיצול PDF, עמודים כתמונות וכיווץ לגודל מבוקש.",
      "תוקנו מצגות PowerPoint בעברית; חלון עדכון חדש עם פס התקדמות.",
      "ווידג'טים חדשים למסך הבית באנדרואיד: סרגל מהיר, מסמך חדש והמרה.",
-     "סרגלי כלים שאפשר לכווץ, ותפריט כלים בכתיבה (חיפוש והחלפה, אותיות, סימנים מיוחדים)."
+     "סרגלי כלים שאפשר לכווץ, ותפריט כלים בכתיבה (חיפוש והחלפה, אותיות, סימנים מיוחדים).",
+     "תוקן טקסט עברי מבולבל בצפיין ה-PDF."
     ],
     "en": [
      "A rich writer toolbar: headings, underline, highlight, colours, sizes, alignment, links and page breaks.",
@@ -2236,7 +2237,8 @@
      "Print view, add a page and margins; split a PDF, pages as pictures, shrink to a target size.",
      "Fixed Hebrew PowerPoint files; new update window with a progress bar.",
      "New Android home-screen widgets: quick bar, New document and Convert.",
-     "Collapsible toolbars and a writer Tools menu (find and replace, case, special characters)."
+     "Collapsible toolbars and a writer Tools menu (find and replace, case, special characters).",
+     "Fixed scrambled Hebrew text in the PDF viewer."
     ]
    },
    "source": {
