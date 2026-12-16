@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.92
+- pdfOS 0.9.3 in the catalog.
+
 ## 1.5.75
 - SoundLikeIt 0.82.0: icons-only mode
 
