@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.91
+- pdfOS 0.9.2 in the catalog.
+
 ## 1.5.74
 - SoundLikeIt 0.81.0: storage buttons
 
