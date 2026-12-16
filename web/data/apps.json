@@ -2220,24 +2220,24 @@
      }
     }
    ],
-   "version": "0.8.2",
+   "version": "0.8.3",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Mark up: arrows, rectangles, ellipses, three line widths and an eraser (tap a mark to remove it).",
+     "Coloured sticky notes on the page, an \"All notes\" list (tap to jump) and a button that reads the notes aloud.",
+     "Paste a picture from the clipboard into the editor; send this page's text to the writer.",
      "Suggest a file name: pdfOS recognises the kind of document (invoice, receipt, contract...) and offers up to 3 names.",
      "Table to Excel: rows and columns of a table in the file (also from a scan, after you agree) as a CSV file that Excel opens.",
-     "New \"What do you want to do?\" on Home: pick a goal in plain words and the right tool opens.",
-     "Clean blank and repeated pages (handy after scanning); repair a damaged file; a copy without the password.",
-     "Work on up to 30 files at once and get one ZIP.",
-     "Find and replace a word on every page of a PDF (More menu)."
+     "New \"What do you want to do?\" on Home: pick a goal in plain words and the right tool opens."
     ],
     "he": [
+     "סימון: חצים, מלבן, אליפסה, שלושה עוביי קו וגומי מחיקה (נוגעים בסימון כדי להסיר).",
+     "פתקים צבעוניים על העמוד, רשימת \"כל הפתקים\" (נוגעים כדי לקפוץ) וכפתור שמקריא את הפתקים.",
+     "הדבקת תמונה מלוח ההעתקה לעורך; שליחת טקסט העמוד למסמך הכתיבה.",
      "שם מוצע לקובץ: pdfOS מזהה איזה מסמך זה (חשבונית, קבלה, חוזה...) ומציע עד 3 שמות.",
      "טבלה לאקסל: שורות ועמודות של טבלה בקובץ (גם מסריקה, אחרי אישור) לקובץ CSV שנפתח באקסל.",
-     "חדש בבית: \"מה תרצו לעשות?\" - בוחרים מטרה במילים פשוטות והכלי הנכון נפתח.",
-     "ניקוי עמודים ריקים וכפולים (שימושי אחרי סריקה), תיקון קובץ פגום ועותק בלי סיסמה.",
-     "טיפול בעד 30 קבצים בבת אחת וקבלת קובץ ZIP אחד.",
-     "חיפוש והחלפה של מילה בכל עמודי ה-PDF (בתפריט עוד)."
+     "חדש בבית: \"מה תרצו לעשות?\" - בוחרים מטרה במילים פשוטות והכלי הנכון נפתח."
     ]
    },
    "source": {
