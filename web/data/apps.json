@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.9.4",
+   "version": "0.9.5",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Convert: pictures to a slideshow PDF with a caption under each picture.",
+     "Convert: Excel and CSV files can get a totals row for number columns.",
      "Signing: put a signature or picture on every page with one tap (\"On every page\").",
      "Add initials from your saved name and a date-and-time stamp to the page.",
      "Writer: 4 new templates (quote, resignation letter, meeting notes, waiver) that fill in your name, phone and ID from your profile.",
-     "Writer: word count and reading time, a contents list from your headings, numbered headings, and 5 restore points.",
-     "Spelling underlines in the writer use the device's own checker.",
-     "Scanner: an \"ID card\" button photographs the front and back and puts both on one page; a Whiteboard look."
+     "Writer: word count and reading time, a contents list from your headings, numbered headings, and 5 restore points."
     ],
     "he": [
+     "המרה: תמונות למצגת PDF עם כיתוב מתחת לכל תמונה.",
+     "המרה: אפשר להוסיף לקובצי אקסל ו-CSV שורת סיכום לעמודות מספרים.",
      "חתימה: מניחים חתימה או תמונה על כל העמודים בלחיצה אחת (\"על כל העמודים\").",
      "הוספת ראשי תיבות מהשם השמור וחותמת תאריך ושעה לעמוד.",
      "כתיבה: 4 תבניות חדשות (הצעת מחיר, מכתב התפטרות, סיכום פגישה, כתב ויתור) שממלאות שם, טלפון ות.ז. מהפרופיל.",
-     "כתיבה: ספירת מילים וזמן קריאה, תוכן עניינים מהכותרות, מספור כותרות וחמש נקודות שחזור.",
-     "קווי איות בכתיבה משתמשים בבודק של המכשיר עצמו.",
-     "סורק: כפתור \"תעודה\" מצלם צד קדמי ואחורי ומניח את שניהם בעמוד אחד; מראה \"לוח לבן\"."
+     "כתיבה: ספירת מילים וזמן קריאה, תוכן עניינים מהכותרות, מספור כותרות וחמש נקודות שחזור."
     ]
    },
    "source": {
