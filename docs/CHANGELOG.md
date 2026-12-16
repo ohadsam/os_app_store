@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.73
+- SoundLikeIt 0.80.0: player chips, library header
+
 ## 1.5.90
 - pdfOS 0.9.1 in the catalog.
 
