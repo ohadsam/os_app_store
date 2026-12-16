@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.83
+- pdfOS 0.7.2 in the catalog (UI polish).
+
 ## 1.5.82
 - pdfOS 0.7.1 in the catalog (collapsible toolbars, writer Tools menu).
 
