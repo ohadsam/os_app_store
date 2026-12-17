@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.10.1",
+   "version": "0.11.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Convert: \"Hide sensitive details in a picture\" reads a photo on the device, blacks out ID numbers, cards, e-mails and phones, lets you tap boxes on/off, and saves a new picture.",
      "The \"More\" list of a file is now grouped (Read, Pages, Change, Privacy, The file) and has a search box.",
      "Hiding sensitive details now says clearly that pages with a black box become a picture.",
      "Backup and restore your settings, profiles, signatures and templates.",
      "Find bar with next/previous results; list of all highlights.",
-     "Make fillable fields, make them permanent, edit bookmarks and file information.",
-     "Add pages from another file; crop preview; booklet printing."
+     "Make fillable fields, make them permanent, edit bookmarks and file information."
     ],
     "he": [
+     "המרה: \"הסתרת פרטים רגישים בתמונה\" קוראת תמונה במכשיר, משחירה ת.ז., כרטיס אשראי, מייל וטלפון, מאפשרת להקיש על קופסאות להסרה או החזרה, ושומרת תמונה חדשה.",
      "רשימת \"עוד\" של קובץ מקובצת עכשיו (קריאה, עמודים, שינוי, פרטיות, הקובץ) ויש בה חיפוש.",
      "הסתרת פרטים רגישים מסבירה עכשיו שדפים עם קופסה שחורה הופכים לתמונה.",
      "גיבוי ושחזור של ההגדרות, הפרופילים, החתימות והתבניות.",
      "שורת חיפוש עם הקודם/הבא ורשימת כל ההדגשות.",
-     "יצירת שדות למילוי, הפיכתם לקבועים, עריכת סימניות ופרטי קובץ.",
-     "הוספת עמודים מקובץ אחר, תצוגה מקדימה לחיתוך והדפסת חוברת."
+     "יצירת שדות למילוי, הפיכתם לקבועים, עריכת סימניות ופרטי קובץ."
     ]
    },
    "source": {
