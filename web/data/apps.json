@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.10.0",
+   "version": "0.10.1",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "The \"More\" list of a file is now grouped (Read, Pages, Change, Privacy, The file) and has a search box.",
+     "Hiding sensitive details now says clearly that pages with a black box become a picture.",
      "Backup and restore your settings, profiles, signatures and templates.",
      "Find bar with next/previous results; list of all highlights.",
      "Make fillable fields, make them permanent, edit bookmarks and file information.",
-     "Add pages from another file; crop preview; booklet printing.",
-     "Make a file smaller for a government site, mail or WhatsApp.",
-     "Short summary, hide sensitive details, fix a sideways scan."
+     "Add pages from another file; crop preview; booklet printing."
     ],
     "he": [
+     "רשימת \"עוד\" של קובץ מקובצת עכשיו (קריאה, עמודים, שינוי, פרטיות, הקובץ) ויש בה חיפוש.",
+     "הסתרת פרטים רגישים מסבירה עכשיו שדפים עם קופסה שחורה הופכים לתמונה.",
      "גיבוי ושחזור של ההגדרות, הפרופילים, החתימות והתבניות.",
      "שורת חיפוש עם הקודם/הבא ורשימת כל ההדגשות.",
      "יצירת שדות למילוי, הפיכתם לקבועים, עריכת סימניות ופרטי קובץ.",
-     "הוספת עמודים מקובץ אחר, תצוגה מקדימה לחיתוך והדפסת חוברת.",
-     "הקטנת קובץ לאתר ממשלתי, למייל או לוואטסאפ.",
-     "סיכום קצר, הסתרת פרטים רגישים ותיקון סריקה מסובבת."
+     "הוספת עמודים מקובץ אחר, תצוגה מקדימה לחיתוך והדפסת חוברת."
     ]
    },
    "source": {
