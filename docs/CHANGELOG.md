@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.78
+- SoundLikeIt 0.86.0: karaoke maker, words screen
+
 ## 1.5.100
 - pdfOS 0.12.0 in the catalog.
 
