@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.11.1",
+   "version": "0.12.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Handwriting pad: write with a finger, pen or mouse and place it on the page; keep it as a template.",
+     "Fingerprint: press a finger on a pad (or use a photo of a print); a \"fingerprint\" blank on a form is found automatically.",
      "Black marker: paint over anything by hand in a PDF (Mark up) or in a picture (Convert); the painted text is really removed.",
      "Pictures: paint extra black over the automatic boxes, and undo strokes.",
      "Convert: \"Hide sensitive details in a picture\" reads a photo on the device, blacks out ID numbers, cards, e-mails and phones, lets you tap boxes on/off, and saves a new picture.",
-     "The \"More\" list of a file is now grouped (Read, Pages, Change, Privacy, The file) and has a search box.",
-     "Hiding sensitive details now says clearly that pages with a black box become a picture.",
-     "Backup and restore your settings, profiles, signatures and templates."
+     "The \"More\" list of a file is now grouped (Read, Pages, Change, Privacy, The file) and has a search box."
     ],
     "he": [
+     "משטח כתב יד: כותבים באצבע, בעט או בעכבר ומציבים על הדף; אפשר לשמור כתבנית.",
+     "טביעת אצבע: לוחצים באצבע על משטח (או מצלמים טביעה); שדה \"טביעת אצבע\" בטופס מזוהה אוטומטית.",
      "מרקר שחור: צבעו ידנית ב-PDF (סימון) או בתמונה (המרה); הטקסט שנצבע נמחק באמת.",
      "בתמונה אפשר לצבוע בשחור מעבר לקופסאות האוטומטיות ולבטל משיכות.",
      "המרה: \"הסתרת פרטים רגישים בתמונה\" קוראת תמונה במכשיר, משחירה ת.ז., כרטיס אשראי, מייל וטלפון, מאפשרת להקיש על קופסאות להסרה או החזרה, ושומרת תמונה חדשה.",
-     "רשימת \"עוד\" של קובץ מקובצת עכשיו (קריאה, עמודים, שינוי, פרטיות, הקובץ) ויש בה חיפוש.",
-     "הסתרת פרטים רגישים מסבירה עכשיו שדפים עם קופסה שחורה הופכים לתמונה.",
-     "גיבוי ושחזור של ההגדרות, הפרופילים, החתימות והתבניות."
+     "רשימת \"עוד\" של קובץ מקובצת עכשיו (קריאה, עמודים, שינוי, פרטיות, הקובץ) ויש בה חיפוש."
     ]
    },
    "source": {
