@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.9.6",
+   "version": "0.10.0",
    "status": "beta",
    "whatsNew": {
     "en": [
-     "Writer: \"My notes\" keeps several texts on the device and lets you switch between them.",
-     "Scanner: shadow removal is now a strength slider (none to full).",
-     "Convert: pictures to a slideshow PDF with a caption under each picture.",
-     "Convert: Excel and CSV files can get a totals row for number columns.",
-     "Signing: put a signature or picture on every page with one tap (\"On every page\").",
-     "Add initials from your saved name and a date-and-time stamp to the page."
+     "Backup and restore your settings, profiles, signatures and templates.",
+     "Find bar with next/previous results; list of all highlights.",
+     "Make fillable fields, make them permanent, edit bookmarks and file information.",
+     "Add pages from another file; crop preview; booklet printing.",
+     "Make a file smaller for a government site, mail or WhatsApp.",
+     "Short summary, hide sensitive details, fix a sideways scan."
     ],
     "he": [
-     "כתיבה: \"הפתקים שלי\" שומר כמה טקסטים במכשיר ומאפשר לעבור ביניהם.",
-     "סורק: הסרת צללים היא עכשיו מחוון עוצמה (בלי עד מלא).",
-     "המרה: תמונות למצגת PDF עם כיתוב מתחת לכל תמונה.",
-     "המרה: אפשר להוסיף לקובצי אקסל ו-CSV שורת סיכום לעמודות מספרים.",
-     "חתימה: מניחים חתימה או תמונה על כל העמודים בלחיצה אחת (\"על כל העמודים\").",
-     "הוספת ראשי תיבות מהשם השמור וחותמת תאריך ושעה לעמוד."
+     "גיבוי ושחזור של ההגדרות, הפרופילים, החתימות והתבניות.",
+     "שורת חיפוש עם הקודם/הבא ורשימת כל ההדגשות.",
+     "יצירת שדות למילוי, הפיכתם לקבועים, עריכת סימניות ופרטי קובץ.",
+     "הוספת עמודים מקובץ אחר, תצוגה מקדימה לחיתוך והדפסת חוברת.",
+     "הקטנת קובץ לאתר ממשלתי, למייל או לוואטסאפ.",
+     "סיכום קצר, הסתרת פרטים רגישים ותיקון סריקה מסובבת."
     ]
    },
    "source": {
