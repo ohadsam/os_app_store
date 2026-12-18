@@ -1997,10 +1997,12 @@
           }
         }
       ],
-      "version": "0.88.0",
+      "version": "0.89.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "אפקטים בעורך השירים: הד, רוורב, בס וטרבל בחלק נפרד שאפשר לפתוח, לסגור ולהסתיר בהגדרות",
+          "הכל על הטלפון",
           "עורך שירים: הקלטת הקול שלכם על השיר (מיקרופון, רק כשלוחצים הקלט) והוספת שיר מתחת, עם עוצמה והזזה בזמן",
           "ההקלטה נשארת בטלפון",
           "עורך שירים: חיתוך, הסרת חלק, חיבור שירים, כניסה ויציאה הדרגתית, עוצמה, ביטול ושמירה כשיר חדש",
@@ -2009,11 +2011,11 @@
           "מסך מילים: מוצא את מילות השיר לבד ומציג רק אותן",
           "מדפי בית: הושמעו לאחרונה, הכי הרבה השבוע ומיקסים יומיים",
           "דף אמן וברוכים הבאים בשלושה שלבים",
-          "החלקה על המיני־נגן, הבא בתור ורדיו מהשיר",
-          "השיר האוטומטי הבא מעדיף אמן אחר",
-          "מצב חדש: כפתורים כאייקונים בלבד עם כפתור Aa שמציג שמות לרגע"
+          "החלקה על המיני־נגן, הבא בתור ורדיו מהשיר"
         ],
         "en": [
+          "Song editor effects: echo, reverb, bass and treble in a separate part you can open, close or hide in Settings",
+          "All on your phone",
           "Song editor: record your own voice over the song (microphone, only when you tap Record) and add a song underneath, with volume and timing",
           "The recording stays on your phone",
           "Song editor: trim, remove a part, join songs, fades, volume, undo and save as a new song",
@@ -2022,9 +2024,7 @@
           "Words screen: finds the song's words and shows only them",
           "Home shelves: recently played, most played this week, daily mixes",
           "Artist page and a three-step welcome",
-          "Swipe the mini player, Up next and Song radio",
-          "Autoplay prefers a different artist",
-          "New icons-only buttons mode with an Aa peek button"
+          "Swipe the mini player, Up next and Song radio"
         ]
       },
       "source": {

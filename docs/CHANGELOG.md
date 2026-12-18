@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.81
+- SoundLikeIt 0.89.0: editor effects
+
 ## 1.5.80
 - SoundLikeIt 0.88.0: editor layers and voice recording
 
