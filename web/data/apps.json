@@ -1997,10 +1997,12 @@
           }
         }
       ],
-      "version": "0.87.0",
+      "version": "0.88.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "עורך שירים: הקלטת הקול שלכם על השיר (מיקרופון, רק כשלוחצים הקלט) והוספת שיר מתחת, עם עוצמה והזזה בזמן",
+          "ההקלטה נשארת בטלפון",
           "עורך שירים: חיתוך, הסרת חלק, חיבור שירים, כניסה ויציאה הדרגתית, עוצמה, ביטול ושמירה כשיר חדש",
           "השיר המקורי אף פעם לא משתנה",
           "חדש: יצירת גרסת קריוקי מכל שיר שמור (מנמיך את קול הזמר)",
@@ -2009,11 +2011,11 @@
           "דף אמן וברוכים הבאים בשלושה שלבים",
           "החלקה על המיני־נגן, הבא בתור ורדיו מהשיר",
           "השיר האוטומטי הבא מעדיף אמן אחר",
-          "מצב חדש: כפתורים כאייקונים בלבד עם כפתור Aa שמציג שמות לרגע",
-          "בחירת ערכת נושא בשניים בשורה",
-          "שירים שמורים: כפתורי הניקוי בשורה אחת"
+          "מצב חדש: כפתורים כאייקונים בלבד עם כפתור Aa שמציג שמות לרגע"
         ],
         "en": [
+          "Song editor: record your own voice over the song (microphone, only when you tap Record) and add a song underneath, with volume and timing",
+          "The recording stays on your phone",
           "Song editor: trim, remove a part, join songs, fades, volume, undo and save as a new song",
           "Your original song never changes",
           "New: make a karaoke version of a saved song (turns the singer down)",
@@ -2022,9 +2024,7 @@
           "Artist page and a three-step welcome",
           "Swipe the mini player, Up next and Song radio",
           "Autoplay prefers a different artist",
-          "New icons-only buttons mode with an Aa peek button",
-          "Theme choice two per line",
-          "Storage: cleanup buttons in one row"
+          "New icons-only buttons mode with an Aa peek button"
         ]
       },
       "source": {
