@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.82
+- SoundLikeIt 0.90.0: editor pitch change
+
 ## 1.5.101
 - pdfOS 0.13.0 in the catalog.
 
