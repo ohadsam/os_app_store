@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.79
+- SoundLikeIt 0.87.0: song editor
+
 ## 1.5.78
 - SoundLikeIt 0.86.0: karaoke maker, words screen
 
