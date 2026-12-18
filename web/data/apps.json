@@ -1495,9 +1495,11 @@
    "shots": [],
    "version": "0.24.5",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תוקן: לחיצה על האזעקה בווידג'ט או על \"פתח את אפליקציית השעון\" פותחת עכשיו את SmartRing"
+    ],
     "en": [
-     "FIX: tapping the alarm row (or \"Open the alarm app\") did not open SmartRing. Android 11+ hides other apps unless they are listed in the manifest <queries>; SmartRing and the other clock apps were n..."
+     "Fixed: tapping the alarm in the widget or \"Open the alarm app\" now opens SmartRing"
     ]
    },
    "source": {
