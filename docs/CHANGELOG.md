@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.83
+- SoundLikeIt 0.91.0: editor time stretch
+
 ## 1.5.82
 - SoundLikeIt 0.90.0: editor pitch change
 
