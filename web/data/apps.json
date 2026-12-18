@@ -1495,11 +1495,13 @@
    "shots": [],
    "version": "0.24.4",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תוקן: השעון בווידג'ט נראה תקוע לפעמים. עכשיו הוא מתעדכן מיד כשהמסך נדלק או כשפותחים את הנעילה",
+     "אזעקה חדשה מופיעה בווידג'ט מיד כשמגדירים אותה"
+    ],
     "en": [
-     "FIX (clock looked stuck): a minute tick that arrived more than half a rotation period late (Doze, launcher) was mistaken for a banner-rotation turn, which redraws nothing while the screen is off, s...",
-     "NEW safety net: ScreenWake redraws the widget at once when the screen turns on or the phone is unlocked and the last minute tick is over 65 s old.",
-     "FIX (new alarm not shown): the \"next alarm changed\" broadcast cannot be received by a manifest receiver on modern Android, so a new alarm appeared only at the next tick, and not at all while ticks ..."
+     "Fixed the widget clock sometimes looking stuck: it now redraws at once when the screen turns on or the phone is unlocked",
+     "A new alarm shows in the widget right when you set it"
     ]
    },
    "source": {
