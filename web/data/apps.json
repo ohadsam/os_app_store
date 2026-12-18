@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.14.0",
+   "version": "0.15.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "New \"Make something\" (Home tile / Convert): picture book, collage and passport photos, address labels, writing practice, word search.",
+     "Receipts: photograph a receipt, total/date/shop are read for you; list with a sum and CSV for a spreadsheet.",
+     "QR code on a page or as a print page; Fill by voice in the editor; Easy reading with big letters and the sentence highlighted.",
      "Viewer: on a narrow screen the toolbar keeps the main buttons; the rest moved to a Shortcuts group in More.",
      "More: the last 3 actions you used float to the top.",
-     "Home: the tiles you use most move up, and you can hide tiles.",
-     "After an action opens a new file: an Undo button brings the old one back.",
-     "Before/after slider in the result preview.",
-     "Warm evening theme; page fade-in (off with reduced motion)."
+     "Home: the tiles you use most move up, and you can hide tiles."
     ],
     "he": [
+     "חדש \"ליצור משהו\" (אריח בבית / המרה): ספר תמונות, קולאז' ותמונות פספורט, מדבקות כתובת, תרגול כתיבה, תפזורת.",
+     "קבלות: מצלמים קבלה, הסכום התאריך והחנות נקראים לבד; רשימה עם סיכום וקובץ CSV לאקסל.",
+     "קוד QR בדף או כדף להדפסה; מילוי בקול בעורך; קריאה קלה עם אותיות גדולות ומשפט מודגש.",
      "צפייה: במסך צר סרגל הכלים שומר את הכפתורים העיקריים והשאר עברו לקבוצת קיצורים ב\"עוד\".",
      "עוד: שלוש הפעולות האחרונות שבהן השתמשתם עולות למעלה.",
-     "מסך הבית: האריחים הנפוצים עולים למעלה ואפשר להסתיר אריחים.",
-     "אחרי שפעולה פותחת קובץ חדש: כפתור ביטול מחזיר את הקודם.",
-     "מחוון לפני/אחרי בתצוגה המקדימה של התוצאה.",
-     "ערכת נושא חמה לערב; כניסה רכה של מסכים (כבויה בהפחתת תנועה)."
+     "מסך הבית: האריחים הנפוצים עולים למעלה ואפשר להסתיר אריחים."
     ]
    },
    "source": {
