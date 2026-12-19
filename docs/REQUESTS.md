@@ -29,3 +29,4 @@ Owner's brief, 2026-11-24 (Hebrew, voice dictated). Status: done / partial / ope
 26. (2026-12-15) pdfOS brand assets in the store entry. **done (1.5.75)**: new `art/icons/pdfos.svg`, version 0.5.1.
 27. (2026-12-15) Run the release checklist and update the store to pdfOS 0.5.2 (then 0.5.3, the latest). **done (1.5.76)**. Note: the other 12 apps are private/unreachable from the sandbox, so their versions could not be checked this run (owner or each app's own checklist must trigger the sync).
 28. (2026-12-15) Follow-up pdfOS 0.6.0 features + full regression + release checklist + store update. **done (1.5.77)**.
+29. (2026-12-19) A PWA version of SoundLikeIt that opens on a phone, a normal computer and a tablet, with the layout adapting by itself. **done (1.5.108)**: `web/soundlikeit/`, linked from the SoundLikeIt entry. Limits: no YouTube search, no editor/multi-track/radio/widgets on the web.

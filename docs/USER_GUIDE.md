@@ -14,6 +14,9 @@ Screenshots (tap to enlarge), what the app does, what's new in the latest versio
 - **Web / PWA**: tap Open. To install a PWA: Chrome menu (⋮) -> Install app / Add to Home screen.
 - **Android app (APK)**: tap Download APK, open the file, allow installing from this source once, tap Install; if Play Protect warns, choose "Install anyway". Full illustrated steps: the "How to install" tab. Updating = install the new APK over the old one (data stays).
 
+## SoundLikeIt on the web
+Open SoundLikeIt from the store with "Open" to use it in the browser on a phone, tablet or computer (it fits the screen by itself). Paste a YouTube link, add audio files from the computer, or load the backup file of the Android app to get your library and playlists. You can install it from the browser menu ("Install app"). Music from YouTube needs the internet; files you added stay on this device only.
+
 ## About
 Copyright, the note that all images were made with AI tools, how to report a problem, the store version and "Check for a store update".
 

@@ -1,0 +1,38 @@
+// Hebrew first, English equal. t(key, ...args) replaces {0}, {1}.
+export const STR = {
+  he: {
+    app: 'SoundLikeIt', web: 'גרסת רשת', home: 'בית', library: 'ספרייה', playlists: 'פלייליסטים', now: 'מנגן', settings: 'הגדרות', about: 'אודות',
+    search: 'חיפוש בספרייה', add: 'הוספה', play: 'נגן', pause: 'השהה', next: 'הבא', prev: 'הקודם', shuffle: 'ערבוב', repeat: 'חזרה', fav: 'מועדף', favs: 'מועדפים', recent: 'הושמעו לאחרונה',
+    empty_lib: 'הספרייה ריקה. הוסיפו שיר מיוטיוב, קבצי שמע מהמחשב, או טענו קובץ גיבוי מהאפליקציה באנדרואיד.', empty_pl: 'אין עדיין פלייליסטים.', empty_q: 'לא נמצא כלום.',
+    add_title: 'הוספת שירים', add_link: 'קישור יוטיוב או מזהה', add_link_btn: 'הוסף מקישור', add_files: 'הוספת קבצי שמע מהמחשב', add_backup: 'טעינת גיבוי מאפליקציית אנדרואיד', add_drop: 'אפשר גם לגרור קבצי שמע לכאן',
+    bad_link: 'זה לא נראה כמו קישור יוטיוב.', added: 'נוסף', imported: 'נטענו {0} שירים ו-{1} פלייליסטים', bad_backup: 'זה לא קובץ גיבוי של SoundLikeIt.', phone_only: 'שיר מקובץ בטלפון: אפשר לנגן אותו רק באפליקציה.',
+    yt_blocked: 'יוטיוב לא מאפשר לנגן את השיר הזה כאן. דילגתי.', yt_load: 'מחבר ליוטיוב…', offline_yt: 'שירי יוטיוב צריכים אינטרנט.',
+    new_pl: 'פלייליסטים חדש', pl_name: 'שם הפלייליסט', create: 'צור', cancel: 'ביטול', save: 'שמור', del: 'מחק', rename: 'שנה שם', add_to_pl: 'הוסף לפלייליסט', remove: 'הסר', play_all: 'נגן הכל', songs_n: '{0} שירים',
+    queue: 'תור ההשמעה', nothing: 'שום דבר לא מנגן עכשיו.', youtube: 'יוטיוב', local: 'מהמחשב', phone: 'מהטלפון',
+    lang: 'שפה', theme: 'מראה', auto: 'לפי המכשיר', light: 'בהיר', dark: 'כהה', export: 'שמירת גיבוי של גרסת הרשת', export_hint: 'קובץ אחד עם שירי היוטיוב והפלייליסטים (קבצי שמע מהמחשב לא נכללים).',
+    clear: 'מחיקת כל הנתונים במכשיר הזה', clear_ask: 'למחוק את כל הספרייה והפלייליסטים מהדפדפן הזה? אי אפשר לבטל.', cleared: 'הכל נמחק.', install: 'התקנה כאפליקציה', installed: 'מותקן',
+    keys: 'קיצורי מקלדת במחשב: רווח = נגן/השהה, חיצים = הבא/הקודם, F = מועדף.',
+    about_body: 'SoundLikeIt היא נגן מוזיקה אישי. זו גרסת הרשת: עובדת במחשב, בטאבלט ובטלפון, בלי חשבון ובלי שרת שלנו. הספרייה נשמרת רק בדפדפן הזה. שירי יוטיוב מושמעים דרך הנגן של יוטיוב (אז יוטיוב רואה שהשיר מושמע), וקבצים מהמחשב לא עוזבים אותו.',
+    about_limits: 'מגבלות: אין חיפוש ביוטיוב (מדביקים קישור), אין עורך שירים או מיקס רב-רצועות (אלה באפליקציית האנדרואיד), וניגון ברקע כשהמסך כבוי עובד טוב רק באפליקציה.',
+    rights: 'כל הזכויות שמורות. כל התמונות נוצרו בבינה מלאכותית. לבעיות אפשר לפנות לבעל האפליקציה דרך החנות OS APPs & Downs.',
+    store: 'לחנות OS APPs & Downs', back_app: 'אפליקציית אנדרואיד', title_ph: 'שם השיר', rename_title: 'שם חדש לשיר',
+  },
+  en: {
+    app: 'SoundLikeIt', web: 'Web version', home: 'Home', library: 'Library', playlists: 'Playlists', now: 'Playing', settings: 'Settings', about: 'About',
+    search: 'Search the library', add: 'Add', play: 'Play', pause: 'Pause', next: 'Next', prev: 'Previous', shuffle: 'Shuffle', repeat: 'Repeat', fav: 'Favourite', favs: 'Favourites', recent: 'Recently played',
+    empty_lib: 'The library is empty. Add a YouTube song, audio files from this computer, or load a backup file from the Android app.', empty_pl: 'No playlists yet.', empty_q: 'Nothing found.',
+    add_title: 'Add songs', add_link: 'YouTube link or id', add_link_btn: 'Add from link', add_files: 'Add audio files from this computer', add_backup: 'Load a backup from the Android app', add_drop: 'You can also drop audio files here',
+    bad_link: 'That does not look like a YouTube link.', added: 'Added', imported: 'Loaded {0} songs and {1} playlists', bad_backup: 'This is not a SoundLikeIt backup file.', phone_only: 'A song from a file on the phone: it only plays in the Android app.',
+    yt_blocked: 'YouTube does not allow this song to play here. Skipped.', yt_load: 'Connecting to YouTube…', offline_yt: 'YouTube songs need the internet.',
+    new_pl: 'New playlist', pl_name: 'Playlist name', create: 'Create', cancel: 'Cancel', save: 'Save', del: 'Delete', rename: 'Rename', add_to_pl: 'Add to playlist', remove: 'Remove', play_all: 'Play all', songs_n: '{0} songs',
+    queue: 'Play queue', nothing: 'Nothing is playing.', youtube: 'YouTube', local: 'This computer', phone: 'On the phone',
+    lang: 'Language', theme: 'Look', auto: 'Like the device', light: 'Light', dark: 'Dark', export: 'Save a backup of the web version', export_hint: 'One file with the YouTube songs and playlists (audio files from this computer are not included).',
+    clear: 'Delete all data on this device', clear_ask: 'Delete the whole library and playlists from this browser? This cannot be undone.', cleared: 'Everything was deleted.', install: 'Install as an app', installed: 'Installed',
+    keys: 'Keyboard on a computer: Space = play / pause, arrows = next / previous, F = favourite.',
+    about_body: 'SoundLikeIt is a personal music player. This is the web version: it works on a computer, a tablet and a phone, with no account and no server of ours. The library is kept only in this browser. YouTube songs play through YouTube\'s own player (so YouTube sees that the song is played), and files from the computer never leave it.',
+    about_limits: 'Limits: no YouTube search (paste a link), no song editor or multi-track mix (those are in the Android app), and playing in the background with the screen off works well only in the app.',
+    rights: 'All rights reserved. All images are AI-generated. For problems, contact the app\'s owner through the OS APPs & Downs store.',
+    store: 'The OS APPs & Downs store', back_app: 'The Android app', title_ph: 'Song name', rename_title: 'New name for the song',
+  },
+};
+export function makeT(getLang) { return (k, ...a) => { const s = (STR[getLang()] || STR.en)[k] ?? STR.en[k] ?? k; return s.replace(/\{(\d+)\}/g, (_, i) => a[i] ?? ''); }; }

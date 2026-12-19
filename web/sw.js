@@ -1,5 +1,5 @@
 // Offline-first service worker. VERSION equals version.json (scripts/bump-version.mjs + a unit test enforce it).
-const VERSION = '1.5.107';
+const VERSION = '1.5.108';
 const CACHE = `osapps-${VERSION}`;
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'version.json', 'icon.svg', 'css/app.css', 'data/apps.json',
   'js/app.js', 'js/appVersion.js', 'js/theme-boot.js', 'js/util.js', 'js/i18n.js', 'js/store.js', 'js/catalog.js', 'js/icons.js', 'js/share.js', 'js/update.js',
@@ -11,6 +11,7 @@ self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) =
 self.addEventListener('fetch', (e) => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return; // never touch cross-origin
+  if (url.pathname.includes('/soundlikeit/')) return; // the web player is its own app with its own service worker
   // version.json and the catalog: network first, so a new version / new app shows up right away; cache is the offline fallback.
   if (url.pathname.endsWith('/version.json') || url.pathname.endsWith('/data/apps.json')) {
     e.respondWith(fetch(req, { cache: 'no-cache' }).then((r) => { if (r.ok) { const c = r.clone(); caches.open(CACHE).then((x) => x.put(req, c)); } return r; }).catch(() => caches.match(req, { ignoreSearch: true })));

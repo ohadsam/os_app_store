@@ -1869,7 +1869,8 @@
     ]
    },
    "platforms": [
-    "android"
+    "android",
+    "pwa"
    ],
    "category": "tools",
    "tags": [
@@ -1883,6 +1884,7 @@
    "color": "#7c3aed",
    "icon": "art/icons/os-music.svg",
    "links": {
+    "web": "https://ohadsam.github.io/os_app_store/soundlikeit/",
     "releases": "https://github.com/ohadsam/os_music/releases/latest",
     "repo": "https://github.com/ohadsam/os_music",
     "changelog": "https://github.com/ohadsam/os_music/blob/main/docs/CHANGELOG.md",

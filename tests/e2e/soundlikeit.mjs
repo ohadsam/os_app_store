@@ -1,0 +1,55 @@
+// SoundLikeIt web in real Chromium at phone / tablet / desktop widths. Usage: node tests/e2e/soundlikeit.mjs   (SHOTS=dir saves screenshots)
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+import { serve } from '../../scripts/serve.mjs';
+
+const server = await serve('web', 0), base = `http://localhost:${server.address().port}/soundlikeit/`;
+const browser = await chromium.launch();
+let failures = 0;
+const step = async (name, fn) => { try { await fn(); console.log('✓', name); } catch (e) { failures++; console.error('✗', name, '\n  ', e.message.split('\n').slice(0, 10).join(' / ')); } };
+const LIB = ['OSMLIB|1', 'S|dQw4w9WgXcQ|Never|Rick|Never Gonna|213|1|2|3|1|x', 'S|aaaaaaaaaaa|Second|Band|Second Song|180|1|0|0|0|x', 'P|p1|Road|5|a|b|dQw4w9WgXcQ,aaaaaaaaaaa'].join('\n');
+// a tiny silent WAV the "add audio files" picker can load
+const wav = (() => { const n = 8000, b = Buffer.alloc(44 + n * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(8000, 24); b.writeUInt32LE(16000, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40); return b; })();
+
+for (const [name, w, h] of [['phone', 390, 800], ['tablet', 820, 1100], ['desktop', 1440, 900]]) {
+  const ctx = await browser.newContext({ viewport: { width: w, height: h }, locale: 'he-IL', serviceWorkers: 'block' });
+  const page = await ctx.newPage(), errors = [];
+  page.on('pageerror', (e) => errors.push(e.message)); page.on('console', (m) => { if (m.type() === 'error' && !/youtube|Failed to load resource/i.test(m.text())) errors.push(m.text()); });
+  await page.goto(base); await page.waitForSelector('#nav button, #nav a');
+  await step(`${name}: loads in Hebrew RTL without errors, no sideways scroll`, async () => {
+    assert.equal(await page.evaluate(() => document.documentElement.dir), 'rtl');
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'horizontal overflow');
+    assert.deepEqual(errors, []);
+  });
+  await step(`${name}: layout matches the screen size`, async () => {
+    const pos = await page.evaluate(() => { const r = document.querySelector('#nav').getBoundingClientRect(); return { top: r.top, w: r.width, h: r.height, panel: !!document.querySelector('#panel') && getComputedStyle(document.querySelector('#panel')).display !== 'none' }; });
+    if (name === 'phone') assert.ok(pos.top > 400 && pos.w >= 380, 'bottom bar on phone ' + JSON.stringify(pos));
+    if (name === 'tablet') assert.ok(pos.w < 200 && pos.h > 600 && !pos.panel, 'side rail on tablet ' + JSON.stringify(pos));
+    if (name === 'desktop') assert.ok(pos.w >= 200 && pos.panel, 'sidebar + now-playing panel on desktop ' + JSON.stringify(pos));
+  });
+  await step(`${name}: touch targets are at least 44px`, async () => {
+    const small = await page.evaluate(() => [...document.querySelectorAll('button, a[href], input, select')].filter((e) => e.offsetParent && !e.closest('#ytbox') && !e.classList.contains('skip')).map((e) => { const r = e.getBoundingClientRect(); return { t: (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 20), w: Math.round(r.width), h: Math.round(r.height) }; }).filter((x) => x.h < 44 || x.w < 44));
+    assert.deepEqual(small, []);
+  });
+  if (name === 'phone') {
+    await step('import an Android backup, then search, favourite and playlists show up', async () => {
+      await page.evaluate(() => { location.hash = '#/library'; }); await page.waitForTimeout(200);
+      await page.locator('button', { hasText: /^\+ / }).first().click();
+      await page.setInputFiles('input[type=file]:not([accept*="audio"])', { name: 'backup.txt', mimeType: 'text/plain', buffer: Buffer.from(LIB) });
+      await page.waitForSelector('text=Never Gonna', { timeout: 5000 });
+      assert.ok(await page.locator('text=Second Song').count());
+    });
+    await step('add a local audio file and it persists across a reload', async () => {
+      await page.evaluate(() => { location.hash = '#/library'; }); await page.waitForTimeout(200);
+      await page.locator('button', { hasText: /^\+ / }).first().click();
+      await page.setInputFiles('input[type=file][accept*="audio"]', { name: 'tone.wav', mimeType: 'audio/wav', buffer: wav });
+      await page.waitForSelector('text=tone', { timeout: 5000 });
+      await page.reload(); await page.evaluate(() => location.hash = '#/library'); await page.waitForSelector('text=tone', { timeout: 5000 });
+      await page.waitForSelector('text=Never Gonna');
+    });
+  }
+  if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}-library.png` });
+  await ctx.close();
+}
+await browser.close(); server.close();
+console.log(failures ? `\n${failures} failed` : '\nall passed'); process.exit(failures ? 1 : 0);
