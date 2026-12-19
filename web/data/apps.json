@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1473,7 +1473,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1493,13 +1493,12 @@
     }
    },
    "shots": [],
-   "version": "0.24.5",
+   "version": "0.25.0",
    "whatsNew": {
-    "he": [
-     "תוקן: לחיצה על האזעקה בווידג'ט או על \"פתח את אפליקציית השעון\" פותחת עכשיו את SmartRing"
-    ],
+    "he": [],
     "en": [
-     "Fixed: tapping the alarm in the widget or \"Open the alarm app\" now opens SmartRing"
+     "NEW: diagnostic log (Settings -> Widget status -> Diagnostic log). Every tick records how late it ran and the phone state (screen, Doze, battery saver); also alarms armed, screen wake-ups, heartbea...",
+     "FIX: an exception while drawing one widget no longer aborts the others or silently kills the tick; it is caught per widget and written to the log."
     ]
    },
    "source": {
