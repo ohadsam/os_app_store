@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.108
+- pdfOS 0.18.0 in the catalog.
+
 ## 1.5.109
 - SoundLikeIt 0.92.0: multi-track remix
 
