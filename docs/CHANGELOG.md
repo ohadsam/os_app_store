@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.109
+- SoundLikeIt 0.92.0: multi-track remix
+
 ## 1.5.108
 - SoundLikeIt web version (new, `web/soundlikeit/`, URL `/soundlikeit/`): an installable PWA of the music app for phone, tablet and computer. One responsive layout: bottom bar on phones, side rail on tablets, sidebar + "now playing" panel on computers; Hebrew RTL first, English equal, light/dark; keyboard shortcuts; the address bar keeps your place (reload/back).
 - It plays YouTube links (embedded player, no search - no key, no server), audio files from the computer (kept on this device in IndexedDB), and imports the Android app's backup file (library, playlists, favourites). No account, no analytics; only YouTube is contacted, and only when a YouTube song plays.
