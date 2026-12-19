@@ -2220,24 +2220,24 @@
      }
     }
    ],
-   "version": "0.16.0",
+   "version": "0.16.1",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Fixed: Hebrew text in converted presentations (and every other PDF the app draws) came out mirrored. It now reads the right way round.",
      "New picture editor (Convert -> Edit a picture): crop to a shape, turn, straighten, brightness, contrast, colour, warmth, sharpness, looks, size, a file-size limit, JPG / PNG / WebP, undo and redo.",
      "The saved picture is redrawn, so its place and date are removed.",
      "New \"Make something\" (Home tile / Convert): picture book, collage and passport photos, address labels, writing practice, word search.",
      "Receipts: photograph a receipt, total/date/shop are read for you; list with a sum and CSV for a spreadsheet.",
-     "QR code on a page or as a print page; Fill by voice in the editor; Easy reading with big letters and the sentence highlighted.",
-     "Viewer: on a narrow screen the toolbar keeps the main buttons; the rest moved to a Shortcuts group in More."
+     "QR code on a page or as a print page; Fill by voice in the editor; Easy reading with big letters and the sentence highlighted."
     ],
     "he": [
+     "תוקן: טקסט בעברית במצגות שהומרו (ובכל PDF אחר שהאפליקציה מציירת) יצא הפוך כמו במראה. עכשיו הוא נקרא נכון.",
      "עורך תמונות חדש (המרה -> עריכת תמונה): חיתוך לצורה, סיבוב, יישור, בהירות, ניגודיות, צבע, חום, חדות, מראה, גודל, הגבלת גודל קובץ, JPG / PNG / WebP, ביטול וחזרה.",
      "התמונה השמורה מצויירת מחדש, ולכן מיקום ותאריך הצילום לא נשמרים בה.",
      "חדש \"ליצור משהו\" (אריח בבית / המרה): ספר תמונות, קולאז' ותמונות פספורט, מדבקות כתובת, תרגול כתיבה, תפזורת.",
      "קבלות: מצלמים קבלה, הסכום התאריך והחנות נקראים לבד; רשימה עם סיכום וקובץ CSV לאקסל.",
-     "קוד QR בדף או כדף להדפסה; מילוי בקול בעורך; קריאה קלה עם אותיות גדולות ומשפט מודגש.",
-     "צפייה: במסך צר סרגל הכלים שומר את הכפתורים העיקריים והשאר עברו לקבוצת קיצורים ב\"עוד\"."
+     "קוד QR בדף או כדף להדפסה; מילוי בקול בעורך; קריאה קלה עם אותיות גדולות ומשפט מודגש."
     ]
    },
    "source": {
