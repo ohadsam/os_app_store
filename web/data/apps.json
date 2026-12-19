@@ -1495,10 +1495,13 @@
    "shots": [],
    "version": "0.25.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "נוסף יומן אבחון: הגדרות ← מצב הווידג'ט ← יומן אבחון, עם הצגה, העתקה ושיתוף, כדי להבין למה השעון לפעמים לא מתעדכן",
+     "תקלה בציור של ווידג'ט אחד כבר לא עוצרת את האחרים"
+    ],
     "en": [
-     "NEW: diagnostic log (Settings -> Widget status -> Diagnostic log). Every tick records how late it ran and the phone state (screen, Doze, battery saver); also alarms armed, screen wake-ups, heartbea...",
-     "FIX: an exception while drawing one widget no longer aborts the others or silently kills the tick; it is caught per widget and written to the log."
+     "Added a diagnostic log: Settings, Widget status, Diagnostic log, with show, copy and share, to find out why the clock sometimes does not update",
+     "A failure drawing one widget no longer stops the others"
     ]
    },
    "source": {
