@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.106
+- pdfOS 0.16.2 in the catalog.
+
 ## 1.5.105
 - pdfOS 0.16.1 in the catalog.
 
