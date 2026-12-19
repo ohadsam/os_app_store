@@ -2220,24 +2220,24 @@
      }
     }
    ],
-   "version": "0.16.2",
+   "version": "0.17.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "New \"My shortcuts\" box on the home screen: small buttons for the actions you pick. Add, remove and reorder them, and hide or show the box.",
      "Black-out now has shapes: rectangle, rounded rectangle or ellipse, in black, white, grey or a colour - on PDFs and on pictures.",
      "After placing a cover-up you can change its shape and colour and drag its corner to resize it.",
      "Fixed: Hebrew text in converted presentations (and every other PDF the app draws) came out mirrored. It now reads the right way round.",
      "New picture editor (Convert -> Edit a picture): crop to a shape, turn, straighten, brightness, contrast, colour, warmth, sharpness, looks, size, a file-size limit, JPG / PNG / WebP, undo and redo.",
-     "The saved picture is redrawn, so its place and date are removed.",
-     "New \"Make something\" (Home tile / Convert): picture book, collage and passport photos, address labels, writing practice, word search."
+     "The saved picture is redrawn, so its place and date are removed."
     ],
     "he": [
+     "תיבת \"הקיצורים שלי\" חדשה במסך הבית: לחצנים קטנים לפעולות שבחרתם. אפשר להוסיף, להסיר ולסדר מחדש, ולהסתיר או להציג את התיבה.",
      "בהשחרה יש עכשיו צורות: מלבן, מלבן מעוגל או אליפסה, בשחור, לבן, אפור או צבע - גם ב-PDF וגם בתמונות.",
      "אחרי שמניחים כיסוי אפשר לשנות את הצורה והצבע שלו ולגרור את הפינה כדי לשנות גודל.",
      "תוקן: טקסט בעברית במצגות שהומרו (ובכל PDF אחר שהאפליקציה מציירת) יצא הפוך כמו במראה. עכשיו הוא נקרא נכון.",
      "עורך תמונות חדש (המרה -> עריכת תמונה): חיתוך לצורה, סיבוב, יישור, בהירות, ניגודיות, צבע, חום, חדות, מראה, גודל, הגבלת גודל קובץ, JPG / PNG / WebP, ביטול וחזרה.",
-     "התמונה השמורה מצויירת מחדש, ולכן מיקום ותאריך הצילום לא נשמרים בה.",
-     "חדש \"ליצור משהו\" (אריח בבית / המרה): ספר תמונות, קולאז' ותמונות פספורט, מדבקות כתובת, תרגול כתיבה, תפזורת."
+     "התמונה השמורה מצויירת מחדש, ולכן מיקום ותאריך הצילום לא נשמרים בה."
     ]
    },
    "source": {
