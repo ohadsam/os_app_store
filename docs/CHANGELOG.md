@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.111
+- SoundLikeIt 0.93.0: advanced editing tools
+
 ## 1.5.110
 - pdfOS 0.20.0 in the catalog.
 
