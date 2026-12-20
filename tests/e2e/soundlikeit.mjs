@@ -3,13 +3,13 @@ import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 import { serve } from '../../scripts/serve.mjs';
 
-const server = await serve('web', 0), base = `http://localhost:${server.address().port}/soundlikeit/`;
+const server = process.env.BASE_URL ? null : await serve('web', 0), base = process.env.BASE_URL || `http://localhost:${server.address().port}/soundlikeit/`;
 const browser = await chromium.launch();
 let failures = 0;
 const step = async (name, fn) => { try { await fn(); console.log('✓', name); } catch (e) { failures++; console.error('✗', name, '\n  ', e.message.split('\n').slice(0, 10).join(' / ')); } };
 const LIB = ['OSMLIB|1', 'S|dQw4w9WgXcQ|Never|Rick|Never Gonna|213|1|2|3|1|x', 'S|aaaaaaaaaaa|Second|Band|Second Song|180|1|0|0|0|x', 'P|p1|Road|5|a|b|dQw4w9WgXcQ,aaaaaaaaaaa'].join('\n');
 // a tiny silent WAV the "add audio files" picker can load
-const wav = (() => { const n = 8000, b = Buffer.alloc(44 + n * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(8000, 24); b.writeUInt32LE(16000, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40); return b; })();
+const wav = (() => { const n = 16000, b = Buffer.alloc(44 + n * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(8000, 24); b.writeUInt32LE(16000, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40); for (let i = 0; i < n; i++) b.writeInt16LE(Math.round(12000 * Math.sin(2 * Math.PI * 440 * i / 8000)), 44 + i * 2); return b; })();
 
 for (const [name, w, h] of [['phone', 390, 800], ['tablet', 820, 1100], ['desktop', 1440, 900]]) {
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, locale: 'he-IL', serviceWorkers: 'block' });
@@ -48,8 +48,31 @@ for (const [name, w, h] of [['phone', 390, 800], ['tablet', 820, 1100], ['deskto
       await page.waitForSelector('text=Never Gonna');
     });
   }
+  await step(`${name}: the editor opens a file, cuts, undoes, applies effects, saves to the library`, async () => {
+    await page.evaluate(() => { location.hash = '#/library'; }); await page.waitForTimeout(200);
+    const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.locator('button', { hasText: '✂' }).first().click()]);
+    await chooser.setFiles({ name: 'beep.wav', mimeType: 'audio/wav', buffer: wav });
+    await page.waitForSelector('dialog.editor[open] canvas', { timeout: 8000 });
+    const status = () => page.locator('.edstatus').innerText();
+    assert.match(await status(), /0:02/);
+    assert.ok(await page.evaluate(() => { const d = document.querySelector('dialog.editor'); return d.scrollWidth <= d.clientWidth + 1; }), 'editor overflows sideways');
+    const box = await page.locator('canvas.wave').boundingBox();
+    await page.mouse.move(box.x + box.width * 0.25, box.y + 40); await page.mouse.down(); await page.mouse.move(box.x + box.width * 0.5, box.y + 40, { steps: 5 }); await page.mouse.up();
+    assert.match(await status(), /\(0\.[45]\d? s\)|\(0\.[45] s\)|\([01]\.?\d* s\)/);
+    await page.locator('.toolrow', { hasText: /חתוך|^Cut/ }).first().locator('button').click();
+    await page.waitForFunction(() => /0:01/.test(document.querySelector('.edstatus').textContent));
+    await page.locator('button[aria-label]').filter({ has: page.locator('xpath=.') }).first(); // keep locator API warm
+    await page.click('.edtop button:nth-of-type(2)'); // undo
+    await page.waitForFunction(() => /0:02/.test(document.querySelector('.edstatus').textContent));
+    for (const label of [/הפוך \(הפוך|^Reverse/, /הד$|^Echo/, /הדהוד|^Reverb/, /^עוצמה$|^Volume/]) { await page.locator('details.edgroup').evaluateAll((ds) => ds.forEach((d) => { d.open = true; })); await page.locator('.toolrow', { has: page.locator('b', { hasText: label }) }).first().locator('button').click(); await page.waitForTimeout(250); }
+    assert.ok(await page.evaluate(() => /0:0[2-9]|0:1/.test(document.querySelector('.edstatus').textContent)));
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}-editor.png` });
+    await page.click('.edtop button.primary'); await page.waitForSelector('#toast.show');
+    page.once('dialog', (d) => d.accept()); await page.click('.edtop button:first-child'); await page.waitForSelector('dialog.editor', { state: 'detached' });
+    await page.waitForSelector('text=/beep/');
+  });
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}-library.png` });
   await ctx.close();
 }
-await browser.close(); server.close();
+await browser.close(); server?.close();
 console.log(failures ? `\n${failures} failed` : '\nall passed'); process.exit(failures ? 1 : 0);

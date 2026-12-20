@@ -3,6 +3,7 @@ import { makeT } from './i18n.js';
 import { db, prefs } from './store.js';
 import { parseYouTubeId, parseBackup, exportJson, searchSongs, fmtTime } from './parse.js';
 import { Player } from './player.js';
+import { openEditor, decodeBlob } from './editor.js';
 
 const S = { songs: [], playlists: [], route: { name: 'home', arg: '' }, q: '', more: 300, lang: prefs.get('lang', null) || (/^(he|iw)/i.test(navigator.language) ? 'he' : 'en'), theme: prefs.get('theme', 'auto'), installEvent: null };
 const t = makeT(() => S.lang);
@@ -78,6 +79,7 @@ function songMenu(s, plId) {
   const body = h('div', { class: 'col' },
     h('p', { class: 'sname', text: s.title }),
     h('button', { class: 'btn', text: t('add_to_pl'), onclick: (e) => { e.target.closest('dialog').close(); pickPlaylist(s); } }),
+    s.local ? h('button', { class: 'btn', text: t('edit_btn'), onclick: (e) => { e.target.closest('dialog').close(); editSong(s); } }) : null,
     h('button', { class: 'btn', text: t('rename'), onclick: (e) => { e.target.closest('dialog').close(); renameSong(s); } }),
     plId ? h('button', { class: 'btn', text: t('remove') + ' (' + t('playlists') + ')', onclick: async (e) => { const p = S.playlists.find((x) => x.id === plId); p.ids = p.ids.filter((x) => x !== s.videoId && x !== s.id); await db.put('playlists', p); e.target.closest('dialog').close(); render(); } }) : null,
     h('button', { class: 'btn danger', text: t('del'), onclick: async (e) => { await db.del('songs', s.id); await db.del('blobs', s.id); S.songs = S.songs.filter((x) => x.id !== s.id); e.target.closest('dialog').close(); render(); } }));
@@ -114,7 +116,7 @@ function renderMain() {
   } else if (r.name === 'library') {
     const list = searchSongs(S.songs, S.q).sort((a, b) => (b.added || 0) - (a.added || 0));
     const search = h('input', { class: 'input', type: 'search', value: S.q, placeholder: t('search'), 'aria-label': t('search'), oninput: (e) => { S.q = e.target.value; S.more = 300; const pos = e.target.selectionStart; renderMain(); const n = $('#main input[type=search]'); n.focus(); n.setSelectionRange(pos, pos); } });
-    view = h('div', { class: 'view' }, h('div', { class: 'bar' }, h('h1', { text: t('library') }), h('button', { class: 'btn primary', text: '+ ' + t('add'), onclick: addDialog })), search,
+    view = h('div', { class: 'view' }, h('div', { class: 'bar' }, h('h1', { text: t('library') }), h('div', { class: 'row' }, h('button', { class: 'btn', text: t('edit_file'), onclick: editFilePicker }), h('button', { class: 'btn primary', text: '+ ' + t('add'), onclick: addDialog }))), search,
       S.songs.length ? (list.length ? h('div', { class: 'list' }, list.slice(0, S.more).map((s, i) => songRow(s, list, i)), list.length > S.more ? h('button', { class: 'btn', text: '… ' + (list.length - S.more), onclick: () => { S.more += 300; renderMain(); } }) : null) : h('p', { class: 'hint', text: t('empty_q') })) : emptyBox(t('empty_lib')));
   } else if (r.name === 'playlists') {
     view = h('div', { class: 'view' }, h('div', { class: 'bar' }, h('h1', { text: t('playlists') }), h('button', { class: 'btn primary', text: '+ ' + t('new_pl'), onclick: () => newPlaylist() })),
@@ -200,6 +202,23 @@ async function addLink(text) {
   const id = parseYouTubeId(text); if (!id) { toast(t('bad_link')); return false; }
   if (!byId('yt:' + id)) { const s = { id: 'yt:' + id, videoId: id, title: 'YouTube ' + id, artist: '', dur: 0, added: Date.now(), plays: 0, fav: false, lastPlayed: 0 }; S.songs.push(s); await saveSong(s); }
   toast(t('added')); render(); go('library'); return true;
+}
+async function saveLocalBlob(title, blob, dur) {
+  const id = 'local:' + (crypto.randomUUID ? crypto.randomUUID() : Date.now() + '-e');
+  const s = { id, videoId: id, local: true, title, artist: '', dur: Math.round(dur || 0), added: Date.now(), plays: 0, fav: false, lastPlayed: 0 };
+  await db.put('blobs', blob, id); await saveSong(s); S.songs.push(s); render();
+}
+async function openInEditor(blob, title) {
+  toast(t('edit_loading'));
+  let sound; try { sound = await decodeBlob(blob); } catch { toast(t('edit_fail')); return; }
+  const locals = S.songs.filter((x) => x.local);
+  openEditor({ t, title, sound, songs: locals.map((x) => ({ id: x.id, title: x.title })), toast, onPlayStart: () => { if (player.playing) player.toggle(); },
+    loadSong: async (id) => decodeBlob(await db.get('blobs', id)), onSave: saveLocalBlob });
+}
+async function editSong(s) { const blob = await db.get('blobs', s.id); if (!blob) { toast(t('edit_fail')); return; } openInEditor(blob, s.title); }
+function editFilePicker() {
+  const inp = h('input', { type: 'file', accept: 'audio/*,video/*,.mp3,.m4a,.aac,.wav,.ogg,.opus,.flac,.mp4,.webm,.mkv,.mov', class: 'hidden', onchange: (e) => { const f = e.target.files[0]; inp.remove(); if (f) openInEditor(f, f.name.replace(/\.[^.]+$/, '')); } });
+  document.body.append(inp); inp.click();
 }
 async function addFiles(files) {
   let n = 0;
