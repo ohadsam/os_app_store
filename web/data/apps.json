@@ -1495,9 +1495,13 @@
    "shots": [],
    "version": "0.26.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "זמני הדלקת נרות וצאת השבת / החג מוצגים יחד מיום חמישי ועד סוף השבת עצמה",
+     "זמני הצום מוצגים כבר ביום שלפני וגם ביום הצום"
+    ],
     "en": [
-     "CHANGE: the Shabbat / holiday / fast times row now shows both times for the whole period. Shabbat and holidays: candle lighting and the end (Shabbat ends / holiday ends / fast ends) appear on the d..."
+     "Candle lighting and Shabbat / holiday end are shown together from Thursday through Shabbat itself",
+     "Fast times appear the day before as well as on the fast day"
     ]
    },
    "source": {
