@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1473,7 +1473,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1493,15 +1493,11 @@
     }
    },
    "shots": [],
-   "version": "0.25.0",
+   "version": "0.26.0",
    "whatsNew": {
-    "he": [
-     "נוסף יומן אבחון: הגדרות ← מצב הווידג'ט ← יומן אבחון, עם הצגה, העתקה ושיתוף, כדי להבין למה השעון לפעמים לא מתעדכן",
-     "תקלה בציור של ווידג'ט אחד כבר לא עוצרת את האחרים"
-    ],
+    "he": [],
     "en": [
-     "Added a diagnostic log: Settings, Widget status, Diagnostic log, with show, copy and share, to find out why the clock sometimes does not update",
-     "A failure drawing one widget no longer stops the others"
+     "CHANGE: the Shabbat / holiday / fast times row now shows both times for the whole period. Shabbat and holidays: candle lighting and the end (Shabbat ends / holiday ends / fast ends) appear on the d..."
     ]
    },
    "source": {
