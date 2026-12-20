@@ -1493,15 +1493,12 @@
     }
    },
    "shots": [],
-   "version": "0.26.0",
+   "version": "0.27.0",
    "whatsNew": {
-    "he": [
-     "זמני הדלקת נרות וצאת השבת / החג מוצגים יחד מיום חמישי ועד סוף השבת עצמה",
-     "זמני הצום מוצגים כבר ביום שלפני וגם ביום הצום"
-    ],
+    "he": [],
     "en": [
-     "Candle lighting and Shabbat / holiday end are shown together from Thursday through Shabbat itself",
-     "Fast times appear the day before as well as on the fast day"
+     "NEW: the \"Date and holidays\" card in the app shows candle lighting, end of Shabbat / holiday and fast times (same lines as the widget row).",
+     "NEW: day browser. Tapping that card opens a browser: previous / next day and week, \"Today\", and a date picker; for the chosen day it shows the dates, holidays, weekly portion, Omer, Shabbat / holid..."
     ]
    },
    "source": {
