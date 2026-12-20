@@ -1495,10 +1495,13 @@
    "shots": [],
    "version": "0.27.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "בכרטיס \"תאריך וחגים\" באפליקציה מופיעים גם זמני הדלקת נרות, צאת השבת והחג וזמני הצום",
+     "לחיצה על הכרטיס פותחת דפדוף בין ימים: יום / שבוע קודם ואחרי, בחירת תאריך, והזמנים, החגים והאירועים של אותו יום ושל הימים הבאים"
+    ],
     "en": [
-     "NEW: the \"Date and holidays\" card in the app shows candle lighting, end of Shabbat / holiday and fast times (same lines as the widget row).",
-     "NEW: day browser. Tapping that card opens a browser: previous / next day and week, \"Today\", and a date picker; for the chosen day it shows the dates, holidays, weekly portion, Omer, Shabbat / holid..."
+     "The Date and holidays card in the app now shows candle lighting, end of Shabbat / holiday and fast times",
+     "Tapping the card opens a day browser: previous / next day or week, a date picker, and the times, holidays and events of that day and the days after it"
     ]
    },
    "source": {
