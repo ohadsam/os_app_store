@@ -796,7 +796,7 @@
     "free"
    ],
    "released": "2026-03-17",
-   "updated": "2026-12-15",
+   "updated": "2026-12-20",
    "color": "#a16207",
    "icon": "art/icons/kodesh.png",
    "links": {
@@ -821,15 +821,11 @@
      }
     }
    ],
-   "version": "5.151",
+   "version": "5.152",
    "status": "stable",
    "whatsNew": {
-    "he": [
-     "מראה חדש: לוגו מאויר, מסך טעינה מונפש ואייקון מאויר לכל לשונית."
-    ],
-    "en": [
-     "A new look: an illustrated logo, an animated loading screen and an illustrated icon for every tab."
-    ]
+    "he": [],
+    "en": []
    },
    "source": {
     "repo": "kodesh-app",
