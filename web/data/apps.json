@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.19.0",
+   "version": "0.20.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "New Design studio: build cards, posters and stories from layers (pictures, text, shapes, stickers) with see-through, blend modes, order, lock and hide.",
+     "Start from a template or a blank page; undo; save as picture or PDF, or save the project and open it later.",
+     "Found in Convert -> Pictures and in search.",
      "Picture editor: new Draw tab (pen, marker, line, arrow, rectangle, ellipse) and tidier tabs. Text and blur are next to it.",
      "New Photo mosaic: one background picture built from many small pictures, with colour matching, variety and a clear preview; save as a picture or a print PDF.",
-     "The Convert screen now has a Pictures section with all picture tools.",
-     "Picture editor: blur or pixelate a part, add text and stickers, remove a small object, cut out a plain background (saved as PNG) and flatten a photographed page.",
-     "Adding a picture in the page editor now offers to edit it first.",
-     "PDF: take pictures out of a file or replace one, straighten crooked scans, trim margins by itself, interleave front and back scans, split at bookmarks or blank pages."
+     "The Convert screen now has a Pictures section with all picture tools."
     ],
     "he": [
+     "סטודיו עיצוב חדש: כרטיסים, כרזות וסטורי משכבות (תמונות, טקסט, צורות, מדבקות) עם שקיפות, מיזוג, סדר, נעילה והסתרה.",
+     "מתחילים מתבנית או מדף ריק; ביטול פעולה; שמירה כתמונה או PDF, או שמירת פרויקט ופתיחה מאוחר יותר.",
+     "נמצא ב'המרה' ← תמונות וגם בחיפוש.",
      "עורך התמונות: לשונית שרטוט חדשה (עט, מרקר, קו, חץ, מלבן, אליפסה) ולשוניות מסודרות. טקסט וטשטוש לידה.",
      "מוזאיק תמונות חדש: תמונת רקע אחת מורכבת מהרבה תמונות קטנות, עם התאמת צבע, גיוון ותצוגה ברורה. שמירה כתמונה או כ-PDF להדפסה.",
-     "במסך ההמרה יש עכשיו אזור תמונות עם כל כלי התמונות.",
-     "עורך התמונות: טשטוש או פיקסול של חלק, הוספת טקסט ומדבקות, הסרת פריט קטן, הסרת רקע אחיד (נשמר כ-PNG) ויישור דף שצולם.",
-     "הוספת תמונה בעורך העמודים מציעה עכשיו לערוך אותה קודם.",
-     "PDF: הוצאת תמונות מקובץ או החלפת תמונה, יישור סריקות עקומות, חיתוך שוליים אוטומטי, שילוב חזית וגב, וחלוקה לפי סימניות או עמודים ריקים."
+     "במסך ההמרה יש עכשיו אזור תמונות עם כל כלי התמונות."
     ]
    },
    "source": {

@@ -1,6 +1,9 @@
 # Changelog
 
 ## 1.5.110
+- pdfOS 0.20.0 in the catalog.
+
+## 1.5.110
 - SoundLikeIt web 1.1.0: a song editor in the browser (phone, tablet, computer). Open it from "Edit a file" in the library (audio OR a video file: it edits the video's sound track) or from the menu of a song you added from your computer. Waveform with drag-to-select, zoom, preview of the selection, undo/redo (15 steps). Tools: cut, keep selection, mute, insert silence, reverse, duplicate (loop); volume, fade in/out, make-as-loud-as-is-safe; speed (like a record), tempo (same pitch), pitch; echo, reverb, bass/treble, compressor; remove silences, trim silence at the ends, mono, swap channels; remix: mix another song over this one, insert a song at the cursor, add a song at the end. Saves to the library or downloads as WAV.
 - All the audio math is in `web/soundlikeit/js/dsp.js` (pure, no browser): `tests/unit/soundlikeit-dsp.test.js` (6 tests: lengths, reverse, silence finding, speed/tempo/pitch change the right thing, echo/reverb tails, EQ and compressor levels, WAV bytes). The screen is `editor.js`; `tests/e2e/soundlikeit.mjs` opens a file, selects, cuts, undoes, applies four effects and saves, at phone/tablet/desktop widths.
 - GitHub Pages was checked live (store, `/soundlikeit/`, its worker and icons answer 200) and the e2e test also runs against the live URL (`BASE_URL=...`).
