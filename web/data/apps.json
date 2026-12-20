@@ -1493,15 +1493,12 @@
     }
    },
    "shots": [],
-   "version": "0.27.0",
+   "version": "0.27.1",
    "whatsNew": {
-    "he": [
-     "בכרטיס \"תאריך וחגים\" באפליקציה מופיעים גם זמני הדלקת נרות, צאת השבת והחג וזמני הצום",
-     "לחיצה על הכרטיס פותחת דפדוף בין ימים: יום / שבוע קודם ואחרי, בחירת תאריך, והזמנים, החגים והאירועים של אותו יום ושל הימים הבאים"
-    ],
+    "he": [],
     "en": [
-     "The Date and holidays card in the app now shows candle lighting, end of Shabbat / holiday and fast times",
-     "Tapping the card opens a day browser: previous / next day or week, a date picker, and the times, holidays and events of that day and the days after it"
+     "FIX: fast times now follow the Israeli calendar convention the owner expects: the fast starts at dawn = sunrise minus 72 minutes (was the sun 16.1 degrees below the horizon, 6 minutes earlier in Pe...",
+     "VALIDATION: new ZmanimReferenceTest compares our offline sunrise, sunset, dawn (16.1 degrees) and nightfall (8.5 degrees) with Hebcal's zmanim API for 7 places (Petah Tikva, Jerusalem, Eilat, Haifa..."
     ]
    },
    "source": {
