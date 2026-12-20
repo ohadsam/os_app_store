@@ -1495,10 +1495,13 @@
    "shots": [],
    "version": "0.27.1",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון זמני הצום: תחילה 72 דקות לפני הזריחה וסיום 19 דקות אחרי השקיעה (פתח תקווה: 5:24 – 16:58)",
+     "נבדקו חישובי זריחה, שקיעה, דמדומים וצאת הכוכבים מול Hebcal בכמה ערים"
+    ],
     "en": [
-     "FIX: fast times now follow the Israeli calendar convention the owner expects: the fast starts at dawn = sunrise minus 72 minutes (was the sun 16.1 degrees below the horizon, 6 minutes earlier in Pe...",
-     "VALIDATION: new ZmanimReferenceTest compares our offline sunrise, sunset, dawn (16.1 degrees) and nightfall (8.5 degrees) with Hebcal's zmanim API for 7 places (Petah Tikva, Jerusalem, Eilat, Haifa..."
+     "Fast times fixed: start 72 min before sunrise, end 19 min after sunset (Petah Tikva: 5:24 – 16:58)",
+     "Sun, dawn and nightfall maths checked against Hebcal for several cities"
     ]
    },
    "source": {
