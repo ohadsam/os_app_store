@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.117
+- SoundLikeIt 0.95.0: More list fix, background update check, films in the Studio, widget Continue
+
 ## 1.5.116
 - pdfOS 0.26.0 in the catalog.
 
