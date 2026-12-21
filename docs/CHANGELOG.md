@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.114
+- pdfOS 0.24.0 in the catalog.
+
 ## 1.5.113
 - pdfOS 0.23.0 in the catalog.
 
