@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.22.0",
+   "version": "0.23.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Editor: new Line up button puts a text, signature or picture at a side or the middle of the page.",
      "Picture editor: Auto improve button and an advanced Levels and colours part (black/white point, midtones, shadows, highlights, hue).",
      "PDF table to a real Excel file (.xlsx): one sheet per page, numbers stay numbers.",
      "Convert now reads RTF and ODT files, and can convert many files at once (one PDF each, in one zip).",
      "All new tools are in search.",
-     "New Design studio: build cards, posters and stories from layers (pictures, text, shapes, stickers) with see-through, blend modes, order, lock and hide.",
-     "Start from a template or a blank page; undo; save as picture or PDF, or save the project and open it later."
+     "New Design studio: build cards, posters and stories from layers (pictures, text, shapes, stickers) with see-through, blend modes, order, lock and hide."
     ],
     "he": [
+     "עורך: כפתור יישור בדף חדש מציב טקסט, חתימה או תמונה בצד או באמצע הדף.",
      "עורך התמונות: כפתור שיפור אוטומטי וחלק מתקדם של רמות וצבעים (נקודת שחור/לבן, גוונים בינוניים, צללים, אורות, גוון).",
      "טבלה מ-PDF לקובץ Excel אמיתי (xlsx): גיליון לכל עמוד, מספרים נשארים מספרים.",
      "ההמרה קוראת עכשיו גם קבצי RTF ו-ODT, ואפשר להמיר הרבה קבצים בבת אחת (PDF לכל קובץ, בקובץ zip אחד).",
      "כל הכלים החדשים בחיפוש.",
-     "סטודיו עיצוב חדש: כרטיסים, כרזות וסטורי משכבות (תמונות, טקסט, צורות, מדבקות) עם שקיפות, מיזוג, סדר, נעילה והסתרה.",
-     "מתחילים מתבנית או מדף ריק; ביטול פעולה; שמירה כתמונה או PDF, או שמירת פרויקט ופתיחה מאוחר יותר."
+     "סטודיו עיצוב חדש: כרטיסים, כרזות וסטורי משכבות (תמונות, טקסט, צורות, מדבקות) עם שקיפות, מיזוג, סדר, נעילה והסתרה."
     ]
    },
    "source": {
