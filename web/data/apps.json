@@ -2218,24 +2218,24 @@
      }
     }
    ],
-   "version": "0.24.0",
+   "version": "0.25.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Picture editor: tone curve (five sliders and a live curve) and an automatic Heal brush that covers a spot with a matching nearby area.",
      "Picture editor: new Clone brush in the Fix tab to cover a spot with a copy of another part of the picture.",
      "Editor: new Line up button puts a text, signature or picture at a side or the middle of the page.",
      "Picture editor: Auto improve button and an advanced Levels and colours part (black/white point, midtones, shadows, highlights, hue).",
      "PDF table to a real Excel file (.xlsx): one sheet per page, numbers stay numbers.",
-     "Convert now reads RTF and ODT files, and can convert many files at once (one PDF each, in one zip).",
-     "All new tools are in search."
+     "Convert now reads RTF and ODT files, and can convert many files at once (one PDF each, in one zip)."
     ],
     "he": [
+     "עורך התמונות: עקומת גוונים (חמישה סליידרים ועקומה חיה) ומברשת ריפוי אוטומטית שמכסה כתם באזור דומה מהסביבה.",
      "עורך התמונות: מברשת שכפול חדשה בלשונית תיקון, מכסה אזור בעותק של חלק אחר בתמונה.",
      "עורך: כפתור יישור בדף חדש מציב טקסט, חתימה או תמונה בצד או באמצע הדף.",
      "עורך התמונות: כפתור שיפור אוטומטי וחלק מתקדם של רמות וצבעים (נקודת שחור/לבן, גוונים בינוניים, צללים, אורות, גוון).",
      "טבלה מ-PDF לקובץ Excel אמיתי (xlsx): גיליון לכל עמוד, מספרים נשארים מספרים.",
-     "ההמרה קוראת עכשיו גם קבצי RTF ו-ODT, ואפשר להמיר הרבה קבצים בבת אחת (PDF לכל קובץ, בקובץ zip אחד).",
-     "כל הכלים החדשים בחיפוש."
+     "ההמרה קוראת עכשיו גם קבצי RTF ו-ODT, ואפשר להמיר הרבה קבצים בבת אחת (PDF לכל קובץ, בקובץ zip אחד)."
     ]
    },
    "source": {
