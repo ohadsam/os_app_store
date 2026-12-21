@@ -76,6 +76,20 @@ for (const [name, w, h] of [['phone', 390, 800], ['tablet', 820, 1100], ['deskto
     assert.match(await page.evaluate(() => location.hash), /^#\/studio$/);
     await page.waitForSelector('text=/beep/');
   });
+  await step(`${name}: the multi-track mix adds a file twice on two tracks, splits, moves, mutes and saves`, async () => {
+    await page.evaluate(() => { location.hash = '#/studio/mix'; }); await page.waitForSelector('.mixer .mxlane', { timeout: 5000 });
+    const addFile = async () => { const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.locator('.mixer .edbar button').nth(3).click()]); await chooser.setFiles({ name: 'beep.wav', mimeType: 'audio/wav', buffer: wav }); };
+    await addFile(); await page.waitForSelector('.mxclip', { timeout: 8000 });
+    await page.locator('.mixer .edbar button').nth(1).click(); assert.equal(await page.locator('.mxlane').count(), 2);
+    await addFile(); await page.waitForFunction(() => document.querySelectorAll('.mxclip').length === 2);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'mix overflows sideways');
+    await page.locator('.mxclip').first().click(); await page.waitForSelector('.mxpanel .mxfields');
+    await page.locator('.mxpanel button', { hasText: /✂/ }).click(); await page.waitForFunction(() => document.querySelectorAll('.mxclip').length === 3);
+    await page.locator('.mxhead button', { hasText: /^M$/ }).first().click();
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}-mix.png` });
+    await page.click('.mixer .edtop button.primary'); await page.waitForSelector('#toast.show');
+    await page.click('.mixer .edtop button:first-child'); await page.waitForSelector('.mixer', { state: 'detached' });
+  });
   if (name === 'phone') await step('a song menu has one Go-to-the-studio button that opens that song in the studio', async () => {
     await page.evaluate(() => { location.hash = '#/library'; }); await page.waitForTimeout(250);
     await page.locator('.row.song', { hasText: 'beep' }).first().locator('button[aria-label^="⋯"]').click();

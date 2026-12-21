@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.118
+- SoundLikeIt web 1.3.0 (request 32): the **multi-track mix** in the Studio (`#/studio/mix`, button "Multi-track mix"): up to 6 tracks and 24 clips, add songs from the library or any audio/video file, drag a clip in time (or arrow keys), trim, split, per-clip and per-track volume, fades, mute/solo, undo/redo, preview, save to the library or download WAV. Pure model `js/mix.js` (6 unit tests), screen `js/mixer.js`, e2e step at 3 screen sizes, worker cache 1.3.0. Limits: the mix is rendered in the browser (about 20 clips of a few minutes is fine); no live waveform on the clips.
+
 ## 1.5.117
 - SoundLikeIt 0.95.0: More list fix, background update check, films in the Studio, widget Continue
 

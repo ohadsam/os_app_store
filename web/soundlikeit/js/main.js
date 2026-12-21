@@ -4,6 +4,7 @@ import { db, prefs } from './store.js';
 import { parseYouTubeId, parseBackup, exportJson, searchSongs, fmtTime } from './parse.js';
 import { Player } from './player.js';
 import { openEditor, decodeBlob } from './editor.js';
+import { openMixer } from './mixer.js';
 
 const S = { songs: [], playlists: [], route: { name: 'home', arg: '' }, q: '', more: 300, lang: prefs.get('lang', null) || (/^(he|iw)/i.test(navigator.language) ? 'he' : 'en'), theme: prefs.get('theme', 'auto'), installEvent: null };
 const t = makeT(() => S.lang);
@@ -211,6 +212,8 @@ async function saveLocalBlob(title, blob, dur) {
   await db.put('blobs', blob, id); await saveSong(s); S.songs.push(s); render();
 }
 async function mountStudio(host, arg) {
+  if (arg === 'mix') { const locals = S.songs.filter((x) => x.local); openMixer({ t, host, songs: locals.map((x) => ({ id: x.id, title: x.title })), toast, onPlayStart: () => { if (player.playing) player.toggle(); },
+    loadSong: async (id) => decodeBlob(await db.get('blobs', id)), decodeFile: decodeBlob, onSave: saveLocalBlob, onClose: () => go('studio') }); return; }
   host.append(h('p', { class: 'hint', text: t('edit_loading') }));
   let blob = null, title = '';
   if (arg === 'file') { blob = S.studioFile; title = blob ? blob.name.replace(/\.[^.]+$/, '') : ''; }
@@ -229,7 +232,7 @@ function studioFilePicker() {
 function studioHub() {
   const locals = S.songs.filter((x) => x.local).sort((a, b) => (b.added || 0) - (a.added || 0));
   return h('div', { class: 'view' }, h('h1', { text: '🎚 ' + t('studio') }), h('p', { class: 'hint', text: t('studio_sub') }),
-    h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', text: t('edit_file'), onclick: studioFilePicker })),
+    h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', text: t('edit_file'), onclick: studioFilePicker }), h('button', { class: 'btn', text: t('mix_open'), onclick: () => go('studio', 'mix') })),
     h('section', { class: 'sec' }, h('h2', { text: t('studio_songs') }),
       locals.length ? h('div', { class: 'list' }, locals.map((s) => h('div', { class: 'row song' }, h('div', { class: 'songmain' }, cover(s), h('span', { class: 'st' }, h('span', { class: 'sname', text: s.title }), h('span', { class: 'sartist', text: s.dur ? fmtTime(s.dur) : t('local') }))), h('button', { class: 'btn', text: t('edit_btn'), 'aria-label': t('edit_btn') + ': ' + s.title, onclick: () => go('studio', s.id) }))))
         : h('p', { class: 'hint', text: t('studio_none') })),
