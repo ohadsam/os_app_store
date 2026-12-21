@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.112
+- pdfOS 0.22.0 in the catalog.
+
 ## 1.5.113
 - SoundLikeIt 0.94.0: Studio wing
 
