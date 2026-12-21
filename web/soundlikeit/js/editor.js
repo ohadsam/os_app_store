@@ -55,7 +55,9 @@ export function openEditor(opts) {
   let snd = opts.sound, sel = { s: 0, e: 0 }, view = { start: 0, span: D.frames(snd) }, past = [], future = [], dirty = false, busy = false;
   let ctx = null, src = null, playFrom = 0, playT0 = 0, playEnd = 0, raf = 0;
 
-  const dlg = h('dialog', { class: 'dlg editor', 'aria-label': t('ed_title') });
+  const inline = !!opts.host; // inline: drawn into the Studio page; otherwise a full-screen dialog
+  const dlg = inline ? h('div', { class: 'editor inline', role: 'region', 'aria-label': t('ed_title') }) : h('dialog', { class: 'dlg editor', 'aria-label': t('ed_title') });
+  const isOpen = () => (inline ? dlg.isConnected : dlg.open);
   const canvas = h('canvas', { class: 'wave', role: 'img', 'aria-label': t('ed_wave'), tabindex: '0' });
   const status = h('p', { class: 'edstatus', 'aria-live': 'polite' });
   const scroll = h('input', { type: 'range', min: 0, max: 1000, value: 0, class: 'edscroll', 'aria-label': t('ed_scroll'), oninput: () => { const room = Math.max(0, D.frames(snd) - view.span); view.start = Math.round(room * scroll.value / 1000); draw(); } });
@@ -77,8 +79,8 @@ export function openEditor(opts) {
     if (playFrame != null) { g.strokeStyle = '#e53935'; g.beginPath(); g.moveTo(f2x(playFrame), 0); g.lineTo(f2x(playFrame), hgt); g.stroke(); }
     g.lineWidth = 1;
     const room = Math.max(0, D.frames(snd) - view.span); scroll.disabled = room <= 0; scroll.value = room ? Math.round(view.start / room * 1000) : 0;
-    const n = D.frames(snd), r = D.seconds(snd);
-    status.textContent = `${fmtTime(r)} · ${snd.ch.length === 1 ? t('ed_monolbl') : t('ed_stereolbl')} · ${Math.round(snd.rate / 100) / 10} kHz · ` + (sel.e > sel.s ? `${t('ed_sel')} ${fmtTime(sel.s / snd.rate)}–${fmtTime(sel.e / snd.rate)} (${(Math.round((sel.e - sel.s) / snd.rate * 10) / 10)} s)` : `${t('ed_cursor')} ${(Math.round(sel.s / snd.rate * 100) / 100)} s`) + (n ? '' : '');
+    const r = D.seconds(snd);
+    status.textContent = `${fmtTime(r)} · ${snd.ch.length === 1 ? t('ed_monolbl') : t('ed_stereolbl')} · ${Math.round(snd.rate / 100) / 10} kHz · ` + (sel.e > sel.s ? `${t('ed_sel')} ${fmtTime(sel.s / snd.rate)}–${fmtTime(sel.e / snd.rate)} (${(Math.round((sel.e - sel.s) / snd.rate * 10) / 10)} s)` : `${t('ed_cursor')} ${(Math.round(sel.s / snd.rate * 100) / 100)} s`);
     undoB.disabled = !past.length; redoB.disabled = !future.length;
   }
   function apply(next, keepSel) {
@@ -114,7 +116,7 @@ export function openEditor(opts) {
   const fit = () => { view = { start: 0, span: D.frames(snd) }; draw(); };
 
   // ---- preview
-  function stop() { if (src) { try { src.onended = null; src.stop(); } catch { /* already stopped */ } src = null; } cancelAnimationFrame(raf); playB.textContent = '▶'; playB.setAttribute('aria-label', t('play')); if (ctx && !dlg.open) { ctx.close(); ctx = null; } draw(); }
+  function stop() { if (src) { try { src.onended = null; src.stop(); } catch { /* already stopped */ } src = null; } cancelAnimationFrame(raf); playB.textContent = '▶'; playB.setAttribute('aria-label', t('play')); if (ctx && !isOpen()) { ctx.close(); ctx = null; } draw(); }
   function toggle() { if (src) { stop(); return; } play(); }
   function play() {
     const Ctx = window.AudioContext || window.webkitAudioContext; if (!Ctx) return;
@@ -156,16 +158,16 @@ export function openEditor(opts) {
   const wavBlob = () => new Blob([D.toWav(snd)], { type: 'audio/wav' });
   const save = btn('💾 ' + t('ed_save'), t('ed_save'), () => { if (busy) return; opts.onSave(title + ' ' + t('ed_edited'), wavBlob(), D.seconds(snd)); dirty = false; opts.toast(t('ed_saved')); }, 'primary');
   const dl = btn('⬇ ' + t('ed_download'), t('ed_download'), () => { const url = URL.createObjectURL(wavBlob()); const a = h('a', { href: url, download: title.replace(/[\\/:*?"<>|]+/g, '_') + '.wav' }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 10000); });
-  const close = () => { if (dirty && !confirm(t('ed_discard'))) return; stop(); if (ctx) { ctx.close(); ctx = null; } dlg.close(); };
+  const close = () => { if (dirty && !confirm(t('ed_discard'))) return; stop(); if (ctx) { ctx.close(); ctx = null; } if (inline) { dlg.remove(); opts.onClose?.(); } else dlg.close(); };
 
   setChildren(dlg,
-    h('div', { class: 'edtop' }, btn('✕', t('close'), close), h('h2', { text: t('ed_title') + ': ' + title }), undoB, redoB, save, dl),
+    h('div', { class: 'edtop' }, btn(inline ? '‹' : '✕', t(inline ? 'studio' : 'close'), close), h('h2', { text: t('ed_title') + ': ' + title }), undoB, redoB, save, dl),
     h('div', { class: 'edwave' }, canvas, scroll),
     h('div', { class: 'edbar' }, playB, btn('＋', t('ed_zoom_in'), () => zoom(0.5)), btn('－', t('ed_zoom_out'), () => zoom(2)), btn(t('ed_fit'), t('ed_fit'), fit), btn(t('ed_all'), t('ed_all'), () => { sel = { s: 0, e: D.frames(snd) }; draw(); }), status),
     h('div', { class: 'edtools' }, GROUPS.map((g, i) => h('details', { class: 'edgroup', open: i < 1 }, h('summary', { text: t('eg_' + g) }), TOOLS.filter((x) => x.g === g).map(toolRow)))),
     h('p', { class: 'hint', text: t('ed_hint') }));
-  dlg.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
-  dlg.addEventListener('close', () => { stop(); dlg.remove(); });
-  document.body.append(dlg); dlg.showModal(); draw(); canvas.focus({ preventScroll: true });
+  if (inline) setChildren(opts.host, dlg);
+  else { dlg.addEventListener('cancel', (e) => { e.preventDefault(); close(); }); dlg.addEventListener('close', () => { stop(); dlg.remove(); }); document.body.append(dlg); dlg.showModal(); }
+  draw(); canvas.focus({ preventScroll: true });
   return dlg;
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.112
+- SoundLikeIt web 1.2.0: the editor now lives in its own wing, the **Studio** (new item in the navigation, `#/studio`). The Studio page offers "Edit a file" (audio or a video's sound) and lists your songs from this computer, each with an Edit button; the editor opens inside the page (`#/studio/<song>`, reload keeps you there). Every song menu has one "Go to the studio" button that opens the Studio with that song already loaded (YouTube songs are told they cannot be edited). The library no longer has its own edit button.
+- `editor.js` can draw inline (`opts.host`) or as a dialog; the desktop sidebar hides "Playing" (its panel is on the right) by position, fixed for the new item. E2E: the Studio route, the inline editor at three widths, the song-menu button, six (five on desktop) navigation items.
+
 ## 1.5.111
 - SoundLikeIt 0.93.0: advanced editing tools
 

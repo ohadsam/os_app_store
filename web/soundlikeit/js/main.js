@@ -7,8 +7,8 @@ import { openEditor, decodeBlob } from './editor.js';
 
 const S = { songs: [], playlists: [], route: { name: 'home', arg: '' }, q: '', more: 300, lang: prefs.get('lang', null) || (/^(he|iw)/i.test(navigator.language) ? 'he' : 'en'), theme: prefs.get('theme', 'auto'), installEvent: null };
 const t = makeT(() => S.lang);
-const ICON = { home: '⌂', library: '♫', playlists: '☰', now: '▶', settings: '⚙', about: 'ⓘ' };
-const NAV = ['home', 'library', 'playlists', 'now', 'settings'];
+const ICON = { home: '⌂', library: '♫', playlists: '☰', studio: '🎚', now: '▶', settings: '⚙', about: 'ⓘ' };
+const NAV = ['home', 'library', 'playlists', 'studio', 'now', 'settings'];
 
 // ---------- small helpers
 function toast(msg) { const el = $('#toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 3500); }
@@ -51,7 +51,7 @@ const origLoad = player.load.bind(player);
 player.load = async function () { await origLoad(); mediaSession(); render(); };
 
 // ---------- routing
-const ROUTES = ['home', 'library', 'playlists', 'playlist', 'now', 'settings', 'about'];
+const ROUTES = ['home', 'library', 'playlists', 'playlist', 'studio', 'now', 'settings', 'about'];
 const hashOf = (name, arg) => '#/' + name + (arg ? '/' + encodeURIComponent(arg) : '');
 function applyRoute() { // the address bar is the source of truth: reload and the back button keep your place
   const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
@@ -79,7 +79,7 @@ function songMenu(s, plId) {
   const body = h('div', { class: 'col' },
     h('p', { class: 'sname', text: s.title }),
     h('button', { class: 'btn', text: t('add_to_pl'), onclick: (e) => { e.target.closest('dialog').close(); pickPlaylist(s); } }),
-    s.local ? h('button', { class: 'btn', text: t('edit_btn'), onclick: (e) => { e.target.closest('dialog').close(); editSong(s); } }) : null,
+    h('button', { class: 'btn', text: '🎚 ' + t('studio_go'), onclick: (e) => { e.target.closest('dialog').close(); if (s.local) go('studio', s.id); else toast(t('edit_local')); } }),
     h('button', { class: 'btn', text: t('rename'), onclick: (e) => { e.target.closest('dialog').close(); renameSong(s); } }),
     plId ? h('button', { class: 'btn', text: t('remove') + ' (' + t('playlists') + ')', onclick: async (e) => { const p = S.playlists.find((x) => x.id === plId); p.ids = p.ids.filter((x) => x !== s.videoId && x !== s.id); await db.put('playlists', p); e.target.closest('dialog').close(); render(); } }) : null,
     h('button', { class: 'btn danger', text: t('del'), onclick: async (e) => { await db.del('songs', s.id); await db.del('blobs', s.id); S.songs = S.songs.filter((x) => x.id !== s.id); e.target.closest('dialog').close(); render(); } }));
@@ -116,8 +116,10 @@ function renderMain() {
   } else if (r.name === 'library') {
     const list = searchSongs(S.songs, S.q).sort((a, b) => (b.added || 0) - (a.added || 0));
     const search = h('input', { class: 'input', type: 'search', value: S.q, placeholder: t('search'), 'aria-label': t('search'), oninput: (e) => { S.q = e.target.value; S.more = 300; const pos = e.target.selectionStart; renderMain(); const n = $('#main input[type=search]'); n.focus(); n.setSelectionRange(pos, pos); } });
-    view = h('div', { class: 'view' }, h('div', { class: 'bar' }, h('h1', { text: t('library') }), h('div', { class: 'row' }, h('button', { class: 'btn', text: t('edit_file'), onclick: editFilePicker }), h('button', { class: 'btn primary', text: '+ ' + t('add'), onclick: addDialog }))), search,
+    view = h('div', { class: 'view' }, h('div', { class: 'bar' }, h('h1', { text: t('library') }), h('button', { class: 'btn primary', text: '+ ' + t('add'), onclick: addDialog })), search,
       S.songs.length ? (list.length ? h('div', { class: 'list' }, list.slice(0, S.more).map((s, i) => songRow(s, list, i)), list.length > S.more ? h('button', { class: 'btn', text: '… ' + (list.length - S.more), onclick: () => { S.more += 300; renderMain(); } }) : null) : h('p', { class: 'hint', text: t('empty_q') })) : emptyBox(t('empty_lib')));
+  } else if (r.name === 'studio') {
+    if (r.arg) { const host = h('div', { class: 'studiohost' }); view = h('div', { class: 'view wide' }, host); mountStudio(host, r.arg); } else view = studioHub();
   } else if (r.name === 'playlists') {
     view = h('div', { class: 'view' }, h('div', { class: 'bar' }, h('h1', { text: t('playlists') }), h('button', { class: 'btn primary', text: '+ ' + t('new_pl'), onclick: () => newPlaylist() })),
       S.playlists.length ? h('div', { class: 'list' }, S.playlists.sort((a, b) => b.createdAt - a.createdAt).map((p) => h('button', { class: 'row plrow', onclick: () => go('playlist', p.id) }, h('span', { class: 'sname', text: p.name }), h('span', { class: 'sartist', text: t('songs_n', songsOf(p).length) })))) : h('p', { class: 'hint', text: t('empty_pl') }));
@@ -208,17 +210,30 @@ async function saveLocalBlob(title, blob, dur) {
   const s = { id, videoId: id, local: true, title, artist: '', dur: Math.round(dur || 0), added: Date.now(), plays: 0, fav: false, lastPlayed: 0 };
   await db.put('blobs', blob, id); await saveSong(s); S.songs.push(s); render();
 }
-async function openInEditor(blob, title) {
-  toast(t('edit_loading'));
-  let sound; try { sound = await decodeBlob(blob); } catch { toast(t('edit_fail')); return; }
+async function mountStudio(host, arg) {
+  host.append(h('p', { class: 'hint', text: t('edit_loading') }));
+  let blob = null, title = '';
+  if (arg === 'file') { blob = S.studioFile; title = blob ? blob.name.replace(/\.[^.]+$/, '') : ''; }
+  else { const s = S.songs.find((x) => x.id === arg); if (s && s.local) { blob = await db.get('blobs', arg); title = s.title; } }
+  if (!blob) { go('studio'); return; }
+  let sound; try { sound = await decodeBlob(blob); } catch { toast(t('edit_fail')); go('studio'); return; }
+  if (S.route.name !== 'studio' || S.route.arg !== arg) return; // the person went elsewhere while it loaded
   const locals = S.songs.filter((x) => x.local);
-  openEditor({ t, title, sound, songs: locals.map((x) => ({ id: x.id, title: x.title })), toast, onPlayStart: () => { if (player.playing) player.toggle(); },
-    loadSong: async (id) => decodeBlob(await db.get('blobs', id)), onSave: saveLocalBlob });
+  openEditor({ t, host, title, sound, songs: locals.map((x) => ({ id: x.id, title: x.title })), toast, onPlayStart: () => { if (player.playing) player.toggle(); },
+    loadSong: async (id) => decodeBlob(await db.get('blobs', id)), onSave: saveLocalBlob, onClose: () => go('studio') });
 }
-async function editSong(s) { const blob = await db.get('blobs', s.id); if (!blob) { toast(t('edit_fail')); return; } openInEditor(blob, s.title); }
-function editFilePicker() {
-  const inp = h('input', { type: 'file', accept: 'audio/*,video/*,.mp3,.m4a,.aac,.wav,.ogg,.opus,.flac,.mp4,.webm,.mkv,.mov', class: 'hidden', onchange: (e) => { const f = e.target.files[0]; inp.remove(); if (f) openInEditor(f, f.name.replace(/\.[^.]+$/, '')); } });
+function studioFilePicker() {
+  const inp = h('input', { type: 'file', accept: 'audio/*,video/*,.mp3,.m4a,.aac,.wav,.ogg,.opus,.flac,.mp4,.webm,.mkv,.mov', class: 'hidden', onchange: (e) => { const f = e.target.files[0]; inp.remove(); if (f) { S.studioFile = f; go('studio', 'file'); } } });
   document.body.append(inp); inp.click();
+}
+function studioHub() {
+  const locals = S.songs.filter((x) => x.local).sort((a, b) => (b.added || 0) - (a.added || 0));
+  return h('div', { class: 'view' }, h('h1', { text: '🎚 ' + t('studio') }), h('p', { class: 'hint', text: t('studio_sub') }),
+    h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', text: t('edit_file'), onclick: studioFilePicker })),
+    h('section', { class: 'sec' }, h('h2', { text: t('studio_songs') }),
+      locals.length ? h('div', { class: 'list' }, locals.map((s) => h('div', { class: 'row song' }, h('div', { class: 'songmain' }, cover(s), h('span', { class: 'st' }, h('span', { class: 'sname', text: s.title }), h('span', { class: 'sartist', text: s.dur ? fmtTime(s.dur) : t('local') }))), h('button', { class: 'btn', text: t('edit_btn'), 'aria-label': t('edit_btn') + ': ' + s.title, onclick: () => go('studio', s.id) }))))
+        : h('p', { class: 'hint', text: t('studio_none') })),
+    h('p', { class: 'hint', text: t('edit_local') }));
 }
 async function addFiles(files) {
   let n = 0;

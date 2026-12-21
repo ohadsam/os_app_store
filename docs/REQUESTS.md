@@ -31,3 +31,4 @@ Owner's brief, 2026-11-24 (Hebrew, voice dictated). Status: done / partial / ope
 28. (2026-12-15) Follow-up pdfOS 0.6.0 features + full regression + release checklist + store update. **done (1.5.77)**.
 29. (2026-12-19) A PWA version of SoundLikeIt that opens on a phone, a normal computer and a tablet, with the layout adapting by itself. **done (1.5.108)**: `web/soundlikeit/`, linked from the SoundLikeIt entry. Limits: no YouTube search, no editor/multi-track/radio/widgets on the web.
 30. (2026-12-20) Editing in the web version, check Pages, more advanced music (and video) editing. **done (1.5.110)** except picture-video editing (not built; the web editor edits a video's sound). See SoundLikeIt request 127.
+31. (2026-12-21) All music editing in its own dedicated screen with a button in the song that goes straight to it. **done (1.5.112)**: web Studio page; Android Studio in SoundLikeIt 0.94.0 (request 128).

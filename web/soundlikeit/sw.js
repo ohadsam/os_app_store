@@ -1,5 +1,5 @@
 // Offline shell for SoundLikeIt web (own scope: this folder). Only same-origin GETs are cached; YouTube and everything cross-origin is never touched.
-const VERSION = '1.1.0';
+const VERSION = '1.2.0';
 const CACHE = `soundlikeit-web-${VERSION}`;
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'css/app.css', 'js/main.js', 'js/dom.js', 'js/dsp.js', 'js/editor.js', 'js/i18n.js', 'js/parse.js', 'js/player.js', 'js/store.js', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });

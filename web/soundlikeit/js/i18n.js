@@ -116,6 +116,7 @@ export const STR = {
     edit_fail: 'לא הצלחתי לקרוא את הקובץ. נסו קובץ שמע או סרטון אחר.',
     edit_local: 'אפשר לערוך רק קבצים מהמחשב (לא שירים מיוטיוב).',
     edit_loading: 'טוען…',
+    studio: 'אולפן', studio_sub: 'כל עריכת המוזיקה במקום אחד: חיתוך, אפקטים, מהירות וגובה צליל ורימיקס. בחרו קובץ או שיר שהוספתם מהמחשב.', studio_songs: 'השירים שלכם מהמחשב', studio_none: 'עוד אין שירים מהמחשב. הוסיפו קבצי שמע בספרייה, או ערכו קובץ ישירות.', studio_go: 'עבור לאולפן (עריכה)',
   },
   en: {
     app: 'SoundLikeIt', web: 'Web version', home: 'Home', library: 'Library', playlists: 'Playlists', now: 'Playing', settings: 'Settings', about: 'About',
@@ -233,6 +234,7 @@ export const STR = {
     edit_fail: 'I could not read that file. Try another audio or video file.',
     edit_local: 'Only files from this computer can be edited (not YouTube songs).',
     edit_loading: 'Loading…',
+    studio: 'Studio', studio_sub: 'All music editing in one place: cutting, effects, speed and pitch, and remixing. Pick a file, or a song you added from your computer.', studio_songs: 'Your songs from this computer', studio_none: 'No songs from this computer yet. Add audio files in the library, or edit a file directly.', studio_go: 'Go to the studio (edit)',
   },
 };
 export function makeT(getLang) { return (k, ...a) => { const s = (STR[getLang()] || STR.en)[k] ?? STR.en[k] ?? k; return s.replace(/\{(\d+)\}/g, (_, i) => a[i] ?? ''); }; }

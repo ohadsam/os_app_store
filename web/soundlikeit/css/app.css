@@ -83,7 +83,7 @@ input[type=range] { flex: 1; min-height: 44px; accent-color: var(--accent); widt
   .toast { bottom: 24px; }
   .queue { max-height: 30vh; }
 }
-@media (min-width: 1100px) { .nav .navbtn:nth-of-type(4) { display: none; } } /* "Playing" is the panel on a desktop */
+@media (min-width: 1100px) { .nav .navbtn:nth-of-type(5) { display: none; } } /* "Playing" is the panel on a desktop */
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
 /* ---- editor (full-screen dialog; one column on phones, waveform on top and tools beside it from tablets up) */
@@ -104,3 +104,11 @@ input[type=range] { flex: 1; min-height: 44px; accent-color: var(--accent); widt
 @media (min-width: 720px) { .toolrow { grid-template-columns: 1fr auto auto; } .wave { height: 220px; } }
 @media (min-width: 1100px) { .dlg.editor { padding: 20px 28px; } .wave { height: 280px; } .edtools { display: grid; grid-template-columns: 1fr 1fr; align-items: start; } }
 .edstatus { unicode-bidi: plaintext; }
+
+/* ---- studio page: the editor drawn inline instead of as a dialog */
+.view.wide { max-width: 1200px; }
+.editor.inline { display: flex; flex-direction: column; gap: 10px; }
+.editor.inline .wave { height: 150px; }
+.editor.inline .edtop { position: sticky; top: 0; z-index: 5; background: var(--bg); padding-block: 6px; }
+@media (min-width: 1100px) { .editor.inline .edtools { display: grid; grid-template-columns: 1fr 1fr; align-items: start; } .editor.inline .wave { height: 280px; } }
+@media (min-width: 720px) { .editor.inline .wave { height: 220px; } }

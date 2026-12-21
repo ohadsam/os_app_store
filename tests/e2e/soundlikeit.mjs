@@ -26,6 +26,9 @@ for (const [name, w, h] of [['phone', 390, 800], ['tablet', 820, 1100], ['deskto
     if (name === 'phone') assert.ok(pos.top > 400 && pos.w >= 380, 'bottom bar on phone ' + JSON.stringify(pos));
     if (name === 'tablet') assert.ok(pos.w < 200 && pos.h > 600 && !pos.panel, 'side rail on tablet ' + JSON.stringify(pos));
     if (name === 'desktop') assert.ok(pos.w >= 200 && pos.panel, 'sidebar + now-playing panel on desktop ' + JSON.stringify(pos));
+    const labels = await page.locator('#nav .navbtn').evaluateAll((els) => els.filter((e) => e.offsetParent).map((e) => e.textContent));
+    assert.equal(labels.length, name === 'desktop' ? 5 : 6, 'nav items ' + labels.join(','));
+    assert.ok(labels.some((l) => /אולפן/.test(l)), 'the Studio is in the navigation');
   });
   await step(`${name}: touch targets are at least 44px`, async () => {
     const small = await page.evaluate(() => [...document.querySelectorAll('button, a[href], input, select')].filter((e) => e.offsetParent && !e.closest('#ytbox') && !e.classList.contains('skip')).map((e) => { const r = e.getBoundingClientRect(); return { t: (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 20), w: Math.round(r.width), h: Math.round(r.height) }; }).filter((x) => x.h < 44 || x.w < 44));
@@ -49,13 +52,14 @@ for (const [name, w, h] of [['phone', 390, 800], ['tablet', 820, 1100], ['deskto
     });
   }
   await step(`${name}: the editor opens a file, cuts, undoes, applies effects, saves to the library`, async () => {
-    await page.evaluate(() => { location.hash = '#/library'; }); await page.waitForTimeout(200);
+    await page.evaluate(() => { location.hash = '#/studio'; }); await page.waitForTimeout(200);
     const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.locator('button', { hasText: '✂' }).first().click()]);
     await chooser.setFiles({ name: 'beep.wav', mimeType: 'audio/wav', buffer: wav });
-    await page.waitForSelector('dialog.editor[open] canvas', { timeout: 8000 });
+    await page.waitForSelector('.editor.inline canvas', { timeout: 8000 });
+    assert.match(await page.evaluate(() => location.hash), /^#\/studio\/file/);
     const status = () => page.locator('.edstatus').innerText();
     assert.match(await status(), /0:02/);
-    assert.ok(await page.evaluate(() => { const d = document.querySelector('dialog.editor'); return d.scrollWidth <= d.clientWidth + 1; }), 'editor overflows sideways');
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'editor overflows sideways');
     const box = await page.locator('canvas.wave').boundingBox();
     await page.mouse.move(box.x + box.width * 0.25, box.y + 40); await page.mouse.down(); await page.mouse.move(box.x + box.width * 0.5, box.y + 40, { steps: 5 }); await page.mouse.up();
     assert.match(await status(), /\(0\.[45]\d? s\)|\(0\.[45] s\)|\([01]\.?\d* s\)/);
@@ -68,8 +72,17 @@ for (const [name, w, h] of [['phone', 390, 800], ['tablet', 820, 1100], ['deskto
     assert.ok(await page.evaluate(() => /0:0[2-9]|0:1/.test(document.querySelector('.edstatus').textContent)));
     if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}-editor.png` });
     await page.click('.edtop button.primary'); await page.waitForSelector('#toast.show');
-    page.once('dialog', (d) => d.accept()); await page.click('.edtop button:first-child'); await page.waitForSelector('dialog.editor', { state: 'detached' });
+    page.once('dialog', (d) => d.accept()); await page.click('.edtop button:first-child'); await page.waitForSelector('.editor.inline', { state: 'detached' });
+    assert.match(await page.evaluate(() => location.hash), /^#\/studio$/);
     await page.waitForSelector('text=/beep/');
+  });
+  if (name === 'phone') await step('a song menu has one Go-to-the-studio button that opens that song in the studio', async () => {
+    await page.evaluate(() => { location.hash = '#/library'; }); await page.waitForTimeout(250);
+    await page.locator('.row.song', { hasText: 'beep' }).first().locator('button[aria-label^="⋯"]').click();
+    await page.locator('dialog button', { hasText: '🎚' }).click();
+    await page.waitForSelector('.editor.inline canvas', { timeout: 8000 });
+    assert.match(await page.evaluate(() => location.hash), /^#\/studio\/local/);
+    assert.match(await page.locator('.edtop h2').innerText(), /beep/);
   });
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}-library.png` });
   await ctx.close();
