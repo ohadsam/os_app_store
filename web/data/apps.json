@@ -1491,9 +1491,11 @@
    "shots": [],
    "version": "0.27.2",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון: תצוגת הווידג'ט באפליקציה מציגה את הזמן המדויק מיד עם הכניסה, בלי להראות קודם זמן ישן"
+    ],
     "en": [
-     "FIX: the widget preview in the app (Home card and the Settings preview) showed the time it was last seen for a few seconds after the app was opened, then jumped to the right time. The preview now r..."
+     "Fix: the widget preview in the app shows the exact time as soon as you open it, instead of briefly showing the old time"
     ]
    },
    "source": {
