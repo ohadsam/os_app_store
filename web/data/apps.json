@@ -1739,6 +1739,125 @@
      "Allow notifications and \"Alarms & reminders\" so reminders arrive on time."
     ]
    }
+  },
+  {
+   "id": "myman",
+   "name": {
+    "he": "myMan",
+    "en": "myMan"
+   },
+   "tagline": {
+    "he": "האנשים הקרובים שלי, ווידג'ט אחד במרחק לחיצה",
+    "en": "My closest people, one widget, one tap away"
+   },
+   "description": {
+    "he": "myMan מציב על מסך הבית ווידג'ט יפה עם האנשים שהכי חשובים לכם: תמונה או אווטאר, קבוצות (משפחה, חברים, עבודה) בטאבים או בתיקיות מתקפלות, ופעולה מהירה לכל אחד: שיחה, וואטסאפ, SMS או אימייל. אפשר לבחור לכל איש פעולת ברירת מחדל משלו. הכול נשמר מוצפן במכשיר, בלי חשבון, בלי שרת ובלי הרשאת אינטרנט.",
+    "en": "myMan puts a beautiful widget on your home screen with the people who matter most: a photo or avatar, groups (family, friends, work) as tabs or foldable folders, and a quick action for each: call, WhatsApp, SMS or e-mail. Every person gets their own default action. Everything is stored encrypted on your device - no account, no server and no internet permission."
+   },
+   "highlights": {
+    "he": [
+     "ווידג'ט נגלל ללא הגבלת אנשים, בהיר או כהה לפי המכשיר",
+     "קבוצות בטאבים או בתיקיות מתקפלות",
+     "תפריט בורגר לכל איש: בחירת פעולה וקביעת ברירת מחדל",
+     "גרירה והעברה בין קבוצות, בחירה מאנשי הקשר עם התמונות שלהם",
+     "נשמר מוצפן במכשיר, ללא אינטרנט, עברית ואנגלית"
+    ],
+    "en": [
+     "A scrolling widget for any number of people, light or dark by system",
+     "Groups as tabs or foldable folders",
+     "A burger menu per person: pick an action and set the default",
+     "Drag between groups, pick from contacts with their photos",
+     "Stored encrypted on the device, no internet, Hebrew and English"
+    ]
+   },
+   "platforms": [
+    "android"
+   ],
+   "category": "tools",
+   "tags": [
+    "widget",
+    "offline",
+    "no-account",
+    "free"
+   ],
+   "released": "2026-12-23",
+   "updated": "2026-12-23",
+   "color": "#c8412f",
+   "icon": "art/icons/myman.png",
+   "links": {
+    "apk": "https://github.com/ohadsam/my_man/releases/latest/download/myman.apk",
+    "sha": "https://github.com/ohadsam/my_man/releases/latest/download/myman.apk.sha256",
+    "releases": "https://github.com/ohadsam/my_man/releases",
+    "repo": "https://github.com/ohadsam/my_man",
+    "changelog": "https://github.com/ohadsam/my_man/blob/main/docs/CHANGELOG.md"
+   },
+   "apk": {
+    "state": "direct",
+    "pkg": "com.ohadsam.myman",
+    "minAndroid": 8,
+    "note": {
+     "he": "גרסה ראשונית: נבדקה בבדיקות אוטומטיות אך עדיין לא על טלפון אמיתי.",
+     "en": "Early version: covered by automated tests, not yet checked on a real phone."
+    }
+   },
+   "permissions": [
+    {
+     "id": "contacts",
+     "why": {
+      "he": "רק כשבוחרים \"מאנשי הקשר\": כדי להוסיף אנשים עם התמונה שלהם.",
+      "en": "Only when you tap \"From contacts\": to add people with their photo."
+     }
+    }
+   ],
+   "shots": [
+    {
+     "file": "art/shots/myman/list.jpg",
+     "caption": {
+      "he": "רשימת האנשים והקבוצות",
+      "en": "People and groups"
+     }
+    },
+    {
+     "file": "art/shots/myman/menu.jpg",
+     "caption": {
+      "he": "תפריט הבורגר של איש",
+      "en": "A person's burger menu"
+     }
+    },
+    {
+     "file": "art/shots/myman/groups.jpg",
+     "caption": {
+      "he": "ניהול קבוצות",
+      "en": "Managing groups"
+     }
+    }
+   ],
+   "version": "0.4.0",
+   "whatsNew": {
+    "he": [
+     "ווידג'ט ראשון למסך הבית: טאבים או תיקיות, ותפריט בורגר בכל שורה.",
+     "אחסון מוצפן ובחירה מאנשי הקשר."
+    ],
+    "en": [
+     "First home-screen widget: tabs or folders, and a burger menu on every row.",
+     "Encrypted storage and picking from contacts."
+    ]
+   },
+   "source": {
+    "repo": "my_man",
+    "file": "web/version.json",
+    "regex": "\"version\"\\s*:\\s*\"([^\"]+)\"",
+    "changelog": "docs/CHANGELOG.md",
+    "heading": "## {v}"
+   },
+   "setup": {
+    "he": [
+     "כדי להוסיף את הווידג'ט: לחיצה ארוכה על מסך הבית, \"ווידג'טים\", myMan, וגרירה למקום הרצוי."
+    ],
+    "en": [
+     "To add the widget: long-press the home screen, choose \"Widgets\", pick myMan and drag it where you want it."
+    ]
+   }
   }
  ],
  "permissions": {
