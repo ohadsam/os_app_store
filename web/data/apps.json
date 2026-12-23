@@ -1491,10 +1491,13 @@
    "shots": [],
    "version": "0.27.3",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון: אחרי שהטלפון ישן, הווידג'ט מציג מיד את השעה הנכונה בלי להמתין לאנימציה",
+     "טיפ: בהגדרות הסוללה בחר \"ללא הגבלות\" כדי שהשעון יתעדכן בזמן גם כשהמסך כבוי"
+    ],
     "en": [
-     "FIX: after the phone slept (screen off / Doze delays the minute alarms) the widget showed the old time until the 4-second flip animation finished. From the diagnostic log: every wake-up redraw ran ...",
-     "NOTE: while the screen is off, Android may delay the minute alarms (Doze, Xiaomi battery rules; the log header shows batteryUnrestricted=false). Nothing is visible then, and the first draw at scree..."
+     "Fix: after the phone slept, the widget shows the right time at once instead of waiting for the animation",
+     "Tip: set battery usage to \"Unrestricted\" so the clock updates on time while the screen is off"
     ]
    },
    "source": {
