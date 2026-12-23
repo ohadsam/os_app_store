@@ -2366,16 +2366,10 @@
      }
     }
    ],
-   "version": "0.4.0",
+   "version": "0.5.0",
    "whatsNew": {
-    "he": [
-     "ווידג'ט ראשון למסך הבית: טאבים או תיקיות, ותפריט בורגר בכל שורה.",
-     "אחסון מוצפן ובחירה מאנשי הקשר."
-    ],
-    "en": [
-     "First home-screen widget: tabs or folders, and a burger menu on every row.",
-     "Encrypted storage and picking from contacts."
-    ]
+    "he": [],
+    "en": []
    },
    "source": {
     "repo": "my_man",
