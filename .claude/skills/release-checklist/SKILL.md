@@ -34,7 +34,7 @@ Also run `/simplify` and `/code-review`. Fix findings before moving on. Write wh
 1. `npm run sync -- --local <dir with fresh clones of the apps> --check` (or without `--local` in CI: reads GitHub raw). It lists each app whose version in its repo differs from `web/data/apps.json`.
 2. For each: `--write` (updates `version`, `updated`, English what's-new), then add Hebrew `whatsNew.he`, and re-capture screenshots if the UI changed (`npm run shots`, or copy the app's e2e/guide images).
 3. Look for **non-version changes** the script cannot see: new platform (PWA/APK), renamed APK file, new package id, minimum Android, private/public repo, new features worth a `highlights` line, new apps (new repo since the last run), removed apps. Update the entry.
-4. New app or tag => both languages; run `npm test` (catalog test checks icon, shots, links, languages, sync source).
+4. New app or tag => both languages; run `npm test` (catalog test checks icon, shots, links, languages, sync source). A **new app** is added in the session that creates it (skill `app-development` §2b).
 5. Remember the other direction: every app's release checklist must trigger this (`docs/APP_RELEASE_STEP.md`). If an app's checklist lacks the step, patch it (`scripts/patch-release-checklists.mjs`) or tell the owner.
 
 ## 3. Version + What's New

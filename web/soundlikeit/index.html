@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#7c3aed">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="SoundLikeIt - נגן מוזיקה אישי בדפדפן / a personal music player in the browser">
+<title>SoundLikeIt</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="app">
+  <nav id="nav" class="nav" aria-label="Menu"></nav>
+  <main id="main" class="main" tabindex="-1"></main>
+  <aside id="panel" class="panel" aria-label="Now playing"><div id="panel-body"></div></aside>
+  <div id="mini" class="mini hidden"></div>
+</div>
+<div id="ytbox" class="ytbox"><div id="yt"></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p>JavaScript is required.</p></noscript>
+</body>
+</html>

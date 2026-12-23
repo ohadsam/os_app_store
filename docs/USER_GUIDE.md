@@ -14,6 +14,9 @@ Screenshots (tap to enlarge), what the app does, what's new in the latest versio
 - **Web / PWA**: tap Open. To install a PWA: Chrome menu (⋮) -> Install app / Add to Home screen.
 - **Android app (APK)**: tap Download APK, open the file, allow installing from this source once, tap Install; if Play Protect warns, choose "Install anyway". Full illustrated steps: the "How to install" tab. Updating = install the new APK over the old one (data stays).
 
+## SoundLikeIt on the web
+Open SoundLikeIt from the store with "Open" to use it in the browser on a phone, tablet or computer (it fits the screen by itself). Paste a YouTube link, add audio files from the computer, or load the backup file of the Android app to get your library and playlists. You can install it from the browser menu ("Install app"). The "Studio" tab is the place for editing: "Edit a file" opens the editor, and the menu of any song has "Go to the studio" with that song loaded. The editor (audio or the sound of a video): drag on the waveform to select, then cut, fade, change speed or pitch, add echo or reverb, mix in another song, and save to the library or download. Music from YouTube needs the internet; files you added stay on this device only.
+
 ## About
 Copyright, the note that all images were made with AI tools, how to report a problem, the store version and "Check for a store update".
 
@@ -22,3 +25,9 @@ Each Android app page has **Permissions and steps after install**: what the app 
 
 ## Settings
 The Settings tab sets the language (Hebrew is the default, English is available), light/dark, and resets favourites and install marks on this device.
+
+## What's new in all apps
+On the store front, next to "Recently updated", tap **All news** to see the latest changes of every app in one list. **Send to family** opens WhatsApp with a ready message (app name, version, a few notes and the app link).
+
+## New phone kit
+Settings > **Open the kit** walks you through moving to a new phone: save a backup in each app, install the store and the apps on the new phone, restore, and tick each app as you go. Apps cannot read each other's settings, so each one is restored from its own backup.

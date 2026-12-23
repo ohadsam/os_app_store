@@ -87,7 +87,7 @@ await step('app page: hero, links, screenshots + lightbox, what is new, info, sh
   await page.click('.shot >> nth=1'); await page.waitForSelector('dialog.lightbox[open]'); assert.match(await page.locator('.lb-cap').innerText(), /2\/\d/); await page.keyboard.press('ArrowLeft'); await page.keyboard.press('Escape'); await page.waitForSelector('dialog.lightbox', { state: 'detached' });
   const more = page.locator('.inst .more').first(); assert.equal(await more.getAttribute('aria-expanded'), 'false'); await more.click(); assert.equal(await more.getAttribute('aria-expanded'), 'true');
   assert.equal(await page.locator('.inst .steps .step').count(), 9); assert.ok(await page.locator('.phone').first().isVisible());
-  assert.ok((await page.locator('.info').innerText()).includes('0.31')); await page.click('text=סימון: התקנתי את הגרסה הזו'); assert.ok(await page.locator('text=סימנתם גרסה').count());
+  assert.ok(/\d+\.\d+\.\d+/.test(await page.locator('.info').innerText()), 'the info shows the version'); // not a fixed number: the catalog's version changes with every release await page.click('text=סימון: התקנתי את הגרסה הזו'); assert.ok(await page.locator('text=סימנתם גרסה').count());
   await page.click('.back'); assert.equal(await page.locator('.card[data-app="stepup"] .badge.b-upd').count(), 0);
   assert.deepEqual(errors, []); await ctx.close();
 });
