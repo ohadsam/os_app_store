@@ -1489,17 +1489,12 @@
     }
    },
    "shots": [],
-   "version": "0.27.5",
+   "version": "0.27.6",
    "whatsNew": {
-    "he": [
-     "בהגדרות ← הרשאות: שורת \"אופטימיזציית סוללה\" עם מצב וכפתור לפתיחת ההגדרות",
-     "תיקון: הדקה הנכונה מוצגת מיד כשהמסך נדלק",
-     "החיפוש מוצא גם כפתורים וכותרות, כמו יומן אבחון"
-    ],
+    "he": [],
     "en": [
-     "Settings > Permissions: a Battery optimization row with its state and a button to the settings",
-     "Fix: the right minute is shown at once when the screen turns on",
-     "Search also finds buttons and headings, such as Diagnostic log"
+     "FIX: the widget still showed an old minute for 10-40 s after the screen came on (diagnostic log 0.27.5: the process is killed while the screen is off, the screen-on receiver dies with it, and the m...",
+     "FIX: a tick that is more than 3 s late no longer plays the 4-second flip (it showed the old digits flipping slowly on top of the delay); the right time is drawn at once."
     ]
    },
    "source": {
