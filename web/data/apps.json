@@ -1491,10 +1491,13 @@
    "shots": [],
    "version": "0.27.6",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון: כשהמסך נדלק, השעון כבר מוצג עם הדקה הנכונה (התראת הדקה מעירה עכשיו את הטלפון לרגע קצר)",
+     "עדכון שמאחר לא מפעיל עוד את אנימציית הדפדוף האיטית"
+    ],
     "en": [
-     "FIX: the widget still showed an old minute for 10-40 s after the screen came on (diagnostic log 0.27.5: the process is killed while the screen is off, the screen-on receiver dies with it, and the m...",
-     "FIX: a tick that is more than 3 s late no longer plays the 4-second flip (it showed the old digits flipping slowly on top of the delay); the right time is drawn at once."
+     "Fix: when the screen turns on, the clock already shows the right minute (the minute alarm now briefly wakes the phone)",
+     "A late update no longer plays the slow flip animation"
     ]
    },
    "source": {
