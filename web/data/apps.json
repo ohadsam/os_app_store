@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1469,7 +1469,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1489,15 +1489,11 @@
     }
    },
    "shots": [],
-   "version": "0.27.3",
+   "version": "0.27.5",
    "whatsNew": {
-    "he": [
-     "תיקון: אחרי שהטלפון ישן, הווידג'ט מציג מיד את השעה הנכונה בלי להמתין לאנימציה",
-     "טיפ: בהגדרות הסוללה בחר \"ללא הגבלות\" כדי שהשעון יתעדכן בזמן גם כשהמסך כבוי"
-    ],
+    "he": [],
     "en": [
-     "Fix: after the phone slept, the widget shows the right time at once instead of waiting for the animation",
-     "Tip: set battery usage to \"Unrestricted\" so the clock updates on time while the screen is off"
+     "NEW: Settings -> Permissions has a \"Battery optimization\" row showing at a glance whether the app is unrestricted or restricted (PowerManager.isIgnoringBatteryOptimizations), with a button that ope..."
     ]
    },
    "source": {
