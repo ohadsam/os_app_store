@@ -1489,15 +1489,12 @@
     }
    },
    "shots": [],
-   "version": "0.27.6",
+   "version": "0.27.7",
    "whatsNew": {
-    "he": [
-     "תיקון: כשהמסך נדלק, השעון כבר מוצג עם הדקה הנכונה (התראת הדקה מעירה עכשיו את הטלפון לרגע קצר)",
-     "עדכון שמאחר לא מפעיל עוד את אנימציית הדפדוף האיטית"
-    ],
+    "he": [],
     "en": [
-     "Fix: when the screen turns on, the clock already shows the right minute (the minute alarm now briefly wakes the phone)",
-     "A late update no longer plays the slow flip animation"
+     "FIX (the real delay): the new minute appeared 3-5 s after the minute boundary. Every one of the 8 flip frames rebuilt the whole data snapshot (calendar query, alarm, steps, music, parking, settings...",
+     "RESEARCH (how stock clock widgets stay exact): Google / Samsung / HTC-style clock widgets do not draw the time themselves. They use TextClock / AnalogClock inside RemoteViews; the launcher process ..."
     ]
    },
    "source": {
