@@ -1491,10 +1491,11 @@
    "shots": [],
    "version": "0.27.7",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "תיקון הדיליי: הדקה החדשה הופיעה 3-5 שניות באיחור כי כל פריים באנימציה טען מחדש את כל הנתונים. עכשיו הדקה מתחלפת תוך כשנייה"
+    ],
     "en": [
-     "FIX (the real delay): the new minute appeared 3-5 s after the minute boundary. Every one of the 8 flip frames rebuilt the whole data snapshot (calendar query, alarm, steps, music, parking, settings...",
-     "RESEARCH (how stock clock widgets stay exact): Google / Samsung / HTC-style clock widgets do not draw the time themselves. They use TextClock / AnalogClock inside RemoteViews; the launcher process ..."
+     "Delay fix: the new minute appeared 3-5 s late because every animation frame reloaded all the data. The minute now changes within about a second"
     ]
    },
    "source": {
