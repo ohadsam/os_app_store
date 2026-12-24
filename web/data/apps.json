@@ -1491,9 +1491,15 @@
    "shots": [],
    "version": "0.28.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "חדש: אפשרות לשעון מערכת אמיתי (TextClock) בהגדרות ← מראה, כבוי כברירת מחדל",
+     "הלאנצ'ר מעדכן אותו בעצמו בדיוק בתחילת הדקה, כמו ווידג'טי השעון של היצרנים",
+     "עובד עם המראה הדיגיטלי הרגיל והמינימלי, בלי אנימציה; ההסבר המלא ליד המתג"
+    ],
     "en": [
-     "NEW: optional system clock. Settings -> Look -> \"System clock (TextClock) instead of a picture\" (nativeClock, OFF by default, so nothing changes unless chosen). The time becomes a real Android Text..."
+     "New: an optional real system clock (TextClock) in Settings > Look, off by default",
+     "The launcher updates it exactly on the minute, like the manufacturers' clock widgets",
+     "Works with the plain digital and minimal looks, without animation; full explanation next to the switch"
     ]
    },
    "source": {
