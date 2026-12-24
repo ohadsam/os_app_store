@@ -1491,9 +1491,15 @@
    "shots": [],
    "version": "0.27.5",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "בהגדרות ← הרשאות: שורת \"אופטימיזציית סוללה\" עם מצב וכפתור לפתיחת ההגדרות",
+     "תיקון: הדקה הנכונה מוצגת מיד כשהמסך נדלק",
+     "החיפוש מוצא גם כפתורים וכותרות, כמו יומן אבחון"
+    ],
     "en": [
-     "NEW: Settings -> Permissions has a \"Battery optimization\" row showing at a glance whether the app is unrestricted or restricted (PowerManager.isIgnoringBatteryOptimizations), with a button that ope..."
+     "Settings > Permissions: a Battery optimization row with its state and a button to the settings",
+     "Fix: the right minute is shown at once when the screen turns on",
+     "Search also finds buttons and headings, such as Diagnostic log"
     ]
    },
    "source": {
