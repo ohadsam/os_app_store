@@ -1489,13 +1489,11 @@
     }
    },
    "shots": [],
-   "version": "0.27.7",
+   "version": "0.28.0",
    "whatsNew": {
-    "he": [
-     "תיקון הדיליי: הדקה החדשה הופיעה 3-5 שניות באיחור כי כל פריים באנימציה טען מחדש את כל הנתונים. עכשיו הדקה מתחלפת תוך כשנייה"
-    ],
+    "he": [],
     "en": [
-     "Delay fix: the new minute appeared 3-5 s late because every animation frame reloaded all the data. The minute now changes within about a second"
+     "NEW: optional system clock. Settings -> Look -> \"System clock (TextClock) instead of a picture\" (nativeClock, OFF by default, so nothing changes unless chosen). The time becomes a real Android Text..."
     ]
    },
    "source": {
