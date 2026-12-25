@@ -2408,17 +2408,14 @@
      }
     }
    ],
-   "version": "0.12.0",
+   "version": "0.13.0",
    "whatsNew": {
-    "he": [
-     "נעילת אפליקציה עם נעילת המסך של הטלפון (טביעת אצבע, פנים, קוד או תבנית).",
-     "חיפוש במסך הראשי בכל הקבוצות, לפי שם או מספר.",
-     "קידומת מדינה ל-WhatsApp ניתנת להגדרה, ושחזור גיבוי מביא גם עיצובי ווידג׳ט."
-    ],
+    "he": [],
     "en": [
-     "App lock using the phone's own screen lock (fingerprint, face, PIN or pattern).",
-     "Search on the main screen across all groups, by name or number.",
-     "WhatsApp country code is now a setting, and restoring a backup also brings widget designs."
+     "The app name is written \"MyMan\" everywhere (screens, manifest, Android label, texts, docs). The two logo lockup images still spell \"myMan\"; a ChatGPT prompt to redo them is ready (docs/prompts/MYMA...",
+     "My cars (Settings -> My cars): add as many cars as you have (up to 10). Each has a name, an icon and the paired Bluetooth device that means \"I am in this car\"; tap a car to edit or delete it. Cars ...",
+     "Permissions screen now covers everything: contacts, call log, notification access, Bluetooth, notifications, running in the background, installing updates and the app lock. Every row has \"Change in...",
+     "A warning bar on the main screen when a feature you turned on (missed-call or message indicators, a car) is missing its permission, with a button to the Permissions screen."
     ]
    },
    "source": {
