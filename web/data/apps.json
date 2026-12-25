@@ -1999,10 +1999,12 @@
           }
         }
       ],
-      "version": "0.95.0",
+      "version": "0.97.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "הצעות שלומדות מה אתם אוהבים, ורשימה ממיקס יוטיוב",
+          "נגן עם רשימות והצעות חכמות",
           "תיקון: עוד פותח רשימה",
           "בדיקת עדכונים ברקע עם התראה",
           "סרטים בסטודיו: חיתוך וחיבור",
@@ -2011,13 +2013,11 @@
           "האולפן גם בגרסת הרשת",
           "עורך השירים: הפיכת קטע, הסרת שקטים ועוצמה אחידה",
           "עורך גם בגרסת הרשת: חיתוך, אפקטים, מהירות וגובה צליל, רימיקס",
-          "מיקס רב-רצועות: כמה שירים על ציר זמן, עוצמות לכל קטע ורצועה",
-          "גרסת רשת: SoundLikeIt עכשיו גם בדפדפן בטלפון, בטאבלט ובמחשב",
-          "מתיחת זמן בעורך השירים: מהיר או איטי יותר (50% עד 200%) בלי לשנות את גובה הצליל",
-          "הכל על הטלפון",
-          "שינוי גובה צליל בעורך השירים: עד אוקטבה למעלה או למטה, באותה מהירות"
+          "מיקס רב-רצועות: כמה שירים על ציר זמן, עוצמות לכל קטע ורצועה"
         ],
         "en": [
+          "Suggestions that learn what you like, and playlists from a YouTube Mix",
+          "Player with smart lists and suggestions",
           "Fix: More opens a list",
           "Background update check with a notification",
           "Films in the Studio: cut and join",
@@ -2026,11 +2026,7 @@
           "The Studio in the web version too",
           "Song editor: reverse a part, remove silences, even out the volume",
           "Editor in the web version too: cut, effects, speed and pitch, remix",
-          "Multi-track mix: several songs on a timeline with volumes per clip and track",
-          "Web version: SoundLikeIt now also runs in the browser on phone, tablet and computer",
-          "Time stretch in the song editor: faster or slower (50% to 200%) without changing the pitch",
-          "All on your phone",
-          "Pitch change in the song editor: up to an octave higher or lower, at the same speed"
+          "Multi-track mix: several songs on a timeline with volumes per clip and track"
         ]
       },
       "source": {
