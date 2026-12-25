@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -2319,7 +2319,7 @@
     "free"
    ],
    "released": "2026-12-23",
-   "updated": "2026-12-23",
+   "updated": "2026-12-25",
    "color": "#c8412f",
    "icon": "art/icons/myman.png",
    "links": {
@@ -2370,15 +2370,12 @@
      }
     }
    ],
-   "version": "0.6.0",
+   "version": "0.7.0",
    "whatsNew": {
-    "he": [
-     "חיפוש וחיפוש קולי בווידג'ט: \"תתקשר למשה\", \"whatsapp Dana\", \"שלח הודעה לדנה\".",
-     "התאמה ברורה מתבצעת מיד, ואחרת מוצגת רשימה לבחירה."
-    ],
+    "he": [],
     "en": [
-     "Widget search and voice: \"call Moshe\", \"whatsapp Dana\", \"send a text to Dana\".",
-     "A clear match runs at once, otherwise a list is shown to choose from."
+     "Driving mode: a dark, high-contrast full screen with one huge Speak button and big buttons for the people marked \"Show in driving mode\" (set in each person's menu; the first people are shown until ...",
+     "App icon: the real myMan icon (adaptive, with a single-colour themed version)."
     ]
    },
    "source": {
