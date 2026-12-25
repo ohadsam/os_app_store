@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.117
+- pdfOS 0.27.0 in the catalog.
+
 ## 1.5.119
 - SoundLikeIt 0.97.0: five learning suggestion cards, playlist from a YouTube Mix link; 0.96.0 player Up next and history menu
 
