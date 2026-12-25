@@ -2220,24 +2220,24 @@
      }
     }
    ],
-   "version": "0.28.0",
+   "version": "0.29.0",
    "status": "beta",
    "whatsNew": {
     "en": [
+     "Editor: Edit as a document shows all the text as paragraphs in one list; change any and apply, each lands on its page.",
      "Editor: choose a font for your text (Plain, Serif or Typewriter); Hebrew works in all of them.",
      "Editor: new Items list shows everything you added in stacking order; bring forward, send back, delete or jump to an item.",
      "Edit original text now edits a whole paragraph: the lines become one box, the new text wraps in the same width and the old lines are covered.",
      "Edit original text is now in search.",
-     "Picture editor: tone curve (five sliders and a live curve) and an automatic Heal brush that covers a spot with a matching nearby area.",
-     "Picture editor: new Clone brush in the Fix tab to cover a spot with a copy of another part of the picture."
+     "Picture editor: tone curve (five sliders and a live curve) and an automatic Heal brush that covers a spot with a matching nearby area."
     ],
     "he": [
+     "עורך: עריכה כמסמך מציגה את כל הטקסט כפסקאות ברשימה אחת; משנים ומחילים, וכל שינוי נוחת בעמוד שלו.",
      "עורך: בחירת גופן לטקסט (רגיל, עם שוליים או מכונת כתיבה); עברית עובדת בכולם.",
      "עורך: רשימת פריטים חדשה מציגה כל מה שהוספתם לפי סדר; הקדמה, החזרה, מחיקה או מעבר מהיר לפריט.",
      "עריכת טקסט מקורי עובדת עכשיו על פסקה שלמה: השורות הופכות לתיבה אחת, הטקסט החדש עוטף באותו רוחב והשורות הישנות מכוסות.",
      "עריכת טקסט מקורי נמצאת עכשיו גם בחיפוש.",
-     "עורך התמונות: עקומת גוונים (חמישה סליידרים ועקומה חיה) ומברשת ריפוי אוטומטית שמכסה כתם באזור דומה מהסביבה.",
-     "עורך התמונות: מברשת שכפול חדשה בלשונית תיקון, מכסה אזור בעותק של חלק אחר בתמונה."
+     "עורך התמונות: עקומת גוונים (חמישה סליידרים ועקומה חיה) ומברשת ריפוי אוטומטית שמכסה כתם באזור דומה מהסביבה."
     ]
    },
    "source": {
