@@ -232,7 +232,8 @@
           "לוח בקרה מותאם אישית: מאמץ, צעדים, מרחק, קצב, שיאים",
           "תזכורות, חיפוש כללי ומזג אוויר לכל אימון",
           "עברית (ברירת מחדל) ואנגלית, עובד גם בלי אינטרנט",
-          "אפליקציה לשעון Wear OS שמקליטה גם בלי הטלפון"
+          "אפליקציה לשעון Wear OS שמקליטה גם בלי הטלפון",
+          "גרפי התקדמות והשוואה לפי שנים, תגיות ומרחק"
         ],
         "en": [
           "Workout mode with GPS, pause, screen lock and resume after a restart",
@@ -240,7 +241,8 @@
           "Custom dashboard: effort, steps, distance, pace, records",
           "Reminders, global search and weather per workout",
           "Hebrew (default) and English, works offline",
-          "A Wear OS watch app that records even without the phone"
+          "A Wear OS watch app that records even without the phone",
+          "Progress and comparison charts by year, tag and distance"
         ]
       },
       "platforms": [
@@ -257,7 +259,7 @@
         "free"
       ],
       "released": "2026-11-13",
-      "updated": "2026-12-05",
+      "updated": "2026-12-26",
       "color": "#0f766e",
       "icon": "art/icons/stepup.png",
       "links": {
@@ -314,22 +316,16 @@
           }
         }
       ],
-      "version": "0.36.0",
+      "version": "0.37.0",
       "status": "stable",
       "whatsNew": {
         "he": [
-          "מעבר לטלפון חדש: בגיבוי לוחצים \"שלח לטלפון החדש\" ובוחרים בלוטות, Quick Share או וואטסאפ; בטלפון החדש משחזרים מהקובץ",
-          "אפליקציה לשעוני Wear OS: מתחילים הליכה או ריצה מהשעון, גם בלי הטלפון; האימונים עוברים לטלפון מעצמם כשהוא קרוב.",
-          "תזכורות ישיבה עם מרווח מותאם ו\"תזכירו לי בעוד 15 / 30 / 60 דק׳\", גם כשהאפליקציה סגורה.",
-          "תגיות לאימונים (לבד, עם חבר, קבוצה): סינון והשוואה בהיסטוריה, בלוח הבקרה ובהמלצות.",
-          "נקודת סיום ביניים עם אנרגיה, מדידה אוטומטית של הליכת השחרור אחרי ריצה, ואנימציות מצוירות לכל תרגילי החימום והשחרור."
+          "בכל האימונים יש עכשיו גרפים: ההתקדמות שלכם לאורך זמן (קצב, מרחק, זמן, אנרגיה...) לפי אימון, שבוע, חודש או שנה, קו לכל תגית, ועמודות להשוואה בין תגיות, שנים וטווחי מרחק.",
+          "מסננים חדשים לרשימה ולגרפים: שנה, הליכה או ריצה וטווח מרחק, לצד התגיות."
         ],
         "en": [
-          "Move to a new phone: in Backup tap \"Send to the new phone\" and choose Bluetooth, Quick Share or WhatsApp; on the new phone restore from the file",
-          "Wear OS watch app: start a walk or a run on the watch, even without the phone; workouts reach the phone by themselves when it is near.",
-          "Sitting reminders with a gap you choose and \"Remind me in 15 / 30 / 60 min\", also while the app is closed.",
-          "Workout tags (alone, with a friend, a group): filter and compare in History, the dashboard and Recommendations.",
-          "A mid-way finish point with energy, automatic measuring of the cool-down walk after a run, and drawn animations for every warm-up and cool-down exercise."
+          "All workouts now has charts: your progress over time (pace, distance, time, energy...) per workout, week, month or year, a line per tag, and bars that compare tags, years or distance ranges.",
+          "New filters for the list and the charts: year, walk or run, and distance range, next to the tags."
         ]
       },
       "source": {
