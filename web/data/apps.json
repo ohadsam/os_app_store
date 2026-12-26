@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1632,7 +1632,7 @@
    ],
    "status": "beta",
    "released": "2026-09-28",
-   "updated": "2026-10-09",
+   "updated": "2026-12-26",
    "color": "#2e5c8a",
    "icon": "art/icons/file-manager.svg",
    "links": {
@@ -1649,13 +1649,11 @@
     }
    },
    "shots": [],
-   "version": "0.23.8",
+   "version": "0.25.1",
    "whatsNew": {
-    "he": [
-     "ייצוא וייבוא של פריסות שמורות."
-    ],
+    "he": [],
     "en": [
-     "Export and import of saved layouts."
+     "Critical fix: the app crashed on launch on every real device/emulator. Theme.ExtendedFileManager inherited from a plain android:Theme.Material instead of an AppCompat-descended theme, which MainAct..."
     ]
    },
    "source": {
