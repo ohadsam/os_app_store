@@ -2313,7 +2313,7 @@
     "free"
    ],
    "released": "2026-12-23",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "color": "#c8412f",
    "icon": "art/icons/myman.png",
    "links": {
@@ -2427,17 +2427,11 @@
      }
     }
    ],
-   "version": "0.13.0",
+   "version": "0.14.0",
    "whatsNew": {
-    "he": [
-     "כמה רכבים: לכל רכב שם, סמל ומכשיר בלוטות׳. בהתחברות לרכב מופיעה התראה, ולחיצה פותחת את מצב הנהיגה.",
-     "מסך הרשאות מלא עם כפתור לשינוי ישיר בהגדרות הטלפון, ופס אזהרה כשחסרה הרשאה לתכונה שהפעלתם.",
-     "שם האפליקציה נכתב MyMan."
-    ],
+    "he": [],
     "en": [
-     "Several cars: each with a name, an icon and a Bluetooth device. When the phone connects to a car a notification appears; one tap opens driving mode.",
-     "A full Permissions screen with a direct link to the phone settings, and a warning bar when a feature you turned on lacks its permission.",
-     "The app name is written MyMan."
+     "Widgets: your own background colour (any colour; the text turns light or dark by itself so it stays readable) and your own background picture (chosen from the phone, cropped to the widget's shape a..."
     ]
    },
    "source": {
