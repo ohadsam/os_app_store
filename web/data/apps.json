@@ -259,7 +259,7 @@
         "free"
       ],
       "released": "2026-11-13",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "color": "#0f766e",
       "icon": "art/icons/stepup.png",
       "links": {
@@ -316,16 +316,16 @@
           }
         }
       ],
-      "version": "0.38.0",
+      "version": "0.38.1",
       "status": "stable",
       "whatsNew": {
         "he": [
-          "גרפים בשכבות: עד שלושה נתונים יחד, וחיתוך הקווים לפי תגית, שעות היום, יום בשבוע, מזג אוויר או טווח מרחק.",
-          "תצוגות חדשות: הקצב הממוצע של כל קילומטר, ואימון אחד מחולק לקילומטרים ולנקודות ביניים. עוד מסננים: תאריכים, טווח מרחק, מזג אוויר ואחת / כל / אף אחת מהתגיות."
+          "הסעיפים המקופלים (כמו \"מסננים וגרפים\") נראים עכשיו ככפתור עם חץ נפתח, וברור שאפשר ללחוץ ולפתוח.",
+          "אפשר להוסיף עד ארבעה גרפים ב\"כל האימונים\" ולראות אותם זה מתחת לזה, לכל אחד תצוגה והגדרות משלו."
         ],
         "en": [
-          "Charts with layers: show up to three numbers together, and cut the lines by tag, time of day, weekday, weather or distance range.",
-          "New views: the average pace of every kilometre, and one workout cut up into its kilometres and interim points. More filters: dates, distance range, weather, and any / all / none of the tags."
+          "The folded sections (like \"Filters and charts\") now look like buttons with a drop-down arrow, so it is clear they open.",
+          "You can add up to four charts in All workouts and see them one under the other, each with its own view and settings."
         ]
       },
       "source": {
