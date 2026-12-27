@@ -1645,11 +1645,14 @@
     }
    },
    "shots": [],
-   "version": "0.33.0",
+   "version": "0.38.0",
    "whatsNew": {
     "he": [],
     "en": [
-     "Added performance regression tests: hashing throughput on a large in-memory payload, and the duplicate-scan grouping passes on a 100,000-file synthetic tree -- both plain JVM tests against the real..."
+     "Duplicates: each group now shows a horizontal strip of full-size thumbnails (when any copy is an image) for an at-a-glance visual comparison, alongside the existing per-row list.",
+     "Duplicates: \"Auto-select\" now offers three strategies -- keep first, keep newest, or keep oldest -- instead of only \"keep one\".",
+     "Duplicates: the scan icon can now target a single granted folder instead of always scanning everything.",
+     "Added Settings' \"Automatic weekly scan\" toggle (off by default) for a background duplicate scan, on the same weekly cadence as the existing log-purge job."
     ]
    },
    "source": {
@@ -2309,7 +2312,7 @@
     "free"
    ],
    "released": "2026-12-23",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "color": "#c8412f",
    "icon": "art/icons/myman.png",
    "links": {
@@ -2423,15 +2426,15 @@
      }
     }
    ],
-   "version": "0.15.0",
+   "version": "0.16.0",
    "whatsNew": {
-    "he": [
-     "מראה האפליקציה: מצב בהיר, כהה או לפי הטלפון, ושבעה צבעים ראשיים לבחירה.",
-     "לוגו מעודכן עם השם MyMan."
-    ],
+    "he": [],
     "en": [
-     "App look: light, dark or follow the phone, and seven main colours to choose from.",
-     "Updated logo with the name MyMan."
+     "Text size (Settings -> App look): normal / large / extra large; the whole app scales, no sideways scrolling.",
+     "Soft sounds: tiny synthesised tones on taps, poking a character and saving; one switch turns them off. No audio files.",
+     "Season and holiday theme: Hanukkah, Purim, Passover, Rosh Hashana, Sukkot, New Year, winter, summer. Taken from the phone's own Hebrew calendar (automatic) or chosen by hand; an emoji, a coloured l...",
+     "Faces on the card: the 12 characters with expressions look surprised when a missed call or message waits for that person; tapping the action makes them smile.",
+     "Family and sharing (Settings): send the app to a relative with download steps; share a saved widget design as a pasteable code (and add one you received); prepare a password-protected setup (people..."
     ]
    },
    "source": {
