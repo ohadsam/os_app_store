@@ -2310,7 +2310,7 @@
     "free"
    ],
    "released": "2026-12-23",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "color": "#c8412f",
    "icon": "art/icons/myman.png",
    "links": {
@@ -2431,23 +2431,14 @@
      }
     }
    ],
-   "version": "0.16.0",
+   "version": "0.17.0",
    "whatsNew": {
-    "he": [
-     "כפתור חירום: ווידג'ט אדום לחיוג ולשליחת המיקום שלי (אתם לוחצים שליחה).",
-     "ווידג'טים בגדלים: גדול, קטן ורחב.",
-     "חיוג מהיר: לחיצה ארוכה על כפתור או על האייקון.",
-     "ערכות חגים ועונות, גודל טקסט, צלילים עדינים והבעות פנים לדמויות.",
-     "משפחה ושיתוף: שליחת האפליקציה, שיתוף עיצובים והגדרה לקרוב משפחה.",
-     "גיבוי לקובץ או ל-Google Drive."
-    ],
+    "he": [],
     "en": [
-     "Emergency button: a red widget to call and send my location (you press send).",
-     "Widget sizes: large, small and wide.",
-     "Quick dial: long-press a button or the app icon.",
-     "Holiday and season themes, text size, soft sounds and faces for the characters.",
-     "Family and sharing: send the app, share designs and a setup for a relative.",
-     "Backup to a file or Google Drive."
+     "Birthdays: an optional birthday (day and month only) per person; on the day a banner offers a greeting button (WhatsApp when available) and a cake appears next to the name; banner also lists the ne...",
+     "What MyMan keeps (Settings): a plain-words list of what is stored and what never happens, and a two-tap \"delete all my data\".",
+     "First-run welcome: three short steps, shown once while the list is empty.",
+     "Fix: the bell effect now only plays on the update banner, not on other banners."
     ]
    },
    "source": {
