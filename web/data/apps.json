@@ -1487,12 +1487,15 @@
    "shots": [],
    "version": "0.29.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "מזג האוויר במילים: טפטוף / גשם קל / חזק / שלג, כמה מ״מ, עוצמת הרוח ותחושת החום (חם ולח, שרב, חום כבד, קר...) לצד האחוזים",
+     "באפליקציה: בסיכום, בכל שעה, בגרף חדש של כמות המשקעים ובמקרא שמסביר כל מילה",
+     "בווידג'ט: שתי שורות קטנות מתחת לטמפרטורה"
+    ],
     "en": [
-     "NEW: weather in words, in the app and in the widget (WeatherWords, pure and tested). Rain and snow now say how hard (drizzle, light / moderate / heavy / torrential rain, light / heavy snow, freezin...",
-     "App, weather screen: the summary has precipitation (strongest hour, total, chance), wind and heat lines (now and the day's peak, with the hour) with a colour dot for how much attention it deserves;...",
-     "Widget: the weather panel's lower area has two lines: rain / snow in words with amount and chance (else the outlook as before), and heat with \"feels like\" plus wind. Narrow panels shrink the text; ...",
-     "Not done: the six-hour strip and the multi-place cells of the widget stay graphical (too small for words)."
+     "Weather in words: drizzle / light / heavy rain / snow, how many mm, wind strength and how the heat feels (hot and humid, sharav, severe heat, cold ...) next to the percentages",
+     "In the app: in the summary, in every hour, in a new precipitation amount chart and in a key that explains each word",
+     "In the widget: two small lines under the temperature"
     ]
    },
    "source": {
