@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1628,7 +1628,7 @@
    ],
    "status": "beta",
    "released": "2026-09-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "color": "#2e5c8a",
    "icon": "art/icons/file-manager.svg",
    "links": {
@@ -1645,10 +1645,13 @@
     }
    },
    "shots": [],
-   "version": "0.46.1",
+   "version": "0.47.0",
    "whatsNew": {
     "he": [],
-    "en": []
+    "en": [
+     "The app has a new name and look: FilOS (formerly \"Extended File Manager\"). New app icon, new in-app color palette, and a themed (Android 13+) monochrome icon variant.",
+     "This is the first of a few updates rolling out the new brand -- new illustrations, icons, and animations throughout the app follow in upcoming releases."
+    ]
    },
    "source": {
     "repo": "ExtendedFileManager",
@@ -2307,7 +2310,7 @@
     "free"
    ],
    "released": "2026-12-23",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "color": "#c8412f",
    "icon": "art/icons/myman.png",
    "links": {
@@ -2428,13 +2431,11 @@
      }
     }
    ],
-   "version": "0.17.2",
+   "version": "0.17.3",
    "whatsNew": {
-    "he": [
-     "הבעות פנים (מצמוץ, חיוך והפתעה) לשש דמויות נוספות: אמא, אבא, רופאה, בת ים, אלף היער ומכשפת הענן."
-    ],
+    "he": [],
     "en": [
-     "Face expressions (blink, smile, surprise) for six more characters: mum, dad, doctor-friend, mermaid, forest elf and cloud witch."
+     "Face expressions for five more characters: astronaut, retro pilot, panda, owl professor and axolotl. 23 of 24 characters now have them; only the duck ninja does not (two of its face pieces were mis..."
     ]
    },
    "source": {
