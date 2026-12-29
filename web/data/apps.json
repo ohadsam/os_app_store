@@ -2431,13 +2431,11 @@
      }
     }
    ],
-   "version": "0.17.3",
+   "version": "0.17.4",
    "whatsNew": {
-    "he": [
-     "הבעות פנים (מצמוץ, חיוך והפתעה) לחמש דמויות נוספות: אסטרונאוט, טייס, פנדה, ינשוף ואקסולוטל. עכשיו ל-23 מתוך 24 הדמויות יש הבעות."
-    ],
+    "he": [],
     "en": [
-     "Face expressions (blink, smile, surprise) for five more characters: astronaut, pilot, panda, owl and axolotl. 23 of 24 characters now have them."
+     "Face expressions for the duck ninja too: all 24 characters now have them (blink, smile, surprised \"oh\")."
     ]
    },
    "source": {
