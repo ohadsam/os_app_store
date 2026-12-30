@@ -1873,7 +1873,7 @@
         "no-account"
       ],
       "released": "2026-12-03",
-      "updated": "2026-12-30",
+      "updated": "2026-12-07",
       "color": "#7c3aed",
       "icon": "art/icons/os-music.svg",
       "links": {
@@ -1997,8 +1997,13 @@
       "version": "0.99.1",
       "status": "beta",
       "whatsNew": {
-        "he": [],
+        "he": [
+          "תפריט שיר פשוט יותר ותיבות דו-שיח ברורות",
+          "אנדרואיד אוטו וניגון משופר"
+        ],
         "en": [
+          "Simpler song menu and clearer dialogs",
+          "Android Auto and better playback",
           "UI/UX pass over the dialogs (request 133, second part): question dialogs now end with Cancel instead of \"Close\" (ConfirmDialog, NameDialog); the name dialog opens the keyboard at once and its Done ..."
         ]
       },

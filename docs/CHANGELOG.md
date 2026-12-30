@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.123
+- SoundLikeIt 0.99.1: dialogs pass (Cancel, keyboard on name dialog, folded song menu)
+
 ## 1.5.122
 - SoundLikeIt 0.99.0: Android Auto (browse and play from the car screen), bug sweep, shrink pill and mini-player picture
 
