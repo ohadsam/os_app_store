@@ -1994,10 +1994,12 @@
           }
         }
       ],
-      "version": "0.97.0",
+      "version": "0.98.2",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "תור השמעה קל יותר: חיפוש מתוך הנגן, ניקוי תור, כיווץ הנגן",
+          "נגן עם תור השמעה נוח וחיפוש חכם",
           "הצעות שלומדות מה אתם אוהבים, ורשימה ממיקס יוטיוב",
           "נגן עם רשימות והצעות חכמות",
           "תיקון: עוד פותח רשימה",
@@ -2006,11 +2008,11 @@
           "כפתור המשך בווידג'ט",
           "אולפן: כל עריכת המוזיקה במקום אחד, כפתור 'עבור לאולפן' בתפריט השיר",
           "האולפן גם בגרסת הרשת",
-          "עורך השירים: הפיכת קטע, הסרת שקטים ועוצמה אחידה",
-          "עורך גם בגרסת הרשת: חיתוך, אפקטים, מהירות וגובה צליל, רימיקס",
-          "מיקס רב-רצועות: כמה שירים על ציר זמן, עוצמות לכל קטע ורצועה"
+          "עורך השירים: הפיכת קטע, הסרת שקטים ועוצמה אחידה"
         ],
         "en": [
+          "An easier play queue: search from the player, clear the queue, shrink the player",
+          "Player with an easy queue and smart search",
           "Suggestions that learn what you like, and playlists from a YouTube Mix",
           "Player with smart lists and suggestions",
           "Fix: More opens a list",
@@ -2019,9 +2021,7 @@
           "Widget Continue button",
           "Studio: all music editing in one place, a 'Go to the studio' button in the song menu",
           "The Studio in the web version too",
-          "Song editor: reverse a part, remove silences, even out the volume",
-          "Editor in the web version too: cut, effects, speed and pitch, remix",
-          "Multi-track mix: several songs on a timeline with volumes per clip and track"
+          "Song editor: reverse a part, remove silences, even out the volume"
         ]
       },
       "source": {

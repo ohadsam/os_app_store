@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.121
+- SoundLikeIt 0.98.2: easier play queue (search while playing, add to queue everywhere, clear queue or from a song, shrink player), Search key works, UI/UX rounds
+
 ## 1.5.120
 - pdfOS 0.29.1 in the catalog.
 
