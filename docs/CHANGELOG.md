@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.122
+- SoundLikeIt 0.99.0: Android Auto (browse and play from the car screen), bug sweep, shrink pill and mini-player picture
+
 ## 1.5.121
 - SoundLikeIt 0.98.2: easier play queue (search while playing, add to queue everywhere, clear queue or from a song, shrink player), Search key works, UI/UX rounds
 

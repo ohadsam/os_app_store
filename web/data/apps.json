@@ -1994,10 +1994,12 @@
           }
         }
       ],
-      "version": "0.98.2",
+      "version": "0.99.0",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "אנדרואיד אוטו: השמעה מהטלפון למסך הרכב, ותיקוני באגים",
+          "נגן עם תמיכה באנדרואיד אוטו",
           "תור השמעה קל יותר: חיפוש מתוך הנגן, ניקוי תור, כיווץ הנגן",
           "נגן עם תור השמעה נוח וחיפוש חכם",
           "הצעות שלומדות מה אתם אוהבים, ורשימה ממיקס יוטיוב",
@@ -2006,11 +2008,11 @@
           "בדיקת עדכונים ברקע עם התראה",
           "סרטים בסטודיו: חיתוך וחיבור",
           "כפתור המשך בווידג'ט",
-          "אולפן: כל עריכת המוזיקה במקום אחד, כפתור 'עבור לאולפן' בתפריט השיר",
-          "האולפן גם בגרסת הרשת",
-          "עורך השירים: הפיכת קטע, הסרת שקטים ועוצמה אחידה"
+          "אולפן: כל עריכת המוזיקה במקום אחד, כפתור 'עבור לאולפן' בתפריט השיר"
         ],
         "en": [
+          "Android Auto: play from the phone on the car screen, plus bug fixes",
+          "Player with Android Auto support",
           "An easier play queue: search from the player, clear the queue, shrink the player",
           "Player with an easy queue and smart search",
           "Suggestions that learn what you like, and playlists from a YouTube Mix",
@@ -2019,9 +2021,7 @@
           "Background update check with a notification",
           "Films in the Studio: cut and join",
           "Widget Continue button",
-          "Studio: all music editing in one place, a 'Go to the studio' button in the song menu",
-          "The Studio in the web version too",
-          "Song editor: reverse a part, remove silences, even out the volume"
+          "Studio: all music editing in one place, a 'Go to the studio' button in the song menu"
         ]
       },
       "source": {
