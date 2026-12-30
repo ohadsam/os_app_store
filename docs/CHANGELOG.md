@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.124
+- SoundLikeIt 0.99.2: song editor in parts, next song on the small widget, dialog fixes
+
 ## 1.5.123
 - SoundLikeIt 0.99.1: dialogs pass (Cancel, keyboard on name dialog, folded song menu)
 

@@ -1994,14 +1994,18 @@
           }
         }
       ],
-      "version": "0.99.1",
+      "version": "0.99.2",
       "status": "beta",
       "whatsNew": {
         "he": [
+          "עריכת שיר מחולקת לחלקים, והווידג׳ט מציג גם את השיר הבא",
+          "תיבות דו-שיח ברורות יותר",
           "תפריט שיר פשוט יותר ותיבות דו-שיח ברורות",
           "אנדרואיד אוטו וניגון משופר"
         ],
         "en": [
+          "Song editor split into parts; the widget shows the next song",
+          "Clearer dialogs",
           "Simpler song menu and clearer dialogs",
           "Android Auto and better playback",
           "UI/UX pass over the dialogs (request 133, second part): question dialogs now end with Cancel instead of \"Close\" (ConfirmDialog, NameDialog); the name dialog opens the keyboard at once and its Done ..."
