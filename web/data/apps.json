@@ -1465,7 +1465,7 @@
    ],
    "status": "beta",
    "released": "2026-11-19",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "color": "#0b2a3c",
    "icon": "art/icons/clockwise.svg",
    "links": {
@@ -1485,15 +1485,12 @@
     }
    },
    "shots": [],
-   "version": "0.29.1",
+   "version": "0.29.2",
    "whatsNew": {
-    "he": [
-     "שעון המערכת: עדכון הדקה וההדלקה של המסך מחליפים רק את התמונה (עדכון חלקי) ולא בונים מחדש את רכיב השעון, כדי שיוצג מיד בלי השהיה",
-     "יומן האבחון מראה כמה זמן לוקח לצייר ולשלוח כל עדכון"
-    ],
+    "he": [],
     "en": [
-     "System clock: the minute update and the screen-on redraw now replace only the picture (partial update) and no longer rebuild the clock view, so it shows at once without a delay",
-     "The diagnostic log shows how long each update takes to draw and send"
+     "FIX (root cause of the \"few seconds\" delay, from the owner's 0.29.1 log): with the screen on, the flip burst of 8 frames took ~3.8 s (minute tick draws at :00.0, the last push at :03.9) while a tic...",
+     "The 0.29.1 partial update applies only to the system-clock mode (the log shows full because the owner's widgets were in the normal picture mode)."
     ]
    },
    "source": {
@@ -2300,7 +2297,7 @@
     "free"
    ],
    "released": "2026-12-23",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "color": "#c8412f",
    "icon": "art/icons/myman.png",
    "links": {
@@ -2421,13 +2418,15 @@
      }
     }
    ],
-   "version": "0.19.1",
+   "version": "0.20.0",
    "whatsNew": {
-    "he": [
-     "תיקון התקנה: גוגל פליי פרוטקט חסם את האפליקציה. הגרסה הרגילה כבר לא מבקשת גישה להתראות (סופרת שיחות שלא נענו). ספירת הודעות SMS ווטסאפ זמינה בגרסה נפרדת, myman-full.apk."
-    ],
+    "he": [],
     "en": [
-     "Install fix: Google Play Protect blocked the app. The standard build no longer asks for notification access (it counts missed calls). SMS and WhatsApp counts are in a separate build, myman-full.apk."
+     "New navigation. A bottom bar with three places - People, Widgets, Settings - and a search button in the header that finds people, groups and every setting (Hebrew or English, e.g. \"backup\" or \"גיבו...",
+     "People screen. Three views: tabs (one group at a time), all groups (every group as a collapsible section; the collapse is remembered) and columns (up to three groups side by side; drag a person fro...",
+     "Widgets screen with a live preview. Choose the kind (large 4x3, wide 4x2, small 2x2, one person, stack, missed calls, emergency) and see how it will look at its real size with your own people; pick...",
+     "Long-press the app icon: \"Widgets\" (opens the Widgets screen) and \"Add person\" join \"Driving mode\". The app reopens on the right screen even if it was already open.",
+     "Tests. e2e rewritten for the new screens (navigation, search he/en, sections/columns/sort/compact, drag between groups, widget wizard and pin feedback, back button). New unit tests (viewprefs, dest..."
     ]
    },
    "source": {
