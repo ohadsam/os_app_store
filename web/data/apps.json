@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "tags": {
   "workout": {
    "he": "אימון",
@@ -1630,22 +1630,27 @@
    "color": "#2e5c8a",
    "icon": "art/icons/file-manager.svg",
    "links": {
+    "apk": "https://github.com/ohadsam/ExtendedFileManager/releases/latest/download/ExtendedFileManager.apk",
+    "sha": "https://github.com/ohadsam/ExtendedFileManager/releases/latest/download/ExtendedFileManager.apk.sha256",
+    "releases": "https://github.com/ohadsam/ExtendedFileManager/releases",
     "repo": "https://github.com/ohadsam/ExtendedFileManager",
     "changelog": "https://github.com/ohadsam/ExtendedFileManager/blob/main/docs/CHANGELOG.md"
    },
    "apk": {
-    "state": "none",
+    "state": "direct",
     "pkg": "com.efm.filemanager",
     "minAndroid": 8,
     "note": {
-     "he": "אין כרגע קובץ APK ציבורי. הגרסאות נבנות ב-GitHub Actions ודורשות התחברות ל-GitHub.",
-     "en": "No public APK yet. Builds come from GitHub Actions and need a GitHub sign-in."
+     "he": "",
+     "en": ""
     }
    },
    "shots": [],
    "version": "0.52.0",
    "whatsNew": {
-    "he": [],
+    "he": [
+     "עמוד היכרות חדש על דחיסה ופריקת קבצים, ולוגו FilOS חדש באזור \"אודות\" בהגדרות."
+    ],
     "en": [
      "The onboarding tour has a new page about zipping and unzipping files, using the brand kit's last previously-unused illustration/animation pair.",
      "Settings' About section now shows the FilOS logo above the version line."
