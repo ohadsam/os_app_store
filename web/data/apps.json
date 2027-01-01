@@ -2420,8 +2420,19 @@
       ],
       "version": "0.20.0",
       "whatsNew": {
-        "he": "ניווט חדש: סרגל תחתון (אנשים, ווידג׳טים, הגדרות) וחיפוש בכל האפליקציה. מסך אנשים עם תצוגת לשוניות, כל הקבוצות או טורים, מיון, קיפול וגרירה בין קבוצות. אשף הוספת ווידג׳ט עם תצוגה מקדימה חיה, וקיצורים בלחיצה ארוכה על הסמל.",
-        "en": "New navigation: a bottom bar (People, Widgets, Settings) and search across the whole app. People screen with tabs, all-groups or columns views, sorting, collapsing and dragging between groups. An add-widget wizard with a live preview, plus long-press icon shortcuts."
+        "he": [
+          "ניווט חדש: סרגל תחתון (אנשים, ווידג׳טים, הגדרות) וחיפוש בכל האפליקציה – אנשים, קבוצות והגדרות.",
+          "מסך אנשים: תצוגת לשוניות, כל הקבוצות או טורים, מיון, קיפול וגרירה בין קבוצות, ותצוגה צפופה.",
+          "אשף הוספת ווידג׳ט עם תצוגה מקדימה חיה בגודל האמיתי, משוב על ההוספה והוראות ידניות אם המשגר לא מציג חלון.",
+          "לחיצה ארוכה על סמל האפליקציה: ווידג׳טים והוספת איש."
+        ],
+        "en": [
+          "New navigation. A bottom bar with three places - People, Widgets, Settings - and a search button in the header that finds people, groups and every setting (Hebrew or English, e.g. \"backup\" or \"גיבו...",
+          "People screen. Three views: tabs (one group at a time), all groups (every group as a collapsible section; the collapse is remembered) and columns (up to three groups side by side; drag a person fro...",
+          "Widgets screen with a live preview. Choose the kind (large 4x3, wide 4x2, small 2x2, one person, stack, missed calls, emergency) and see how it will look at its real size with your own people; pick...",
+          "Long-press the app icon: \"Widgets\" (opens the Widgets screen) and \"Add person\" join \"Driving mode\". The app reopens on the right screen even if it was already open.",
+          "Tests. e2e rewritten for the new screens (navigation, search he/en, sections/columns/sort/compact, drag between groups, widget wizard and pin feedback, back button). New unit tests (viewprefs, dest..."
+        ]
       },
       "source": {
         "repo": "my_man",
